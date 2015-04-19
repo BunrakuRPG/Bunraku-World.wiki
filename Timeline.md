@@ -40,16 +40,16 @@
 ###-2510 C.A.
 
 * The "olympic" games in a human nation along the sea (which needs a name).  Roku & Brendal meet.
-* Daiku, a demon, unleashes the Elemental Lords.  The decendent of the woman who was used to bind them is found, her blood is used to break the disc and her life tied to the Lords.  As the Lords die, their power will flow into her, where Daiku intends to steal it.
-* Katrina, having come through the stone, delivers a message to Roku: he must go to his old land to find the weapon they can use to defeat Daiku.
-* Roku and Brendal find the Wyrm's Tooth and face Nadezda, who is the only other remaining Sengumi.  She resides at the top of the Tooth.  Nadezda has Roku's mother's pedant, which would tie Daiku to the world.
-* The elemental Lords are killed, but before Daiku can take their power, Roku and Brendal face him and kill him by using the pendant so they can fight him..  In the battle, Roku and Brendal separate from time and eventually found themselves trapped in the land of the child, within the stone due to the use of Roku's mother's pendant.
-* Shitanno, the child of Brendal and the princess of the Elemental Lords, inherits his power from his mother but is driven mad.  He chases his father into the Stone and pursues them until they leave the stone, arriving in the era  of Cobbleton, where Shitanno is cleaned of the demon Daiku's taint.
+* [Daiku](Daiku), a demon, unleashes the Elemental Lords.  The decendent of the woman who was used to bind them is found, her blood is used to break the disc and her life tied to the Lords.  As the Lords die, their power will flow into her, where [Daiku](Daiku) intends to steal it.
+* Katrina, having come through the stone, delivers a message to Roku: he must go to his old land to find the weapon they can use to defeat [Daiku](Daiku).
+* Roku and Brendal find the Wyrm's Tooth and face Nadezda, who is the only other remaining Sengumi.  She resides at the top of the Tooth.  Nadezda has Roku's mother's pedant, which would tie [Daiku](Daiku) to the world.
+* The elemental Lords are killed, but before [Daiku](Daiku) can take their power, Roku and Brendal face him and kill him by using the pendant so they can fight him..  In the battle, Roku and Brendal separate from time and eventually found themselves trapped in the land of the child, within the stone due to the use of Roku's mother's pendant.
+* Shitanno, the child of Brendal and the princess of the Elemental Lords, inherits his power from his mother but is driven mad.  He chases his father into the Stone and pursues them until they leave the stone, arriving in the era  of Cobbleton, where Shitanno is cleaned of the demon [Daiku](Daiku)'s taint.
 
 ###˜-2500 C.A.
 
-* Daiku unleashes the Elemental Lords.
-* Roku and Brendal face Daiku in battle and are pulled from their time.
+* [Daiku](Daiku) unleashes the Elemental Lords.
+* Roku and Brendal face [Daiku](Daiku) in battle and are pulled from their time.
 * Humans from Narcosium, seeking a new home, travel west and south.  One group reaches the southern sea and crosses it, finding a new, unpopulated continent.
 
 ###-950 C.A.
