@@ -1,4 +1,4 @@
-==Early Years==
+##Early Years
 
 Not much is known about the childhood of Roku considering there is only little information known about the time period he may have come from.  What we do know is he was a the prince of King Galadan of the Sengumi.  Roku's mothers name is unknown but her legacy lives on with Roku.  Roku's strength since childhood was never in his body.  As far as skill goes Roku is as strong and fast as they come, but he has always had an advantage.  Roku has been mastering the powers of the mind since childhood and can create immense power the world has not seen in thousands of years.  Roku had a great bond with his mother due to his fathers business running the tribe.  
 
@@ -6,11 +6,11 @@ Since the creation of the Sengumi, they had never had a home or anyone that care
 
 With their deal, the Sengumi changed.  Some became evil and and gained great abilities, but at a cost.  Now, when the bit someone they could change them to what we now know as werewolves.  
 
-==The Wandering==
+#The Wandering
 
 In the midst of his fathers struggles Roku noticed the attention his mother once received now belonged to Nedezda and so he left to wander the world like some of his dark elf cousins sometimes did.  He travelled from land to land, sometimes underground for years at a time.  Twenty years into his travels Roku began to run into these new creatures that resembled his people, but they were much different in behavior.  With no reason they always attacked and they always knew who he was.  These new beasts didn't have the same green eyes as his people, these new wolves had eyes of fiery red.  
 
-==The Great Change==
+##The Great Change
 
 He travelled a total of forty years until he heard of the games at the coast.  This is where he came to meet Brendal.  Before the opening ceremony even started werewolves attacked and needless to say Roku stepped in.  A princess at the ceremony was kidnapped while Roku and Brendal dispatched their foes.  They caight up with the kidnapper who was a minion of the former god of earth, Daiku. Long ago the gods rebelled against Daiku splitting his power into four elemental lords.  The human minion of Daiku used the blood of the princess to break an ancient seal that would weaken the power of the elemental lords and allow Daiku to regain his power.
 
@@ -18,17 +18,17 @@ One by one the elemental lords killed each other off starting with water.  Air r
 
 In these travels Brendal and the princess became very close until they spent one night together.  From this moment on when the princess gained some of the fallen elemental lords power so did Brendal.  By the time they got to Narcosium all the elemental lords were dead.
 
-==The Wyrm's Tooth==
+##The Wyrm's Tooth
 
 Standing directly over the center of Roku's city was what looked like a giant tooth.  His lands were deserted and in ruin.  Only forty years before stood a growing city.  On the road the group came to one cabin that still had a tennant.  This is rumor but it is believed that this is where Roku and Brendal met the Wyrm himself in the form of an old man.  But he explained to them that only Nedezda and her minions remained after they tricked Galadan and his people into sealing off Narcosium from the world.  
 
 On the top of the tooth stood a descrecated temple Roku's father built to Luvian.  For some distance you could hear the insane laughter coming from it's peak.  The two fought their way to the top with the help of a robotic gnome capable of great sorcery.  Nedezda was different though, she now was a were-vampire capable of great destruction and the battle nearly cost Roku his life.  He learned nothing to benefit his cause and even worse he learned his mother was murdered and tortured by Nedezda for knowing the secret to destroying Daiku.  After a long and difficult battle Roku struck down Nedezda and her minions.  After destroying her body Roku took a pendant from her neck that he recognized as his mothers.  This was the item that would help them defeat Daiku.
 
-==The Town Over the Mountain==
+##The Town Over the Mountain
 
 In their travels Roku and Brendal hear a rumor of a prophet over the mountains in the wild lands. In this town they went to see a prophet who turned out not to be a prophet at all.  In some type of paradox of time Katrina came back to the past with information from Roku and Brendal.  Katrina gave the two the location of a stone that the pendant would activate.  This item would tear them all from time into the great stone where Daiku could be killed.  It was this time when Roku instantly fell for Katrina. She was like him, half one race half another.  Little did he know that their lives were more intertwined in so many ways.  Revolutions, corrupted fathers and lost mothers.  Her beauty and grace is what caught his eye, but he knew they were from different times and never thought he would see her again.  He didn't pursue his feelings.  
 
-==The Great Stone==
+##The Great Stone
 
 At this point something started to happen to Brendal, and the adventurers had their advantage.  Brendal's new relationship with the princess brought some of her new elemental powers into him and he was now one of Daiku's targets.  They lead Daiku to a spot where Katrina's information could be put to good use.  The spot would remove Daiku from their time and weaken him enough for the heroes to battle him.  As soon as the ancient monster arrived the battle began and the pendant was broken to open the gate through what they thought was time.  What they really did was travel through that rested at the heart of Narcosium.  This stone was and still is a great mystery to all who study it.  The group took on Daiku as they switched from one type of realm to another.  As they fought from below earth and from falling sky Roku unleashed an onslaught of destruction on Daiku.  Daiku summoned a great monster of hell some call a pit fiend.  Brendal put his attention to the fiend while Roku continued to battle it out with the former god.  When they switched realms for the fifth time they landed on flat ground surrounded by small buildings.  Both heroes brought their enemy down and they switched to a realm of darkness and awoke in a strange town.  
 
@@ -36,7 +36,7 @@ The sky seemed to be a strange blue and some of the strangest things went on the
 
 So they set out for the old mans cave up stream.  As they travelled up stream they saw that the stream was like a blue stone at the bottom except that it has black cracks in it.  The made the assumption that maybe the old man was some aspect of the Shaper and that the dragon was some aspect of the Wyrm and somehow the Wyrm has corrupted this place and trapped the Shaper in his cave.  As they reached the foot of the mountain they saw a waterfall.  This was the entrance of the cave.  When they went inside the heard the dragon following.  They found the old man injured and sleeping.  They healed him and learned that he was caught off guard by the dragon who had never attacked before.  The two knew what they had to do.  They left the cave and took on the dragon waiting at it's mouth.  They fought valiantly underwater at first and as soon as they reached land the battle was over.  The dragons body left for he like the old man couldn't die because balance in the stone would be lost.  The old man told them that they had to continue to travel down stream until they left the stone, and so they did.
 
-==Narcosium==
+##Narcosium
 
 When they left the stone they awoke in a familiar building.  Roku recognized the building as one from Narcosium.  They left the room they appeared in hearing sounds of combat.  When they entered the hallway they found Katrina fighting a group of red eyed sengumi.  Roku and Brendal easily dispatched the werewolves.  The funny thing is Katrina didn't remember ever meeting them, they were now in the future before they met her in their time.  Somehow unexplainably time was a circle for them, they were their warning and information to themselves from a battle they already won.  
 
