@@ -147,7 +147,8 @@
 ###-501 C.A.
 
 * Austaura and the Elves launch an offensive against Croin, spending most of the year bleeding troops to try and win a war of attrition.  The year ends indecesively. 
- -500 C.A.
+
+### -500 C.A.
 * Croin attacks again, aiming for Serensia.  He lays siege to the city at the start of the winter, hoping to do what he did in Veloria, by waiting them out before launching an all out attack.
 * Leading the charge is one of the Wyrmlords, humans Croin granted incredible power to act as his lieutenants.
 
