@@ -3,13 +3,12 @@
 ###-8000 C.E.
  
 * The original gods create the world and the Utsushi, Elves, Talihi & Nu'a.
- 
 
 ###-7500 C.E.
  
 * The Wyrm pulls the humans through the stone.
 * The humans form nation after nation around the stone, warring, falling and rising again.
- 
+
 ###-7000 C.E.
  
 * The humans move beyond the mountains and form a nation near where Veloria will eventually stand.
