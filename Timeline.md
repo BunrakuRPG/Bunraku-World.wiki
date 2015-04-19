@@ -289,7 +289,9 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 
 * Katrina Mahler is born in Austaura.
 * Karanos assumes the role of Seranim, but it is an empty, meaningless title.  The Eretai are little more than a nomadic remnant of their former selves.
- -18 C.A.
+
+ ###-18 C.A.
+
 * Bagath Paradidomi is born in the Wildlands.
 * Fritter Battlemaker is born in Lenosh.
 * The Army of the Wyrm is defeated at the Celestia River by Johannes Mahler. He pursues them over the mountain. His force is never seen again.
