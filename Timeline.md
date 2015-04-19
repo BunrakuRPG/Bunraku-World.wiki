@@ -338,7 +338,7 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 * Liberty is established.
 * Johannes and the Army of the Wyrm occupy Cobbleton.
 
-## 0 - The Era of Cobbleton Begins
+## 0 - The Age of Cobbleton Begins
 
 * Cleansing of the Spire of the Shaper.
 * The Temple of the Rift awakens; the Rite of Return begins.
