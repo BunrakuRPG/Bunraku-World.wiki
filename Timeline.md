@@ -394,7 +394,9 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 
 * Shul Yam, the Temple of the Deep, is found in the Western Sea.
 * The Mapstone, recovered from the Tsuki Utsushi, is traded to Petros in exchange for Katrina’s life.
- 5 C.A.
+
+### 5 C.A.
+
 * Sarah faces King in single combat and ends the Bugbear War.
 * King Jacob of Austaura dies of consumption and is replaced by his younger brother, King Gregory.
 * [Lajon](Lajon)’s daughter Kia is born Cobbleton.
