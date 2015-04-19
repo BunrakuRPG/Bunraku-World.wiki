@@ -6,7 +6,7 @@ Since the creation of the Sengumi, they had never had a home or anyone that care
 
 With their deal, the Sengumi changed.  Some became evil and and gained great abilities, but at a cost.  Now, when the bit someone they could change them to what we now know as werewolves.  
 
-#The Wandering
+##The Wandering
 
 In the midst of his fathers struggles Roku noticed the attention his mother once received now belonged to Nedezda and so he left to wander the world like some of his dark elf cousins sometimes did.  He travelled from land to land, sometimes underground for years at a time.  Twenty years into his travels Roku began to run into these new creatures that resembled his people, but they were much different in behavior.  With no reason they always attacked and they always knew who he was.  These new beasts didn't have the same green eyes as his people, these new wolves had eyes of fiery red.  
 
