@@ -1,38 +1,41 @@
-A Timeline of the world of Bunraku
+#A Timeline of the world of Bunraku
 
--8000 C.E.
+###-8000 C.E.
  
 * The original gods create the world and the Utsushi, Elves, Talihi & Nu'a.
  
 
--7500 C.E.
+###-7500 C.E.
  
 * The Wyrm pulls the humans through the stone.
 * The humans form nation after nation around the stone, warring, falling and rising again.
  
-
--7000 C.E.
+###-7000 C.E.
  
 * The humans move beyond the mountains and form a nation near where Veloria will eventually stand.
 * The first war of the Elemental Lords.  They are convinced to fall back and sleep.  They sleep for 1000 years.
- 
 
--6000 C.E.
+###-6000 C.E.
+
 * Sassani is formed.
 * The Sengumi are born from Tsukuyomi & Luvian.
 * The second war of the Elemental Lords.  Once again, they are put to sleep, but this time they cause great damage before returning to their slumber.
 
--5000 C.E.
+###-5000 C.E.
+
 * The third war of the Elemental Lords.  To stop this from happening again, they are bound.  The Elves bind the Eastern Lord of Fire.  The Utsushi bind the southern lord of Earth.  The Nu'A bind the Western lord of Wind.  The Talihi bind the Northern lord of Ice.
 * A disc is used as the focus of the binding, and tied to the blood of a human women who carries in her the blood of the elemental lords.
 
--2550 C.E.
+###-2550 C.E.
+
 * Roku leaves home as the Sengumi take over the former lands of Narcosium.
 
--2540 C.E.
+###-2540 C.E.
+
 * The yellow-eyed werewolves are created and leave to find Roku.
 
--2530 C.E.
+###-2530 C.E.
+
 * Nadezda wishes for the power of the stone to be kept safe for the Wyrm until it is time for its power to be used.  The child raises the Wyrm's Tooth over Narcosium, sealing the Sengumi.
 
 -2510 C.E.
