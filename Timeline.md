@@ -37,7 +37,8 @@
 
 * Nadezda wishes for the power of the stone to be kept safe for the Wyrm until it is time for its power to be used.  The child raises the Wyrm's Tooth over Narcosium, sealing the Sengumi.
 
--2510 C.E.
+###-2510 C.E.
+
 * The "olympic" games in a human nation along the sea (which needs a name).  Roku & Brendal meet.
 * Daiku, a demon, unleashes the Elemental Lords.  The decendent of the woman who was used to bind them is found, her blood is used to break the disc and her life tied to the Lords.  As the Lords die, their power will flow into her, where Daiku intends to steal it.
 * Katrina, having come through the stone, delivers a message to Roku: he must go to his old land to find the weapon they can use to defeat Daiku.
@@ -45,80 +46,101 @@
 * The elemental Lords are killed, but before Daiku can take their power, Roku and Brendal face him and kill him by using the pendant so they can fight him..  In the battle, Roku and Brendal separate from time and eventually found themselves trapped in the land of the child, within the stone due to the use of Roku's mother's pendant.
 * Shitanno, the child of Brendal and the princess of the Elemental Lords, inherits his power from his mother but is driven mad.  He chases his father into the Stone and pursues them until they leave the stone, arriving in the era  of Cobbleton, where Shitanno is cleaned of the demon Daiku's taint.
 
-˜-2500 c.e.
+###˜-2500 c.e.
+
 * Daiku unleashes the Elemental Lords.
 * Roku and Brendal face Daiku in battle and are pulled from their time.
 * Humans from Narcosium, seeking a new home, travel west and south.  One group reaches the southern sea and crosses it, finding a new, unpopulated continent.
 
--950 C.E.
+###-950 C.E.
+
 * Eretai tribes begin to form in the southlands.  The Nu'a report their first battles with Eretai using bronze weapons.
 * Eretai tribes spend the next century largely at war, one tribe wiping out and absorbing another, over and over again.
 
--812 C.E.
+###-812 C.E.
+
 * The first convocation of Eretai tribes.  The eight tribes of the Eretai are established, and leaders chosen by each tribe to represent them. 
 
--696 C.E.
+###-696 C.E.
+
 * Phaissos, the first capital of the Eretai, is officially founded in the homeland of its dominant tribe.
 
--660 C.E.
+###-660 C.E.
+
 * The first Seranim, the leader of the Eretai people, brings the last Eretai tribe under his rule.
 * The Stone Palace, the first seat of power of the Seranim, is dedicated in Phaissos.
 
--645 C.E.
+###-645 C.E.
+
 * Eretai ships begin raiding Nu'a settlements along the Sea of Salt.
 
--613 C.E.
+###-613 C.E.
+
 * Mikuon and Koboloi become the primary labor force for the Eretai.  Koboloi man the oars of Eretai boats and Mikuon serve as hard labor and shock troops.
 
-~ -500 C.E.
+###~-500 C.E.
+
 * The Great War, Cirein Croin.
 
--525 C.E.
+###-525 C.E.
+
 * Shitano, the avatar of all elemental power, passes away, his power flowing into the earth, where it begins to awaken the Kami.
 
--520 C.E.
+###-520 C.E.
+
 * Mehu, Champion of the Shaper, attacks the Schism and slaughters its Caretakers.
 * Vaughn, one of the Caretaker trainees, touches the Orb of the Wyrm as it falls from its pedestal and is corrupted into an avatar of the Wyrm.  He takes the name Cirein Croin.
 
--518 C.E.
+###-518 C.E.
+
 * Cirein Croin reaches the far north and begins organizing the barbarian tribes.
 
--516 C.E.
+###-516 C.E.
+
 * The northern tribes begin attacking outlying villages.  THe tribes say they are being led by a man: Kirin Kown
 
--515 C.E.
+###-515 C.E.
+
 * The first Kami, Oisin (uh-sheen), arises in Dun Finnen.
 
--512 C.E.
+###-512 C.E.
+
 * Cirein Croin arrives in Reiflandt and meets with the king.
 * The King sends word to the southern nations for help, but is ignored by the Elves and Austaura.
 
--509 C.E.
+###-509 C.E.
+
 * Croin and his army begin attacking Reiflandt, laying siege and demolishing the city.  His move is so quick and brutal that by the time the southern nations realize what is happening, Reiflandt is gone.
 * The entire population of Reiflandt is slaughtered.  The few survivors descend into barbarism.
 
--508 C.E.
+###-508 C.E.
+
 * Croin marches south, and only Veloria mobilizes quickly enough to meet him.  The Third Legion of Veloria is annihilated in the battle.
 * Croin and his Army of the Wyrm cross the mountains into the the former lands of Narcosium.  Over the next two years, he constructs 4 temples to the Wyrm.
 
--506 C.E.
+###-506 C.E.
+
 * Croin comes back across the mountains with a more powerful, better equipped and better trained army.  They are aided by dark magic and nightmarish creatures.
 * Croin's army moves south, heading for Veloria.  Austaura and the Elves send detachments to flank, but none powerful enough to take him on as they were being too cautious.
 * Before reaching Velorium, Croin suddenly turned, exposing his flank, and tore down the Elvish city of Nethilium, corrupting the holiest site of Telios, Amaterasu.
 * Siege of Velorium begins
 
--505 C.E.
+###-505 C.E.
+
 * After reports of terrible magic, Croin demolishes Veloria and curses its land.  Once again, few survivors escape.
 * With the fall of Veloria, Austaura and the Elves see the danger of Croin and commit their full forces, too late to aid their ally.
 
--504 C.E.
+###-504 C.E.
+
 * Croin attacks the Nu'a homelands.   With Austauran forces largely tied protecting Serensia, Croin's advantage allows him to keep the Nu'a pinned, but Nu'a strength is enough to keep him from entering their lands.
 
--503 C.E.
+###-503 C.E.
+
 * Croin pushes far into Nu'a territory before he's finally repelled at the Battle of Rethan Field.
 * The Spire of the Shaper is discovered, both by Croin and the Nu'a.  Croin sends a small force into the spire before retreating from Rethan Field.
 
--502 C.E.
+###-502 C.E.
+
 * First siege of Serensia.  The strength of the combined Austauran and Serensian forces keep Croin from entering the city.
 * Croin retires to the former lands of Veloria for the winter.
 
