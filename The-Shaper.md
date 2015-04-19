@@ -24,7 +24,7 @@ These temples were administered by a largely Nu'a clergy.  The worship of the Sh
 By the time of the [Great War](Great War), the Shaper faithful were in the minority.  Two of his great temples were lost, and the remaining two would not survive the war.  With the loss of Veloria, worship of the Shaper fell once more to the Nu'a alone.
 
 
-#Renaissance
+##Renaissance
 
 As [Johannes Mahler](Johannes Mahler) and his [Army of the Wyrm](Army of the Wyrm) gained strength, it fell to the Shaper to halt the Wyrm's advance.  The death of Cassandra and Luvian left little strength to face the Wyrm.  When the champions called by the [Star Dragon](Star Dragon) failed in their mission, the situation became even more dire.
 
