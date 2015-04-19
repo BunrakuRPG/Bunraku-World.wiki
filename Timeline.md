@@ -12,45 +12,45 @@
 ###-7000 C.A.
 
 * The humans move beyond the mountains and form a nation near where Veloria will eventually stand.
-* The first war of the Elemental Lords.  They are convinced to fall back and sleep.  They sleep for 1000 years.
+* The first war of the [Elemental Lords](Elemental Lords).  They are convinced to fall back and sleep.  They sleep for 1000 years.
 
 ###-6000 C.A.
 
 * Sassani is formed.
 * The Sengumi are born from Tsukuyomi & Luvian.
-* The second war of the Elemental Lords.  Once again, they are put to sleep, but this time they cause great damage before returning to their slumber.
+* The second war of the [Elemental Lords](Elemental Lords).  Once again, they are put to sleep, but this time they cause great damage before returning to their slumber.
 
 ###-5000 C.A.
 
-* The third war of the Elemental Lords.  To stop this from happening again, they are bound.  The Elves bind the Eastern Lord of Fire.  The Utsushi bind the southern lord of Earth.  The Nu'A bind the Western lord of Wind.  The Talihi bind the Northern lord of Ice.
-* A disc is used as the focus of the binding, and tied to the blood of a human women who carries in her the blood of the elemental lords.
+* The third war of the [Elemental Lords](Elemental Lords).  To stop this from happening again, they are bound.  The Elves bind the Eastern Lord of Fire.  The Utsushi bind the southern lord of Earth.  The Nu'A bind the Western lord of Wind.  The Talihi bind the Northern lord of Ice.
+* A disc is used as the focus of the binding, and tied to the blood of a human women who carries in her the blood of the [Elemental Lords](Elemental Lords).
 
 ###-2550 C.A.
 
-* Roku leaves home as the Sengumi take over the former lands of Narcosium.
+* [Roku](Roku) leaves home as the Sengumi take over the former lands of [Narcosium](Narcosium).
 
 ###-2540 C.A.
 
-* The yellow-eyed werewolves are created and leave to find Roku.
+* The yellow-eyed werewolves are created and leave to find [Roku](Roku).
 
 ###-2530 C.A.
 
-* Nadezda wishes for the power of the stone to be kept safe for the Wyrm until it is time for its power to be used.  The child raises the Wyrm's Tooth over Narcosium, sealing the Sengumi.
+* Nadezda wishes for the power of the stone to be kept safe for the Wyrm until it is time for its power to be used.  The child raises the Wyrm's Tooth over [Narcosium](Narcosium), sealing the Sengumi.
 
 ###-2510 C.A.
 
-* The "olympic" games in a human nation along the sea (which needs a name).  Roku & Brendal meet.
-* [Daiku](Daiku), a demon, unleashes the Elemental Lords.  The decendent of the woman who was used to bind them is found, her blood is used to break the disc and her life tied to the Lords.  As the Lords die, their power will flow into her, where [Daiku](Daiku) intends to steal it.
-* Katrina, having come through the stone, delivers a message to Roku: he must go to his old land to find the weapon they can use to defeat [Daiku](Daiku).
-* Roku and Brendal find the Wyrm's Tooth and face Nadezda, who is the only other remaining Sengumi.  She resides at the top of the Tooth.  Nadezda has Roku's mother's pedant, which would tie [Daiku](Daiku) to the world.
-* The elemental Lords are killed, but before [Daiku](Daiku) can take their power, Roku and Brendal face him and kill him by using the pendant so they can fight him..  In the battle, Roku and Brendal separate from time and eventually found themselves trapped in the land of the child, within the stone due to the use of Roku's mother's pendant.
-* Shitanno, the child of Brendal and the princess of the Elemental Lords, inherits his power from his mother but is driven mad.  He chases his father into the Stone and pursues them until they leave the stone, arriving in the era  of Cobbleton, where Shitanno is cleaned of the demon [Daiku](Daiku)'s taint.
+* The "olympic" games in a human nation along the sea (which needs a name).  [Roku](Roku) & Brendal meet.
+* [Daiku](Daiku), a demon, unleashes the [Elemental Lords](Elemental Lords).  The decendent of the woman who was used to bind them is found, her blood is used to break the disc and her life tied to the Lords.  As the Lords die, their power will flow into her, where [Daiku](Daiku) intends to steal it.
+* Katrina, having come through the stone, delivers a message to [Roku](Roku): he must go to his old land to find the weapon they can use to defeat [Daiku](Daiku).
+* [Roku](Roku) and Brendal find the Wyrm's Tooth and face Nadezda, who is the only other remaining Sengumi.  She resides at the top of the Tooth.  Nadezda has [Roku](Roku)'s mother's pedant, which would tie [Daiku](Daiku) to the world.
+* The [Elemental Lords](Elemental Lords) are killed, but before [Daiku](Daiku) can take their power, [Roku](Roku) and Brendal face him and kill him by using the pendant so they can fight him..  In the battle, [Roku](Roku) and Brendal separate from time and eventually found themselves trapped in the land of the child, within the stone due to the use of [Roku](Roku)'s mother's pendant.
+* Shitanno, the child of Brendal and the princess of the [Elemental Lords](Elemental Lords), inherits his power from his mother but is driven mad.  He chases his father into the Stone and pursues them until they leave the stone, arriving in the era  of Cobbleton, where Shitanno is cleaned of the demon [Daiku](Daiku)'s taint.
 
 ###˜-2500 C.A.
 
-* [Daiku](Daiku) unleashes the Elemental Lords.
-* Roku and Brendal face [Daiku](Daiku) in battle and are pulled from their time.
-* Humans from Narcosium, seeking a new home, travel west and south.  One group reaches the southern sea and crosses it, finding a new, unpopulated continent.
+* [Daiku](Daiku) unleashes the [Elemental Lords](Elemental Lords).
+* [Roku](Roku) and Brendal face [Daiku](Daiku) in battle and are pulled from their time.
+* Humans from [Narcosium](Narcosium), seeking a new home, travel west and south.  One group reaches the southern sea and crosses it, finding a new, unpopulated continent.
 
 ###-950 C.A.
 
@@ -116,7 +116,7 @@
 ###-508 C.A.
 
 * Croin marches south, and only Veloria mobilizes quickly enough to meet him.  The Third Legion of Veloria is annihilated in the battle.
-* Croin and his Army of the Wyrm cross the mountains into the the former lands of Narcosium.  Over the next two years, he constructs 4 temples to the Wyrm.
+* Croin and his Army of the Wyrm cross the mountains into the the former lands of [Narcosium](Narcosium).  Over the next two years, he constructs 4 temples to the Wyrm.
 
 ###-506 C.A.
 
@@ -255,11 +255,11 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 
 ###-155 C.A.
 
-* Majon, Lajon's father, is born in Beth Sebim.
+* Majon, [Lajon](Lajon)'s father, is born in Beth Sebim.
 
 ###-126 C.A.
 
-* Samira, Lajon's mother, is born in Bat Nabi.
+* Samira, [Lajon](Lajon)'s mother, is born in Bat Nabi.
 
 ###-95 C.A.
 
@@ -278,7 +278,7 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 
 ### -58 C.A.
 
-* Lajon is born in Beth Sebim.
+* [Lajon](Lajon) is born in Beth Sebim.
 
 ###-37 C.A.
 
@@ -355,15 +355,15 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 * Bagath’s twins are born in Cobbleton. Daughter Raven and son Falcon.
 * Dorrin’s son Ewan is born outside of Austaura.
 * King, a bugbear who claims kinship with Skinner, declares Cobbleton his kingdom and launches a guerrilla war on the city.
-* Lajon, Sanoske and Cora meet at Serenity Outpost.
+* [Lajon](Lajon), Sanoske and Cora meet at Serenity Outpost.
 * Shul Ger, the Traveler’s Temple, is found outside of Cobbleton.
 * The Purge of the False Gods
 **Amandeos the Divine activates Johannes Mahler's failsafe; his daughter Katrina.
 **Shul Es, the Temple of the Tree, is found in the far north.
-**Lajon, Sanoske, Cora and Katrina travel the Root of the World.
+**[Lajon](Lajon), Sanoske, Cora and Katrina travel the Root of the World.
 **The poison transmitted through Katrina seals the fate of the false gods.
-**The God of Orcs dies at the hands of Lajon, Sanoske and Cora, using the last strength of the God of Valor.
-**The Wyrm’s Tooth falls, unsealing the lost city of Narcosium.
+**The God of Orcs dies at the hands of [Lajon](Lajon), Sanoske and Cora, using the last strength of the God of Valor.
+**The Wyrm’s Tooth falls, unsealing the lost city of [Narcosium](Narcosium).
 **The names and images of the False Gods fade from memory and from paper.
 * COBBLETON:
 ** Bagaths tower is finished early mainly because of the hard work and expertise of the utsushi.
@@ -374,16 +374,16 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 ### 2 C.A.
 
 * Shul Bel, the Temple of All, is dedicated in Cobbleton and construction on it begins.
-* Lajon is married in Cobbleton to Telisia and chooses his adult name Lajon Mehama Neriko.
-* Petros and Lajon meet for the first time.
+* [Lajon](Lajon) is married in Cobbleton to Telisia and chooses his adult name [Lajon](Lajon) Mehama Neriko.
+* Petros and [Lajon](Lajon) meet for the first time.
 * The Kami, the Children of the Shaper and the Wyrm, begin awakening.
 * COBBLETON:
 ** Utsushi approach Bagath about underground escape routes that can be done at the same time as the irrigation and sewage.  Bagath accepts the terms and the utsushi do only specialized labor from then on leaving most labor to be done by the mikoun.
 
 ### 3 C.A.
 
-* Shul Adon, the Temple of Kings, is found in the ruins of Narcosium.
-* The first sighting of the Sengumi at Narcosium.
+* Shul Adon, the Temple of Kings, is found in the ruins of [Narcosium](Narcosium).
+* The first sighting of the Sengumi at [Narcosium](Narcosium).
 * The Nu'a homeland is decimated and the Diaspora begins.
 ** COBBLETON: 4 wells are built in one year.
 
@@ -394,7 +394,7 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
  5 C.A.
 * Sarah faces King in single combat and ends the Bugbear War.
 * King Jacob of Austaura dies of consumption and is replaced by his younger brother, King Gregory.
-* Lajon’s daughter Kia is born Cobbleton.
+* [Lajon](Lajon)’s daughter Kia is born Cobbleton.
 * Katrina travels to Hamani, the home of the Order of White Flame, the elite Elvish soldiers of Telios, to train.
 * COBBLETON:
 ** Militia Barracks are completed as drawn but already there are needs for upgrades.  Some cells are finished and have been in use while under construction.
@@ -404,7 +404,7 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 ### 6 C.A.
 
 * Finally free of the Bugbear War, Cobbleton sends its first ambassadors to the other nations.
-* Bagath and Petros begin sending competing teams to Narcosium to explore the ruins. None return.
+* Bagath and Petros begin sending competing teams to [Narcosium](Narcosium) to explore the ruins. None return.
 * The first Pilgrimage to the Spire of the Shaper leaves Cobbleton. One will leave every year following, in the spring, and return by year’s end.
 * COBBLETON:
 * Roads are not completed as scheduled due to Kings raids holding up supplies
@@ -437,24 +437,24 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 
 ### 14 C.A.
 
-* A force led by Bagath himself goes to Narcosium to force a truce with the Wolves. He is partially successful; they withdraw from an area large enough to form an outpost.
+* A force led by Bagath himself goes to [Narcosium](Narcosium) to force a truce with the Wolves. He is partially successful; they withdraw from an area large enough to form an outpost.
 
 ### 15 C.A.
 
-* Narcosium Outpost is established and Lajon named Mayor.
+* [Narcosium](Narcosium) Outpost is established and [Lajon](Lajon) named Mayor.
 
 ### 16 C.A.
 
-* Roku and Brendal are pulled through the great Stone and face Brendal’s son; they are depowered in the battle.
-* Katrina and Roku cause a split amongst their people; Katrina with the Elves and Roku with the Wolves.
+* [Roku](Roku) and Brendal are pulled through the great Stone and face Brendal’s son; they are depowered in the battle.
+* Katrina and [Roku](Roku) cause a split amongst their people; Katrina with the Elves and [Roku](Roku) with the Wolves.
 * The Humanist racists stage a rebellion in Cobbleton, attempting to purge it of monsters; they are funded and supported by Petros.
-* Narcosium Outpost begins operation with 200 residents, mostly adventurers and archaeologists.
+* [Narcosium](Narcosium) Outpost begins operation with 200 residents, mostly adventurers and archaeologists.
 * Sanoske emerges from the deep places.
 
 ### 17 C.A.
 
-* Petros and his people receive official posting in Narcosium through the Elves, giving him legal access to the ruins.
-* Katrina and Roku travel to Cobbleton, where they are married in secret.
+* Petros and his people receive official posting in [Narcosium](Narcosium) through the Elves, giving him legal access to the ruins.
+* Katrina and [Roku](Roku) travel to Cobbleton, where they are married in secret.
 * COBBLETON:
 ** Dung Heaps are ready for planting.
 ** irrigation systems are in place and working.
@@ -470,7 +470,7 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 
 ### 19 C.A.
 
-* Sarah returns from the Old World on the Tiny and delivers her prize to Lajon before returning to Cobbleton.
+* Sarah returns from the Old World on the Tiny and delivers her prize to [Lajon](Lajon) before returning to Cobbleton.
 * The First Wyrm Tract appears in many of the major cities.
 * The first riots begin in Austaura and Isaria; temples are the targets of most looting and destruction.
 * Katrina and her rebel army, the Golden Flame, are betrayed and captured. Katrina is taken to the home of her mother, Alatriel.
@@ -479,8 +479,8 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 
 ###20 C.A.
 
-* Lajon and Sanoske reunite in Cobbleton before traveling north to Palomir to rescue Katrina from Alatriel.
+* [Lajon](Lajon) and Sanoske reunite in Cobbleton before traveling north to Palomir to rescue Katrina from Alatriel.
 
 ###21 C.A.
 
-* The battle at the Great Stone. Petros and Lajon kill Amandeos. Stellvia is freed from the taint of the Wyrm. Petros accepts the power of the Stone and takes Lajon's death as his own.
+* The battle at the Great Stone. Petros and [Lajon](Lajon) kill Amandeos. Stellvia is freed from the taint of the Wyrm. Petros accepts the power of the Stone and takes [Lajon](Lajon)'s death as his own.
