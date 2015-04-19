@@ -275,12 +275,17 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 
 * A series of natural disasters strikes Megaris and the surrounding Eretai cities.
 * Doros, the son of Aeson, attempts to take the position of Seranim, but the total failure of the Eretai's magical power forces him to abandon Megaris.
- -58 c.e.
+
+### -58 c.e.
+
 * Lajon is born in Beth Sebim.
 
--37 C.E.
+###-37 C.E.
+
 * The birth of Karanos, son of Doros.
- -20 c.e.
+
+### -20 c.e.
+
 * Katrina Mahler is born in Austaura.
 * Karanos assumes the role of Seranim, but it is an empty, meaningless title.  The Eretai are little more than a nomadic remnant of their former selves.
  -18 c.e.
@@ -288,39 +293,53 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 * Fritter Battlemaker is born in Lenosh.
 * The Army of the Wyrm is defeated at the Celestia River by Johannes Mahler. He pursues them over the mountain. His force is never seen again.
 
--17 C.E.
+###-17 C.E.
+
 * Karanos begins dreaming that his people will never regain their glory until the fall of the Wyrm, declares that his people will finish the job of Johannes Mahler, who disappeared after leading his people after the Army of the Wyrm
 * Using the last of the Eretai ships, no longer powered by magic but by rowing under their own power, Karanos leads the last of his people south, looking for a way to the lands of the Wyrm.
- -16 c.e.
+
+### -16 c.e.
+
 * Skinner is born in the Wildlands.
 * Sarah is born in Hibernia.
 * The Eretai fleet rounds the southern tip of the continent, where the crossing of currents destroys over half of Karanos' fleet.
 * Starving and thirsty, Karanos continues north with what is left of his people and his fleet.
 
--15 C.E.
+###-15 C.E.
+
 * Down to two ships, Karanos reaches the lands of the Wyrm, where Johannes Mahler is awaiting him.  Karanos, already broken by the loss of the last of his people's glory, falls to the Wyrm's power and becomes Johannes' lieutenant.
- -6 c.e.
+
+### -6 c.e.
+
 * The Army of the Wyrm reforms, and begins sending Reapers over the mountains.
 * Johannes Mahler returns a final time to his daughter, placing on her his failsafe; a curse to kill the Gods, should the Army of the Wyrm fail him.
- -5 c.e.
+
+### -5 c.e.
+
 * The Birth of the Star Dragon
 **Braxis, Sir Dorrin, and Palanthus meet in Casandra’s Tear.
 **Ian, priest of the Wyrm, attempts to destroy the Star Dragon’s egg. He is stopped at the Druid’s Tree.
 **The newly born Star Dragon marks Braxis, Sir Dorrin and Palanthus as its champions.
- -4 c.e.
+
+### -4 c.e.
+
 * Sarah’s psychic powers drive her to insanity, and she kills her parents before stepping sideways from our world.
 * The Circle Breaks
 **Braxis, Sir Dorrin and Palanthus are lured into a pocket world ruled by vampires by agents of the Wyrm.
 **In the ensuing battle, the group splits. Palanthus is captured.
 **After escaping, Braxis, vulnerable and traceable by his magic, removes himself from the world and watches, waiting for his moment to return.
 **Palanthus escapes his captors months after his friends.
- -1 c.e.
+
+### -1 c.e.
+
 * Skinner, Fritter and Bagath meet on the road to Cobbleton.
 * The recovery of Cassandra’s gifts.
 * Glogadog’s rebellion and the formation of Siv.
 * Liberty is established.
 * Johannes and the Army of the Wyrm occupy Cobbleton.
- 0 - The Era of Cobbleton Begins
+
+## 0 - The Era of Cobbleton Begins
+
 * Cleansing of the Spire of the Shaper.
 * The Temple of the Rift awakens; the Rite of Return begins.
 * The Battle of Cobbleton
@@ -330,7 +349,9 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 **Skinner dies in the Temple of the Void; the sacrifice corrupts the Rite of Return and the Temple of the Void becomes dormant forever.
 * Bagath commissions the building of a statue to honor Skinner and signify peace between all races.  Skinners name seems to fade quickly from the statue.  Construction takes 4 months.
 * Late in the year Bagath begins to build his tower and move Tamara's Brothel and restore it to it's original purpose.
- 1 c.e.
+
+### 1 c.e.
+
 * Bagath’s twins are born in Cobbleton. Daughter Raven and son Falcon.
 * Dorrin’s son Ewan is born outside of Austaura.
 * King, a bugbear who claims kinship with Skinner, declares Cobbleton his kingdom and launches a guerrilla war on the city.
@@ -349,19 +370,25 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 ** A road made of cobblestone is commissioned.  The process is estimated to take 5 years.
 ** Bagath Commissions Militia Barracks with a holding area.
 ** Plans are drawn up and finalized for a 20 year building plan for Cobbleton.  It will include roads, irrigation, sewer, clean water, an outer wall and an inner wall.
- 2 c.e.
+
+### 2 c.e.
+
 * Shul Bel, the Temple of All, is dedicated in Cobbleton and construction on it begins.
 * Lajon is married in Cobbleton to Telisia and chooses his adult name Lajon Mehama Neriko.
 * Petros and Lajon meet for the first time.
 * The Kami, the Children of the Shaper and the Wyrm, begin awakening.
 * COBBLETON:
 ** Utsushi approach Bagath about underground escape routes that can be done at the same time as the irrigation and sewage.  Bagath accepts the terms and the utsushi do only specialized labor from then on leaving most labor to be done by the mikoun.
- 3 c.e.
+
+### 3 c.e.
+
 * Shul Adon, the Temple of Kings, is found in the ruins of Narcosium.
 * The first sighting of the Sengumi at Narcosium.
 * The Nu'a homeland is decimated and the Diaspora begins.
 ** COBBLETON: 4 wells are built in one year.
- 4 c.e.
+
+### 4 c.e.
+
 * Shul Yam, the Temple of the Deep, is found in the Western Sea.
 * The Mapstone, recovered from the Tsuki Utsushi, is traded to Petros in exchange for Katrina’s life.
  5 c.e.
@@ -373,41 +400,59 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 ** Militia Barracks are completed as drawn but already there are needs for upgrades.  Some cells are finished and have been in use while under construction.
 ** Most of debris from war is removed or cleaned
 ** Dung heaps are plowed under in hopes in hopes for future farming.  Fields are started to the south of Cobbleton
- 6 c.e.
+
+### 6 c.e.
+
 * Finally free of the Bugbear War, Cobbleton sends its first ambassadors to the other nations.
 * Bagath and Petros begin sending competing teams to Narcosium to explore the ruins. None return.
 * The first Pilgrimage to the Spire of the Shaper leaves Cobbleton. One will leave every year following, in the spring, and return by year’s end.
 * COBBLETON:
 * Roads are not completed as scheduled due to Kings raids holding up supplies
- 9 c.e.
+
+### 9 c.e.
+
 * Bagath and Braxis infiltrate Serensia and uncover Fritter’s involvement in a conspiracy against Cobbleton.
 * A worshipper of the Cold Eye attempts to kill the Star Dragon, but is killed by Bagath and Braxis.
 * Sarah gives birth to Evander, her first child.
 * An elvish secret police, composed of the former priests of the Elvish False God, forms. They call themselves the Velloc. Their stated purpose is protect the Elvish people from those whose despair has overwhelmed them.
 * Katrina leaves Hamani, but not before setting up a network of contacts among the Elves.
- 10 c.e.
+
+### 10 c.e.
+
 * Sanoske travels on a pilgrimage under the earth into the deep caverns.
 * COBBLETON:
 ** Roads are finished and the inner wall is nearly completed.
 ** Building planners notice older buildings that survived are too close to others, this probably fueled the fires during the war.  People are asked to spread further out as newcomers move into Cobbleton.
 ** Workers start constructing buildings and homes on their own, but require sanction by Cobbleton officials.
- 11 c.e
+
+### 11 c.e
+
 * The last ship of Talihi arrive in Isaria.
 * The Velloc begin to execute Elves guilty of treason. It is the first time the elves have ever practiced a death penalty against their own kind.
- 13 c.e.
+
+### 13 c.e.
+
 * A great drought strikes the central continent. Famine kills thousands in Austaura. The Avar, desperate for food, begin to raid surrounding kingdoms.
 * Katrina and three others raid a Velloc prison to rescue those sentenced to death. It is the first raid of many. She brings the escapees to hide in Sylvanus.
- 14 c.e.
+
+### 14 c.e.
+
 * A force led by Bagath himself goes to Narcosium to force a truce with the Wolves. He is partially successful; they withdraw from an area large enough to form an outpost.
- 15 c.e.
+
+### 15 c.e.
+
 * Narcosium Outpost is established and Lajon named Mayor.
- 16 c.e.
+
+### 16 c.e.
+
 * Roku and Brendal are pulled through the great Stone and face Brendal’s son; they are depowered in the battle.
 * Katrina and Roku cause a split amongst their people; Katrina with the Elves and Roku with the Wolves.
 * The Humanist racists stage a rebellion in Cobbleton, attempting to purge it of monsters; they are funded and supported by Petros.
 * Narcosium Outpost begins operation with 200 residents, mostly adventurers and archaeologists.
 * Sanoske emerges from the deep places.
- 17 c.e.
+
+### 17 c.e.
+
 * Petros and his people receive official posting in Narcosium through the Elves, giving him legal access to the ruins.
 * Katrina and Roku travel to Cobbleton, where they are married in secret.
 * COBBLETON:
@@ -415,12 +460,16 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 ** irrigation systems are in place and working.
 ** The utsushi completed one tunnel going from the tower in the mountains, where supplies are in storage in case of siege.
 ** Sewer is completed in main areas of Cobbleton
- 18 c.e.
+
+### 18 c.e.
+
 * Sir Dorrin of Austaura dies of natural causes; his funeral is held in the Temple of the God of Valor, which has been converted to a museum dedicated to the forgotten False Gods. It is the last religious ceremony ever performed there.
 * Sara learns that an important prize lies across the sea, and the window to retrieve it is about to close. So she commandeers a ship, names it the Tiny and sails across the ocean.
 * Sir Gervain, captain of the Kingsguard of Austaura is revealed to possess the Darksword of the Wyrm. He is killed by Bagath and Braxis, cooling relations between Austaura and Cobbleton
 * People across the world begin to dream of the Child, and of the true nature of the world.
- 19 c.e.
+
+### 19 c.e.
+
 * Sarah returns from the Old World on the Tiny and delivers her prize to Lajon before returning to Cobbleton.
 * The First Wyrm Tract appears in many of the major cities.
 * The first riots begin in Austaura and Isaria; temples are the targets of most looting and destruction.
@@ -428,8 +477,10 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 * COBBLETON:
 ** Renovations to Militia Barracks are completed as is a full prison area.  Under neat is the base of operations for the Order of the Silver Hand
 
+###20 c.e.
 
-20 c.e.
 * Lajon and Sanoske reunite in Cobbleton before traveling north to Palomir to rescue Katrina from Alatriel.
-21 c.e.
+
+###21 c.e.
+
 * The battle at the Great Stone. Petros and Lajon kill Amandeos. Stellvia is freed from the taint of the Wyrm. Petros accepts the power of the Stone and takes Lajon's death as his own.
