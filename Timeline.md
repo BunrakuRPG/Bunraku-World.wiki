@@ -144,27 +144,32 @@
 * First siege of Serensia.  The strength of the combined Austauran and Serensian forces keep Croin from entering the city.
 * Croin retires to the former lands of Veloria for the winter.
 
--501 C.E.
+###-501 C.E.
+
 * Austaura and the Elves launch an offensive against Croin, spending most of the year bleeding troops to try and win a war of attrition.  The year ends indecesively. 
  -500 C.E.
 * Croin attacks again, aiming for Serensia.  He lays siege to the city at the start of the winter, hoping to do what he did in Veloria, by waiting them out before launching an all out attack.
 * Leading the charge is one of the Wyrmlords, humans Croin granted incredible power to act as his lieutenants.
 
--499 C.E.
+###-499 C.E.
+
 * Croin makes his push into Serensia, breaching the gates.  Brendel, The Last Immortal, faces one of the Wyrmlords.  Both perish.
 * Elvish reinforcements arrive in time to push Croin back out of the city.
 * A detachment of the Army of the Wyrm invades Eretai lands.  Phaissos is looted, but eventually the Army of the Wyrm is repelled.
 
--498-495 C.E.
+###-498-495 C.E.
+
 * Croin heads south once more, trying to grind down the Nu'a over a series of battles.
 * The Nu'a don't fall, but pay a terrible price for these battles, and their armies are not present in the final battles of the war.
 * The great Nu'a city of Bat Nabi falls after a two year siege.  Croin tears the city down to its foundations.  Lost is the Nu'a's greatest library, their last remaining temple and many of the most learned and wise of their people.
 
--495 C.E.
+###-495 C.E.
+
 * The ruins of a mage's tower is found by the Eretai.  In it, a great storehouse of ancient magical texts is discovered.
 * The Mikuon begin to worship a god named Erebos, and the koboloi follow.
 
--494-492 C.E.
+###-494-492 C.E.
+
 * Croin begins his attack on Austaura.  For two years, cities of the empire fall and are torn apart.
 * At the end of 492, Austaura was under siege and ready to fall.
 * The goddess Cassandra sacrifices herself, sealing Croin away along with his Wyrmlords.  The Army of the Wyrm loses focus, and is pushed back from the gates.
@@ -173,80 +178,101 @@ oThe Heart falls and strikes the land west of Cobbleton, where the Fire Plains a
 oThe Sword fell to Austaura, where Nerrick is granted it.  He uses its power to fight back the armies of the Wyrm.  He dies in battle after saving his city.  The sword is taken by another warrior, and it passes between lesser people until one takes it who travels north with it.  He tries to use it for his own benefit and kills a dragon to take its treasure.  But the dragon's eggs hatch and he's eaten, sword and all.
 oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree grows around it.  A village forms eventually, calling itself Cassandra's Tear.
 
--491-490 C.E.
+###-491-490 C.E.
+
 * The armies of Austaura and the Elves grind down the remaining army of the Wyrm.  What little is left eventually flees across the mountains.
 * The central nations finally declare peace, but are so weakened by their battles that little of their empires remain.
 
--489 C.E.
+###-489 C.E.
+
 * The shock of the death of a god weakens the Child.  False Gods, foreign powers from outside, enter the world and begin to find worshipers among the weakened nations.
 * The Shaper is sealed by the False Gods, as are the rising Kami.
 * Orellus, the false god of the Elves, tries to kill Telios, but Luvian takes the blow and dies.
 
--487 C.E.
+###-487 C.E.
+
 * After a series of rebellions, the Mikuon & Koboloi begin a mass exodus north.  With Phaissos in disrepair and their army sapped by the Army of the Wyrm, the Eretai cannot stop them.
 
--476 C.E.
+###-476 C.E.
+
 * Reeling from the loss of their slave labor, the Eretai begin experimenting with magic.  Tiremes, no longer manned by koboloi slaves, are bound to elemental forces.
 * The cult of Erebos, dedicated to the false god viewed as the patron of the Mikuon, steps to the forefront of the Eretai, driving their magical research.  That he had given such power to the Mikuon tempts the Eretai into following.
 
--463 C.E.
+###-463 C.E.
+
 * Kyphora, formerly a trading town along the Western Sea, becomes the Eretai's new capital.
 * A temple to Erebos become the center for culture and politics for the Eretai.
 * A fleet of ships, powered by elemental magic, begins construction.
 
--459 C.E.
+###-459 C.E.
+
 * The Eretai send a force into Nu'a lands.  Weakened from the war, the Nu'a are unable to resist the more advanced Eretai army. 
 
--458 C.E.
+###-458 C.E.
+
 * The Eretai occupy Beth Olam, Beth Sibim and the ruins of Bat Nabi. The Nu'a hold control of Beth Qorban when the Eretai halt their advancement.
 
--450 C.E.
+###-450 C.E.
+
 * Talihi wanderers find their way to Kyphora and offer a trade: if the Eretai will bear them across the sea, they will help them navigate and teach them the art of reading the stars.
 * Saba, a Nu'a from Beth Qorban, rallies her people against the Eretai.
 
--444 C.E.
+###-444 C.E.
+
 * After six years of fighting, Saba forces the Eretai to withdraw.  Her order, which has come to be known as the kritai, is established as the ordained protectors of the Nu'a homeland.
 * What little was saved from 
 
--412 C.E.
+###-412 C.E.
+
 * The last Eretai vessel to bear a Talihi leaves for the Old World.  It does not return, and with no Talihi left to guide them, the Eretai never again cross the sea.
 
-~-350 C.E.
+###~-350 C.E.
+
 * The Nu'a begin to rebuild Bat Nabi.  Lacking the people, resources and knowledge of their ancestors, it never reaches its former glory, but does eventually become their largest settlement as well as home to the kritai school.
 
--300 C.E.
+###-300 C.E.
+
 * Eretai smiths begin using Adamantine in their weapons.  A new palace, the Adiamante Palace, is dedicated.
 
--242 C.E.
+###-242 C.E.
+
 * A civil war breaks out among the Eretai, with many of the tribal leaders seeking to depose the rule of figurehead Seramin backed by the cult of Erebos.  Kyphora is burnt to the ground.
 * The cult of Erebos is murdered to the last man and its temples torn to the foundations.
 
--201 C.E.
+###-201 C.E.
+
 * Phaissos, rebuilt by a newly resurgent Seranim, becomes the capital of the Seranim again.  It is renamed Megaris.
 * Magic, formerly used only in powering their boats, begins to be used to strengthen walls, heat homes and empower weapons.
 
--168 C.E.
+###-168 C.E.
+
 * A brutal campaign against the Nu'a is launched across the Sea of Salt.  Thirty ships, led by Eretai sorcerers, lead the assault.
 
--166 C.E.
+###-166 C.E.
+
 * After two years of bloodshed, the Eretai leave the northern shore of the Sea of Salt.  Whether the Nu'a finally beat them back, or if the Eretai simply tired of their raids is in dispute.
 * Bat Nabi is once again heavily damaged in the war, though not on the scale of its destruction by Croin.
 
--155 C.E.
+###-155 C.E.
+
 * Majon, Lajon's father, is born in Beth Sebim.
 
--126 C.E.
+###-126 C.E.
+
 * Samira, Lajon's mother, is born in Bat Nabi.
 
--95 C.E.
+###-95 C.E.
+
 * Aeson, Seranim of the Eretai, orders his sorcerers to uncover the secrets of immortality from the ancient texts recovered long before.
 * Megaris reaches its height of power and wealth under Aeson.
 
--70 C.E.
+###-70 C.E.
+
 * At the height of its power, Megaris' sorcerers attempt to make their Seranim, Aeson, immortal.  The ritual fails and Aeson dies.
 * The magical forces empowering the Eretai's cities and boats suddenly becomes unreliable.  Much of it fails.  Some of it backfires completely, sinking boats and bring neighborhoods.
 
--68 C.E.
+###-68 C.E.
+
 * A series of natural disasters strikes Megaris and the surrounding Eretai cities.
 * Doros, the son of Aeson, attempts to take the position of Seranim, but the total failure of the Eretai's magical power forces him to abandon Megaris.
  -58 c.e.
