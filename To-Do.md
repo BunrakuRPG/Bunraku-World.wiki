@@ -6,11 +6,12 @@
 4. World History
 5. Cobbleton History
 6. Narcosium History 
-7. Austauran History
-8. Serensian History
-9. Nu'a History
-10. Isarian (Or whatever it is) History
-11. Other Continents (Dragonborn & Southern)
-12. Cobbleton Today
-13. Cobbleton Map
-14. Continent Map
+7. Northern History
+8. Austauran History
+9. Serensian History
+10. Nu'a History
+11. Isarian (Or whatever it is) History
+12. Other Continents (Dragonborn & Southern)
+13. Cobbleton Today
+14. Cobbleton Map
+15. Continent Map
