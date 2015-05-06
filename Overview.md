@@ -12,11 +12,15 @@ And then, one day, the spells binding the Child weakened and it finally awoke. I
 
 That was 800 years ago.
 
-As a world that came into existence by the Child's will alone, Bunraku has a short history. Even 
+As a world that came into existence by the Child's will alone, Bunraku has a short history. Even counting the time it existed as dream, Bunraku is less than 10,000 years old. Little time separates the oldest of races from the youngest. Elves and humans have shared the world for nearly their entire time there. It is also a world without some of the resources we're used to. There is no oil or coal, no fossil fuels to power industrial machines. Bunraku relies on its varied sources of magic for both mystical and technological uses.
 
-## The Monstrous Aren't Monsters
+That said, due to its strange, chaotic creation, though, Bunraku has seen great change over its short life. In its past lie shattered empires, fallen cities, and long-forgotten gods. Though it's a young world, its history is rich. 
+
+And like anything new, its future is very uncertain.
 
 ## Gods Are Real...But Are They Really Gods?
+
+## The Monstrous Aren't Monsters
 
 ## Magic is Both Old and New
  
