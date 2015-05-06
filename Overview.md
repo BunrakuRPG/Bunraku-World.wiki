@@ -34,7 +34,11 @@ Anger still seethes between the factions. It may only take a single spark to plu
 
 ## The Monstrous Aren't Monsters
 
-Though the world is largely ruled by the "noble races" -- those created by the gods at the dawn of the world -- in the years since Bunraku's creation, others have carved out homes. These beings, called by some the "monstrous races", are looked down upon by most civilizations. The goblinoid [[Bugbears]], lizard-like [[Kobolds]], and goliath [[Eretai]] populate much of Bunraku's eastern continent, and the demonic [[Tieflings]] can be found in the south.
+Though the world is largely ruled by the "noble races" -- those created by the gods at the dawn of the world -- in the years since Bunraku's creation, others have risen up. These beings, called by some the "monstrous races", are looked down upon by most civilizations. The goblinoid [[Bugbears]], lizard-like [[Kobolds]], and goliath [[Eretai]] populate much of Bunraku's eastern continent, [[Dragonborn]] hail from the west, and the demonic [[Tieflings]] can be found on the southern continent. How these races came to be remains a mystery, though many suspect The Wyrm's influence. Despite the perception amongst the noble races that these are lesser beings, dull-witted and dangerous, they are as vital a part of the world as any. Often treated as outcasts in human and elven lands, many of the monstrous races have built a home for themselves: the free city of Cobbleton.
+
+Since its founding in the last days of the dream, Cobbleton has grown to become one of the world's great powers. It is a chaotic, hectic city, but one known for being the home of one of the largest universities in Bunraku. It is also the birthplace of many of the world's techno-magical inventions, most notably the [[airship]]. All of this exists because of the dedication and cunning of races the rest of the world sees as inferior, and their success has led to the hatred and jealousy of many human nations. More than once, Cobbleton has had to defend itself in war against empires seeking to put the monstrous races back in their places.
+
+There is nothing monstrous about these races. Though they look different from the elder beings, they are neither inclined towards evil nor less capable than anyone else. Underestimate them at your own peril.
 
 ## Magic is Both Old and New
  
