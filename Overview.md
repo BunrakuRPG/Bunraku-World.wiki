@@ -1,6 +1,4 @@
-# Welcome to the world of Bunraku
-
-## What is Bunraku?
+# What is Bunraku?
 
 Bunraku is world on the cusp of the modern age, a world that has finally grown beyond the chaotic, dangerous years that followed its creation and is finally finding its way. It is a place of old magic and unfamiliar technology, of cosmic gods and humble spirits, of races both strange and familiar struggling to live together. Once the dream of a godlike Child, Bunraku is a world struggling to understand its place in a vast cosmos that may devour it before it can become whole.
 
