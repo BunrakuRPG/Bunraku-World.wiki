@@ -41,4 +41,5 @@ Since its founding in the last days of the dream, Cobbleton has grown to become 
 There is nothing monstrous about these races. Though they look different from the elder beings, they are neither inclined towards evil nor less capable than anyone else. Underestimate them at your own peril.
 
 ## Magic is Both Old and New
- 
+
+Magic has existed in Bunraku since its first days. Some power flows through the gods and Kami, usable only by those devoted to their service. But the raw power of the arcane is accessible by those with the knowledge or talent to tap into it. The earliest to harness this power were the wizards, who developed spells and formulae to create fantastic effects.
