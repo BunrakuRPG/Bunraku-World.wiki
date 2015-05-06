@@ -28,7 +28,9 @@ In time, the [[False Gods]] were thrown down, and through their death, something
 
 But in the years since The Child's waking, many in Bunraku have come to question whether the Kami are gods at all. For though Kami are powerful, they are limited. Many are tied to a small area, and others represent forces so small they are barely perceptible. Perhaps the Kami, some argue, are simply spirits -- or demons -- and deserve no worship at all. Perhaps they should instead be controlled or, failing that, destroyed. In fact, what are the First Gods but Kami tied to larger forces? Only The Shaper and The Wyrm, some believe, may truly be gods, and neither Shaper nor Wyrm have interceded in the world since The Child woke.
 
-So, though the gods of Bunraku have power and influence over the world, whether they should be seen as deities or simply another facet of the magical forces that power the world is a matter of heated debate. There has already been one war fought between the Deist and Arcanist factions, a war that shattered one of the most powerful empires in Bunraku's history and left hundreds of Kami destroyed.
+So, though the gods of Bunraku have power and influence over the world, whether they should be seen as deities or simply another facet of the magical forces that power the world is a matter of heated debate. There has already been one war fought between the Deist and Arcanist factions, a war that shattered one of the most powerful empires in Bunraku's history and saw hundreds of Kami destroyed.
+
+Anger still seethes between the factions. It may only take a single spark to plunge the world into another war.
 
 ## The Monstrous Aren't Monsters
 
