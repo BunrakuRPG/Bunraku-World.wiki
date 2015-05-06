@@ -22,7 +22,9 @@ And like anything new, its future is very uncertain.
 
 As Bunraku came to be, the Child, perhaps mirroring the religions of its own home, brought gods into the world. The first gods were [[The Shaper]], and [[The Wyrm]], one tasked with creation and the other with destruction, each tasked to balance the other. The Shaper brought four children into being: [[Cassandra]] from the stars, [[Telios]] from the sun, [[Luvian]] from the wind, and [[Tsukuyomi]] from the moon. Together with his children, The Shaper saw to the creation of the first races: Telios' [[Elves]], Tsukuyomi's [[Tsuki Utshushi]] (known as the Dark Elves), Luvian's [[Sengumi]], Cassandra's [[Tali'hi]], and The Shaper's own [[Nu'a]]. Shortly after, out of jealousy of The Shaper's ability to create, The Wyrm took an action that would haunt the world for thousands of years: It reached out of The Child's dreams and drew humans into the world as its own children.
 
+Such was the order of the world until the first war between the followers of The Shaper and that of The Wyrm. In the battle, The Wyrm was driven mad, and in its fury nearly rended the whole of the world. Only the sacrifice of Cassandra ended the war. But The Wyrm's madness and the death of a god shook The Child deeply, and the chaos allowed powerful beings from The Child's world to enter through the hole created by The Wyrm and supplant Bunraku's natural gods.
 
+In time, the [[False Gods]] were thrown down, and through their death, something new was born: the [[Kami]]. Like the gods, Kami were children of The Shaper, but their power and domains were smaller. Where the first gods held the power of the heavens, the Kami were tied to specific aspects of the world. Kami ranged in power from [[Susano'o]], lord of storms, to [[Sebaris]], tied to a single lake of the same name. 
 
 ## The Monstrous Aren't Monsters
 
