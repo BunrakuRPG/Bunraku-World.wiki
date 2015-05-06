@@ -34,5 +34,7 @@ Anger still seethes between the factions. It may only take a single spark to plu
 
 ## The Monstrous Aren't Monsters
 
+Though the world is largely ruled by the "noble races" -- those created by the gods at the dawn of the world -- in the years since Bunraku's creation, others have carved out homes. These beings, called by some the "monstrous races", are looked down upon by most civilizations. The goblinoid [[Bugbears]], lizard-like [[Kobolds]], and goliath [[Eretai]] populate much of Bunraku's eastern continent, and the demonic [[Tieflings]] can be found in the south.
+
 ## Magic is Both Old and New
  
