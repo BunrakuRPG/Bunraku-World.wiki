@@ -6,7 +6,7 @@ Life in Bunraku takes adventurers from sprawling cities to decaying ruins, from 
 
 ## Bunraku is a Young World
 
-It is said that the world of Bunraku began its life as the dream of a godlike Child, a being born in another world and put to sleep before it had the chance to lash out with with uncontrollable power. The Child dreamt of the world it was born to create, and though it slept, its power was so great that the world came into existence as if it were real. Millennia passed within the dream. Nations rose and fell, gods were born and killed, wars ranged and peace was forged...all within the sleeping Child's mind.
+It is said that the world of Bunraku began its life as the dream of a godlike [Child](The Child), a being born in another world and put to sleep before it had the chance to lash out with with uncontrollable power. The Child dreamt of the world it was born to create, and though it slept, its power was so great that the world came into existence as if it were real. Millennia passed within the dream. Nations rose and fell, gods were born and killed, wars ranged and peace was forged...all within the sleeping Child's mind.
 
 And then, one day, the spells binding the Child weakened and it finally awoke. In the moment of its waking, those living in the world it had dreamt called out to their creator and were heard. Bunraku became as real as the world which had birthed the child.
 
@@ -19,6 +19,10 @@ That said, due to its strange, chaotic creation, Bunraku has seen great change o
 And like anything new, its future is very uncertain.
 
 ## Gods Are Real...But Are They Really Gods?
+
+As Bunraku came to be, the Child, perhaps mirroring the religions of its own home, brought gods into the world. The first gods were [[The Shaper]], and [[The Wyrm]], one tasked with creation and the other with destruction, each tasked to balance the other. The Shaper brought four children into being: [[Cassandra]] from the stars, [[Telios]] from the sun, [[Luvian]] from the wind, and [[Tsukuyomi]] from the moon. Together with his children, The Shaper saw to the creation of the first races: Telios' [[Elves]], Tsukuyomi's [[Tsuki Utshushi]] (known as the Dark Elves), Luvian's [[Sengumi]], Cassandra's [[Tali'hi]], and The Shaper's own [[Nu'a]]. Shortly after, out of jealousy of The Shaper's ability to create, The Wyrm took an action that would haunt the world for thousands of years: It reached out of The Child's dreams and drew humans into the world as its own children.
+
+
 
 ## The Monstrous Aren't Monsters
 
