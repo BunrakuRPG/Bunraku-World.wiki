@@ -24,7 +24,9 @@ As Bunraku came to be, the Child, perhaps mirroring the religions of its own hom
 
 Such was the order of the world until the first war between the followers of The Shaper and that of The Wyrm. In the battle, The Wyrm was driven mad, and in its fury nearly rended the whole of the world. Only the sacrifice of Cassandra ended the war. But The Wyrm's madness and the death of a god shook The Child deeply, and the chaos allowed powerful beings from The Child's world to enter through the hole created by The Wyrm and supplant Bunraku's natural gods.
 
-In time, the [[False Gods]] were thrown down, and through their death, something new was born: the [[Kami]]. Like the gods, Kami were children of The Shaper, but their power and domains were smaller. Where the first gods held the power of the heavens, the Kami were tied to specific aspects of the world. Kami ranged in power from [[Susano'o]], lord of storms, to [[Sebaris]], tied to a single lake of the same name. 
+In time, the [[False Gods]] were thrown down, and through their death, something new was born: the [[Kami]] known as the Little Gods. Like the gods, Kami were children of The Shaper, but their power and domains were smaller. Where the first gods held the power of the heavens, the Kami were tied to specific aspects of the world. Kami ranged in power from [[Susano'o]], lord of storms, to [[Sebaris]], tied to a single lake of the same name. There are more Kami than any mortal can count and name, and many have found worshippers and followers across the world.
+
+But in the years since The Child's waking, many in Bunraku have come to question whether the Kami are gods at all.
 
 ## The Monstrous Aren't Monsters
 
