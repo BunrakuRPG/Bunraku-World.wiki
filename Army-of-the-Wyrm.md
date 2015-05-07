@@ -2,7 +2,7 @@
 
 It is difficult to discuss the Army of the Wyrm historically, for there have been many groups claiming the title over the years.  Other than their devotion to their god, [[The Wyrm]], they have little in common.
 
-The first recorded Army of the Wyrm arose 500 years ago.  They swept down from the far north, overtaking the kingdom of [[Winterfall]] before the civilized world knew what was upon them.  They were a mixed army of men and monsters, many of which had never been seen since the time of creation.  Their leader was warrior priest known now only as [[Cirein Croin]].  It is unlikely this is his true name, for the cirein croin is the Hibernian name for the Wyrm's great Leviathan.  It is surmised that Cirein was Hibernian because of this, but this is only speculation.
+The first recorded Army of the Wyrm arose 500 years ago.  They swept down from the far north, overtaking the kingdom of [[Reiflandt]] before the civilized world knew what was upon them.  They were a mixed army of men and monsters, many of which had never been seen since the time of creation.  Their leader was warrior priest known now only as [[Cirein Croin]].  It is unlikely this is his true name, for the cirein croin is the Hibernian name for the Wyrm's great Leviathan.  It is surmised that Cirein was Hibernian because of this, but this is only speculation.
 
 The war against this force, thought by some to be the only true Army of the Wyrm, lasted nearly two decades and resulted in the decimation of at least a dozen cities.  It was during this war that the nation of [[Veloria]] was lost, and when the land across the mountains, once the empire of [[Narcosium]], was occupied by the Wyrm's forces.  The [[Wyrm Temples]] were dedicated by the army as well.
 
