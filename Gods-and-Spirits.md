@@ -17,3 +17,11 @@
 ### [[Susano'o]]
 
 ### [[Inari]]
+
+# Dead Gods
+
+### [[Cassandra]]
+
+### [[Luvian]]
+
+### [[She of the Mists]]
