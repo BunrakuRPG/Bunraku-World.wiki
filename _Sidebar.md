@@ -1,3 +1,2 @@
-[[Timeline]]
-
-[[To-Do]]
+* [[Timeline]]
+* [[To-Do]]
