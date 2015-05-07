@@ -33,7 +33,7 @@ This is not to say that such a split is enforced.  A number of the greatest prie
 The Nu'a are notoriously poor chroniclers of any event not tied to their own spiritual growth.  Much has been written of the shaper, of the lives of priests and champions, but little exists about the founding of towns or their contact with other people.  A clear picture exists of the Nu'a as a people, but our understanding of Nu'a as a nation is a murky indeed.
 
 
-##Diaspora
+## Diaspora
 
 In 2 c.e., the rains stopped coming to the savanna.  What was thought to be only a seasonal event became dire as the drought entered its second year.  The wells dried, the crops began to perish and the animals migrated away from the traditional Nu'a hunting lands.
 
@@ -44,3 +44,19 @@ The Nu'a had too long been separate from the world.  Their intentions aside, the
 Never before had The Shaper delivered such a forceful call to his people.  Confused but obedient, the Nu'a followed their god's will with a heavy heart.  Would they be permitted to return to their homes in this generation?  Would any of them see the great savannas again?
 
 Today only a handful of Nu'a remain in the south.  Those too old or too stubborn did not leave, choosing instead to suffer the droughts in the homes they knew.  The others have scattered to the corners of the earth, taking residence among the other races as their god had commanded.  What purpose they were being asked to play was still unknown.  The Wyrm was ascending, this much was clear.  But what could an exiled people do to turn such a tide?
+
+
+***
+
+
+Rules:
+
+### NUA TRAITS
+**Abilty Score Increase:**  Charisma +2, Wisdom +1
+**Age:**
+**Alignment:**
+**Size:** Medium
+**Speed:**  Your base walking speed is 30 feet.
+**Darkvision:** 60 feet
+**Holy Ancestry:** You have resistance against Necrotic and Radiant damage.
+**Celestial legacy:** Light at 1st Level. Lesser Restoration at 3rd, then Daylight at 5th. Charisma for spellcasting roll.
