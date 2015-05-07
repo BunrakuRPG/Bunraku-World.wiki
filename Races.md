@@ -6,6 +6,8 @@
 
 ### [[Half-Elves]]
 
+### [[Nu'a]]
+
 ### [[Bugbears]]
 
 ### [[Kobolds]]
