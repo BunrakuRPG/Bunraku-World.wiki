@@ -48,9 +48,6 @@ Today only a handful of Nu'a remain in the south.  Those too old or too stubborn
 
 ***
 
-
-Rules:
-
 ### NUA TRAITS
 
 **Abilty Score Increase:**  Charisma +2, Wisdom +1
