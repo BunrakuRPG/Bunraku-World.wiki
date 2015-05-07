@@ -33,7 +33,7 @@ They also became politically active, using the power gained from their research 
 
 Strange rumors of this new Wyrm church persisted.  Despite their outwardly non-hostile actions, reports of well trained and equipped military units circulated.  Most priests traveled with guards too practiced in the art of combat to be mere soldiers.  No one, even the allies of the [[Way of the Wyrm]] doubted that [[Petros]] had an agenda, but none could guess at its nature or scope.  Yet his claws dug deep into the flesh of powerful men, giving him allies no champion had before.
 
-== Death ==
+# Death
 
 In the final days of the battle between The Shaper and The Wyrm, The Wyrm attempted to tip the balance by assaulting the Spire of the Shaper, that god's most holy location.  As [[Petros]] battled [[Lajon]] in the [[Farthest Room]], the Wyrm betrayed his champion and set into motion its true plan.
 
