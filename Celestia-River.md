@@ -1,4 +1,4 @@
-The largest river on the continent, beginning in the northern mountains of [[Winterfall]], it cuts southwest through the lands of [[Palomir]], [[Cobbleton]], [[Austaura]], [[Serensia]] and finally [[Isaria]] before emptying into the [[Western Sea]].
+The largest river on the continent, beginning in the northern mountains of [[Reiflandt]], it cuts southwest through the lands of [[Palomir]], [[Cobbleton]], [[Austaura]], [[Serensia]] and finally [[Isaria]] before emptying into the [[Western Sea]].
 
 The richest trade routes all use the Celestia River for at least part of their run.  The success of [[Serensia]] and [[Isaria]] is a direct result of their location along the great river.  It has also served as a natural barrier between civilized lands and the [[Wildlands]] in the times following the [[Great War]].  The second [[Army of the Wyrm]] was stopped by [[Johannes Mahler]] by using the river as a fortification.
 
