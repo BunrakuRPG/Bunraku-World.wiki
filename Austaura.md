@@ -1,0 +1,15 @@
+Austaura once ruled most of the world men, from the [[Celestia River]] on the east, to [[Isaria]] in the south, to [[Sebaris]] in the north and all the way to the [[Western Sea]].  For a brief time, even distant [[Hibernia]] paid tribute to Austaura.  The Austauran Empire rules this land for nearly 200 years, until the [[Great War]] 500 years ago.
+
+After the [[Army of the Wyrm]] was beaten back following the death of [[Cassandra]], Austauran dominance began to fade.  The [[Avar]] horse lords, never fully subjugated, began to attack Austauran cities in the north, twice sacking [[Sebaris]].  Isaria's commercial dominance as a port city had buoyed it through the war, and it was now richer and more powerful than its capital.  And the Austauran military was simply too weak to do anything about it.
+
+Over 100 years, Austauran fortune changed for the worse.  Hibernia was the first to go, separated from the empire by the Avar.  The loss of its tribute was the first domino to fall.  Two unchecked sieges left Sebaris resentful towards Austaura, and in -450 c.e. it rebelled.  Unable to field a military large enough to put down this insurrection, Austaura began to hire mercenaries from Avar and [[Serensia]].  Even this was not enough to crush Sebaris' revolution.
+
+Knowing Austaura could do nothing to stop it, [[Isaria]] demanded it be made the western capital of the Empire, equal to Austaura in power and prestige.  Needing the great port city, Austaura agreed.  Within another 50 years, Isaria's nominal independence became complete, and Austaura lost its richest city.
+
+By the start of the Cobbleton Era, Austaura no longer held even a single great city other than its capital.  Serensia became an independent power itself in -232 c.e., after changing hands between Isaria and Austaura numerous times.
+
+Centuries of weak emperors had done great damage to Austaura.  If not for the return of the [[Army of the Wyrm]] in -22 c.e., it would have been only a matter of time before Austaura itself fell to another.  Despite the loss of its eastern army in the final months of the war, their nearly single handed defeat of the Reapers had gained them significant prestige amongst the other enlightened races.  Elvish weaponry and Nu'a magic began to flow into Austaura.  And finally, a competent emperor, Jacob, took the throne in -15 c.e.
+
+For the next three decades, Austaura rebuilt itself into the greatest military force of all the human nations.  Its war academies were renowned, giving instruction to the greatest generals of the other kingdoms.  Even the failing of its greatest churches during the Purge did not halt the Austauran resurgence.
+
+Today, Jacob's younger brother, Gregory holds the throne, and it is said he has a mind for war greater even than his predecessor.  No longer reliant on mercenaries, it is rumored that Austaura has its eye once again on Sebaris and its rich iron mines.  But surely, with the shadow of the [[The Wyrm]] lengthening once more, Austaura could not be planning a war of conquest?
