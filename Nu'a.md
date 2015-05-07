@@ -52,11 +52,19 @@ Today only a handful of Nu'a remain in the south.  Those too old or too stubborn
 Rules:
 
 ### NUA TRAITS
+
 **Abilty Score Increase:**  Charisma +2, Wisdom +1
+
 **Age:**
+
 **Alignment:**
+
 **Size:** Medium
+
 **Speed:**  Your base walking speed is 30 feet.
+
 **Darkvision:** 60 feet
+
 **Holy Ancestry:** You have resistance against Necrotic and Radiant damage.
+
 **Celestial legacy:** Light at 1st Level. Lesser Restoration at 3rd, then Daylight at 5th. Charisma for spellcasting roll.
