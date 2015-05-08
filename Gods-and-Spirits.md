@@ -2,26 +2,68 @@
 
 ### [[The Shaper]] 
 
+Seen as the father and protector of the world.  The Shaper is believed to be the father of the race of [[Nu'a]] as well.  The world is his dominion and its protection is his responsibility.  Often portrayed as an elderly man in an elaborately decorated, golden library.
+
 ### [[The Wyrm]]
+
+Born in the same moment as the Shaper, the Wyrm unravels what the Shaper weaves.  Like the Shaper, the Wyrm was little worshiped for much of history.  Twice before in recent memory, though, a cult of Wyrm worshipers raised an army against the world. Now, the Wyrm is commonly believed dead, destroyed in the moment of The Child's waking. Still, there are those that believe it still lives, perhaps finally serving the role it was intended to. Others believe that, like Cassandra, the day will come when another god, perhaps a Kami, will rise to take its place. Portrayed as an amorphous draconic shadow.
 
 # The Greater Gods
 
 ### [[Tsukuyomi]]
 
+Lady of the Moon and creator of the [[Tsuki Utsushi]] - the Dark Elves.  A source of wisdom and calm to her followers.  Often viewed as aloof, she has rarely involved herself directly in earthly matters.  Portrayed as a youthful, beautiful woman made of pure moonlight.
+
 ### [[Telios]]
 
-### [[Qinglong]]
-
-# The [[Kami]]
-
-### [[Susano'o]]
-
-### [[Inari]]
-
-# Dead Gods
-
-### [[Cassandra]]
+Lord of the Sun and creator of the [[Elves]].  A warlord in some texts, and a king in others.  Telios fell out of favor among the Elves during the time of the False Gods, and his increased worship does not sit well with the  now powerless followers of the forgotten false elven god.  Never portrayed in humanoid form, he is viewed simply as a golden flame.
 
 ### [[Luvian]]
 
-### [[She of the Mists]]
+Lord of the Sky, now deceased.  During the time of the false gods, the Elvish false god attempted to assassinate Telios, but as the sky stands before the sun, Luvian stepped before the arrow of the false god and took the deathblow himself.  He has no race that is his, but the [[Sengumi]] claim to be the children of both Luvian and Tsukiyomi, who were once lovers.  No images of Luvian exist.  His temples were torn down and his artifacts smashed following his death.
+
+### [[Cassandra]]
+
+Lady of the Stars and creator of the [[Talihi]].  She is now deceased.  In the first great war against the Wyrm long ago, Cassandra sacrificed herself to save the world from the Wyrm.  It is said a single tear fell from her upon her death and came to the earth.  A town now stands in that place, and it is said a [[Star Dragon]], the only one of its kind, is all that remains of her legacy.  Portrayed as crown of stars.
+
+### [[Seiryū]]/Qinglong
+
+The Azure Dragon of the Stars, inheritor to the powers of [[Cassandra]].  Following the Ausarian Revolt which placed the Celestial Monarchy on the throne, the [[Star Dragon]] ascended to his place in Cassandra's kingdom.  It is believed that the Dragonborn of the east are the children of Qinglong, and they worship him as such.
+
+Born from the power of Cassandra's sacrifice, as a single tear fell to the world in the form a dragon's egg. From that egg hatched the [[Star Dragon]], who grew in in power until the day when the three aspects of its mother -- the tear, the Star Sword, and the Starheart -- were joined and the Star Dragon rose as Qinglong, Dragon of the Stars, the first being to ascend to the power of the first gods.
+
+# The [[Kami]]
+
+Following the death of the false gods, a multitude of new gods, referred to as the Kami, or as the Children of the Shaper and the Wyrm, began to arise across the world.  There are believed to be thousands, perhaps millions of these kami.  Some powerful, some so small they might never be noticed.  It would be impossible to name them all, but here are those that have made their impression on the world.  Whether they represent aspects of the world, or if the world is constructed of their aspects is a matter of debate.
+
+### [[Kamigami]]
+
+The eight million gods of the world, the host of unnamed Kami who rule the small places in the world.  The Kami have developed a following of their own since they came into the world.  Many believe there are no true differences between the gods and the Kami, but are in fact all facets of the same gem. They believe that all of the spirits of the world should be listened to and respected.
+
+### [[Susano'o]]
+
+Kami of the storms, portrayed as a fierce man with flowing black hair and dressed as a samurai.  He is considered to have a hot temper, which is reflected in his followers.
+
+### [[Inari]]
+
+The wise fox of the harvest, the protector of those without power to protect themselves.  Most commonly portrayed as a woman armed with a long, thin sword in a kimono, but also as a similarly armed man, or as a bright copper-colored fox.  Popular in the city of Isaria and in Hibernia.
+
+### [[Otohime]] 
+
+Princess of the deep places, she rules the most ancient of tunnels beneath the ground.  Her followers are dangerous, for she is not tied to the ways of the modern world, but of ancient and primeval forces.
+
+### [[Soma]]
+
+Kami of Dreams, Lord of Possibilities.  Soma is one of the first of the Kami to attract followers.  His first priest, Dogen-Za, was one of the most noted thinker of the years just prior to the death of the [[Wyrm]].  Soma's worshipers are viewed more as a cult than a church, due to their common use of hallucinogenic drugs and ecstatic rituals.
+
+### [[Sucellos]]
+
+The Striker, patron of mercenaries, pirates and bar room brawlers.  Though he has a reputation as a god of dishonorable thugs, his closest followers are disciplined warriors who believe in the purity of physical combat.  Though many pay him homage just in the hopes of winning a fight they shouldn't have picked, the true devoted are fighters to be feared.
+
+### [[Rulos]]
+
+Devourer of souls.  The beast of the deep places has few followers, but has found devotion amongst those with such a desire for revenge that they'd damn the souls of their enemies to be the food of dark gods.  The most devoted of Rulos are the exiled Elves of Isaria.  Kicked out of their home for siding with a false god against [[Telios]] centuries before, they use the power of this terrible god to seek retribution.
+
+### [[The Pale Lady]]
+
+A Kami whose name was never known, who rose up to solidify the power of order, of The Shaper, and ensure that the chaos of The Wyrm and its Kami could never again threaten the world. She gathered followers in the deserts of the south and attempted to take the city of [[Bat Nabi]], home of the Shaper's first temple on Bunraku. There, she intended to draw power from the realm of her creator and create an eternal empire. Defeated and destroyed during the [[Seige of Bat Nabi]] by Marquis, a paladin of Inari, she was one of the first kami to die. The damage she caused led to a great shift in power in the south, shattering [[Isaria]]'s dominance and allowing the rise of the Serensian Empire. The [[Arcanist]] faction formed as a result of her assault, giving fuel to those who wished to destroy or control the Kami so no spirit could ever again cause so much damage.
