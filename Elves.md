@@ -26,23 +26,26 @@ The Elves do not die of natural causes.  Barring violent death, the Elves will s
 It is said by some that only in [[Palomir]], the place that birthed the Elves, can they return to their creator.
 
 
-# The Elves in the Age of Cobbleton
+# Elves at the Dawn of the Age of Cobbleton
 
 Long considered one of the noblest and most trustworthy of the enlightened races, the Elves suffered a significant reversal of fortune following the [[Battle of Cobbleton]]  Prior to the battle, a summons was issued to all in range of the city. The [[Army of the Wyrm]] had taken [[Cobbleton]].  The place of their next attack was unknown, but it would surely come soon.  The only chance would be to assault them before they had gained their full strength.   A number of races answered the call.  Even the [[Tsuki Utsushi]], whose armies had been absent from the surface world for centuries at least.  The only race to not assist was the Elves.
 
 When the dust had settled from the battle, the victorious allies looked to the forest of [[Palomir]] with resentment.  Why, in their hour of need, had the Elves ignored their calls?
 
-The full answer is not known to this day, but there has been speculation.  When, in 4 c.e., it became clear that the remnants of the [[Army of the Wyrm]] had found sanctuary with the Elves, most thought the [[Wyrm]] had made alliance with the Elves prior to the battle.
+The full answer is not known to this day, but there has been speculation.  When, in 4 c.e., it became clear that the remnants of the [[Army of the Wyrm]] had found sanctuary with the Elves, most thought the Wyrm had made alliance with the Elves prior to the battle.
 
-They were close to the truth.  Long before the [[Battle of Cobbleton]], [[Johannes|Johannes Maher]] visited his Elvish wife [[Alatriel]] and told to her what he had learned in the [[Wyrm Temples#The Temple of the Rift|Temple of the Rift]].  The truth that [[Johannes]] told her so disturbed [[Alatriel]] that she retreated into her study for years.  When she emerged, she told the eldest of their race the same truth.
-
-No one knows exactly what [[Johannes]] and [[Alatriel]] discussed, or what truth she then passed on to her people, but it drove the Elves into an introverted seclusion from which they have still not emerged.  Their current alliance with the [[Way of the Wyrm]] is surely tied to this.
-
+They were close to the truth.  Long before the [[Battle of Cobbleton]], [[Johannes Maher]] visited his Elvish wife [[Alatriel]] and told to her what he had learned in the [[Wyrm Temples]].  The truth that [[Johannes]] told her, that the world was merely the dream of a godlike child, so disturbed [[Alatriel]] that she retreated into her study for years.  When she emerged, she told the eldest of their race the same truth.
 
 # Civil War
 
-The support of the [[Way of the Wyrm]], coupled with the continued dominance of the former priests of the [[False Gods|False God of the Elves]], has led to an unprecedented situation: an Elvish civil war.
+The support of the [[Way of the Wyrm]], coupled with the continued dominance of the former priests of the [[False Gods|False God of the Elves]], led to an unprecedented situation: an Elvish civil war.
 
-In 9 c.e., an elvish secret police, called the [[Velloc]], was formed to prevent those too taken by despair from causing harm to their people.  Two years later, [[Cathadriel]], a priestess of [[Telios]], was the first Elf to be executed by her own people.
+In 9 C.A., an elvish secret police, called the [[Velloc]], was formed to prevent those too taken by despair from causing harm to their people.  Two years later, [[Cathadriel]], a priestess of [[Telios]], was the first Elf to be executed by her own people.
 
-The division worsened from there, until in 16 c.e., [[Katrina|Katrina Mahler]] declared the leaders of the Elves corrupted by the [[Wyrm]] and led those opposed to them into civil war.  The war has raged for 4 years, leading to the deaths of hundreds of Elves.  If a resolution is near, no one, not Elf nor Human, can see it.
+The division worsened from there, until in 16 C.A., [[Katrina Mahler]] declared the leaders of the Elves corrupted by [[The Wyrm]] and led those opposed to them into civil war.  The war raged for 4 years, leading to the deaths of hundreds of Elves. It ended in the final days of the dream, and for the first time since the False Gods split the Elvish people, their culture began to heal.
+
+# Ruin and Diaspora
+
+When Austaura's rivalry with Cobbleton erupted in war, the Elves found themselves caught in the middle. Despite long trading ties with Austaura, their friendship with Cobbleton was a deep one. Though they tried to remain neutral, they were eventually swept up in the conflict. Austaura, unable to cross the Celestia River south of Cobbleton, sought passage through Palomir. The Elves, unwilling to take sides, declined. Austaura did not take their refusal kindly. The Austauran army marched into Palomir, calling on Elven factions friendly to them. Having maintained only a small military since the end of the dream, there was little the Elves could do to resist. Austaura was eventually stopped with the help of Cobbleton, but in spite, Austaura burned Palomir to the ground during its retreat.
+
+Th Elves ended the war without a home, and with much of their already dwindling population killed in the conflict. They spread out through the kingdoms of the world, seeking homes wherever they could be found. Over the past century, Elves have increasingly entered into relationships with humans, and so the number of Half-Elves has skyrocketed.
