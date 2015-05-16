@@ -18,7 +18,7 @@
 
 * Sassani is formed.
 * The Sengumi are born from Tsukuyomi & Luvian.
-* The second war of the [Elemental Lords](Elemental Lords).  Once again, they are put to sleep, but this time they cause great damage before returning to their slumber.
+* The second war of the [Elemental Lords](Elemental Lords).  Once again, they are put to sleep, but this time they cause great damag* e before returning to their slumber.
 
 ###-5000 C.A.
 
@@ -604,10 +604,10 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 ###515 C.A.
 
 * With the Arcanist war finally over, Bagath decides to once again give up power. This time, though, he passes laws to eliminate the position of Chancellor entirely, giving all control to the council. The new council is made up of two members of the following delegations:
-** Merchants (chosen by merchant houses)
-** Religious (chosen by leaders of Cobbleton's churches)
-** Militia (voted on by all members of Cobbleton's militia)
-** Engineers (chosen by the craft and engineering guilds)
+  * Merchants (chosen by merchant houses)
+  * Religious (chosen by leaders of Cobbleton's churches)
+  * Militia (voted on by all members of Cobbleton's militia)
+  * Engineers (chosen by the craft and engineering guilds)
 
 ###560 C.A.
 
@@ -651,3 +651,15 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 ###671 C.A.
 
 * The Tsuki Utsushi, under the command of the militant Lord Ishirō, flood out of their homes and capitalize on Cobbleton’s post-war weakness to take the southern swamp, enslaving the frog people and kobolds in the area after discovering a rich vein of Velorium in the area.
+
+###780 C.A.
+
+* The [[Spirit Engine]] is invented by Eretai mages and engineers in Cobbleton. It is similar to the power source of modern airships, but much smaller and capable of driving mechanical devices.
+
+###784 C.A.
+
+* The first [[Spirit Carriage]] is tested on Cobbleton streets. It is said to be a replacement for horse-driven carriages, capable of allowing speedy land travel without the unmanageable expense of airship upkeep. Though its range is limited by the engine's spells to be refreshed every few weeks, hopes are high. The Carriage quickly becomes a symbol of status for wealthy citizens and businesses.
+
+###790 C.A.
+
+* The Council of Cobbleton, under pressure by the growing power of Eretai and Utsushi Enchanters, approve them as a new delegation onto the council, bringing its total membership to ten.
