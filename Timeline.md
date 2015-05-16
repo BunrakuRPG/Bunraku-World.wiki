@@ -510,6 +510,10 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 
 * Envoys from the Dragonborn nation of Greater Qing, the dominant power on the western continent, are sent to Austaura to learn about their patron god, Seirū, who may be the same as their own god Qinglong. 
 
+###202 C.A.
+
+* A group led by Inari's paladin Marquis discovers an artifact, a crown, capable of lifting the Eretai curse brought on centuries before. In return for promises of peace, they turn the crown over to Eretai leaders.
+
 ###204 C.A.
 
 * Siege of Bat Nabi.
@@ -521,9 +525,13 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 * Weakened by the war against the Pale Lady, Isarian and Austauran forces are forced to retreat from their holdings in the southern desert.
 * Bagath is coaxed into accepting the chancellorship of Cobbleton once again due to the unrest following the Pale Lady's war. Chancellor Shibata, the city's first Utsushi leader, willingly abdicates to allow Bagath to lead the city through this difficult time.
 
+###210 C.A.
+
+* The city of Kyphora is refounded by the Eretai, and the new nation fills much of the power vacuum left in the far south left after Isaria's and Austaura's withdrawal.
+
 ### 219 C.A.
 
-* Serensian forces move south, and their occupation of Nu’a lands begins. Only Bat Nabi remains independent.
+* Serensian forces move south, and their occupation of Nu’a lands begins. Bat Nabi remains independent, and Serensia does not attempt to move into Eretai lands.
 
 ###225 C.A.
 
