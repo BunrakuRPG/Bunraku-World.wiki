@@ -553,7 +553,7 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 
 ###451 C.A.
 
-* Serensian citizens appalled by the destruction form the Deist faction and attempt to gain enough control over the Republic to force tolerance. For years, they gain strength, but are continually blocked by the richer and more entrenched Arcanists.
+* Serensian citizens, appalled by the destruction, form the Deist faction and attempt to gain enough control over the Republic to force tolerance. For years, they gain strength, but are continually blocked by the richer and more entrenched Arcanists.
 
 ###460-462 C.A.
 
