@@ -564,6 +564,10 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 
 * A new Temple of Inari is founded in Cobbleton by [[Mathilde Paré]], appointed leader of the [[Order of Marquis]] after the paladins were decimated in Isaria. Mathilde, having been stationed in Cobbleton, survived to resurrect the order, and welcomed the church's remaining followers into their new home.
 
+###400 C.A
+
+* Kyphora, having recovered much of its old arcane knowledge, begins trading with its nearest neighbor, Serensia. Its support further increases the power of Serensia's Arcanist faction.
+
 ###412 C.A.
 
 * The Seekers, an Arcanist force intended to hunt down and slay any potentially dangerous Kami, are formed and trained in Serensia.
@@ -597,7 +601,8 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 
 ###475 – 513 C.A.
 
-* Serensian Civil War between Arcanist and Deist factions. The Serensian Republic tears itself to pieces as decades of anger at Seeker atrocities boils over. Though there are lulls in the war, each proves to be a false peace. 
+* Serensian Civil War between Arcanist and Deist factions. The Serensian Republic tears itself to pieces as decades of anger at Seeker atrocities boils over. Though there are lulls in the war, each proves to be a false peace.
+* Kyphora sides with the Arcanists, trading enchanted weapons for Serensian gold and velorium.
 
 ### 478 C.A.
 
@@ -667,6 +672,7 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 ###784 C.A.
 
 * The first [[Spirit Carriage]] is tested on Cobbleton streets. It is said to be a replacement for horse-driven carriages, capable of allowing speedy land travel without the unmanageable expense of airship upkeep. Though its range is limited by the engine's spells to be refreshed every few weeks, hopes are high. The Carriage quickly becomes a symbol of status for wealthy citizens and businesses.
+* The need for velorium in the creation of the Spirit Engine largely restricts its manufacture to Cobbleton, as it is one of the only two nations with a ready supply. The Utsushi nation, on the other hand, seem disinterested in technomagical innovations.
 
 ###790 C.A.
 
