@@ -665,6 +665,14 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 
 * The Tsuki Utsushi, under the command of the militant Lord Ishirō, flood out of their homes and capitalize on Cobbleton’s post-war weakness to take the southern swamp, enslaving the frog people and kobolds in the area after discovering a rich vein of Velorium in the area.
 
+###682 C.A.
+
+* The Eretai military stages a coup in Kyphora, executing the king and putting their leader, General Garai in charge. Kyphora's Scholars, seen as elitists tyrants, are deposed from all seats of power and put under command of military leaders.
+
+###702 C.A.
+
+* Kyphora closes its borders to outside trade. In the months before this occurs, many Eretai scholars flee to Cobbleton to escape the military rule.
+
 ###780 C.A.
 
 * The [[Spirit Engine]] is invented by Eretai mages and engineers in Cobbleton. It is similar to the power source of modern airships, but much smaller and capable of driving mechanical devices.
