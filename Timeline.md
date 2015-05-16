@@ -489,3 +489,133 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 ###21 C.A.
 
 * The battle at the Great Stone. Petros and [Lajon](Lajon) kill Amandeos. Stellvia is freed from the taint of the Wyrm. Petros accepts the power of the Stone and takes [Lajon](Lajon)'s death as his own.
+
+###142 C.A.
+
+* Lord Uster IV, Duke of Dragonfleet is named admiral of all Austauran draconic forces and tasked with creating a standing force of dragon riders. This is done in response to Cobbleton’s invention of the airship and fear of being unable to match its future air power.
+
+###186 C.A.
+
+* Envoys from the Dragonborn nation of Greater Qing, the dominant power on the western continent, are sent to Austaura to learn about their patron god, Seirū, who may be the same as their own god Qinglong. 
+
+###204 C.A.
+
+* Siege of Bat Nabi, death of the Pale Lady.
+
+###208 C.A.
+
+* Weakened by the war against the Pale Lady, Isarian and Austauran forces are forced to retreat from their holdings in the southern desert.
+
+### 219 C.A.
+
+* Serensian forces move south, and their occupation of Nu’a lands begins. Only Bat Nabi remains independent.
+
+###225 C.A.
+
+* Seeing the damage caused by a single Kami, the Arcanist faction forms in Serensia. It is dedicated to controlling the Kami.  Though small, it makes early political gains in the Serensian Republic.
+
+###267-271 C.A.
+
+* First Serenian/Isarian War.
+* Serensian forces attempt to take the trade city of Gallo. Though the war ends in a stalemate, Isaria’s inability to decisively halt the Serensian advance is seen as a sign of weakness.
+
+###311-312 C.A.
+
+* Second Serensian/Isarian War. 
+* After an eight month siege, Serensia finally takes Gallo, and forces peace terms on Isaria that includes annual tribute payments.
+
+###372-380 C.A.
+
+* Serensian’s largely Arcanist-led government declares war on Isaria due to its close ties with powerful Kami and kamigami churches. The battle rages for nearly a decade, with ground gained and lost, until Serensia’s greater wealth allows it to succeed in its war of attrition.
+
+###380 C.A.
+
+* The Fall of Isaria. Serensian forces march into the capital city of Isaria. For over a week, the army loots and destroys the city, carting off many of Isaria’s ancient and valuable artifacts.
+* The last battle of the war is fought at the Church of Inari between its paladins and a large Arcanist force. Despite inflicting heavy losses, the church is burned, and Inari’s remaining followers are forced to flee.
+
+###384 C.A.
+
+* A new Temple of Inari is founded in Cobbleton by [[Mathilde Paré]], appointed leader of the [[Order of Marquis]] after the paladins were decimated in Isaria. Mathilde, having been stationed in Cobbleton, survived to resurrect the order, and welcomed the church's remaining followers into their new home.
+
+###412 C.A.
+
+* The Seekers, an Arcanist force intended to hunt down and slay any potentially dangerous Kami, are formed and trained in Serensia.
+
+###415-450 C.A.
+
+* A time known to Kami worshipers in Serensian land as the Terror. For decades, Seekers root out and execute clerics and paladins, as well anyone believed to support their gods. 
+* By the end of the Terror, dozens of kami have been destroyed by Seekers. Many churches are forced out of Serensia, and leave to find new homes in other lands, like Cobbleton, Austaura, or Bat Nabi. Kami tied to the land itself are unable to escape their fates.
+
+###449 C.A.
+
+* The One Year War between Austaura and Sebaris, begun when Sebaran operatives burn down an Austauran dragon rider training ground, killing 4 dragons and over fifty soldiers and workers. 
+* Despite evidence that the operatives acted without authorization, Austaura crushes the Sebaran military and takes their capital, effectively eliminating Sebaris as a state.
+
+###451 C.A.
+
+* Serensian citizens appalled by the destruction form the Deist faction and attempt to gain enough control over the Republic to force tolerance. For years, they gain strength, but are continually blocked by the richer and more entrenched Arcanists.
+
+###460-462 C.A.
+
+* Plague and famine strike the Avar. 
+* Austaura uses the advantage to occupy Avar lands. Over two years, the nobadic tribes are broken, cities are started in the grasslands, and thousands of Avar warriors killed.
+
+###474 C.A.
+
+* After supposedly finding evidence of collusion between Deists and dangerous Kami, the house of the founder of the movement, Atello Po, is burned in Serensia. His family is trapped inside in the fire, as are a number of his friends. All die.
+
+###475 – 513 C.A.
+
+* Serensian Civil War between Arcanist and Deist factions. The Serensian Republic tears itself to pieces as decades of anger at Seeker atrocities boils over. Though there are lulls in the war, each proves to be a false peace. 
+
+### 478 C.A.
+
+* Hibernia signs a treaty with Austaura to become a tributary state before Austaura can find an excuse to subdjugate them militarily.
+
+### 514 C.A.
+
+* The Treaty of Gallo. After years of being unable to gain advantage over each other, Arcanist and Deist leaders gather in Gallo to end the war. Negotiations last for most of a year, and the resulting treaty effectively dissolves Serensia’s empire.  
+* The city of Serensia itself returns to its pre-Pale Lady size and power, while its holdings are divided into independent city-states. Some of those states remain Arcanist, while others return to worship banned for years by the Seekers. 
+* One of the now independent states is centered on the former city of Isaria, renamed Lorenzia after General Lorenzo Molin, who conquered the city for Serensia. It retains the name Lorenzia even in its independence.
+
+###560 C.A.
+
+* A Dragonborn fleet lands on the coast near Hibernia, led by General Nurhaci. She demands the freedom of all dragons in service to Austaura. They are refused.
+
+###560-564 C.A.
+
+* The Hibernian War, waged between Nurhaci and the Austauran army. 
+* Despite greater numbers, Austaura’s forces are stretched too far to defeat Nurhaci on land. Worse, the Dragonfleet proves ineffective against Nurhaci’s forces, who seem to possess the ability to communicate with and turn back dragons attacking them. 
+* Hibernia falls to Nurhaci, but she is unable to make further gains against Austaura’s overwhelming land army.
+
+###598 C.A.
+
+* The nation of Reiflandt, under King Arnulf, begins to rebuild cities destroyed nearly a millennia ago in the Great War. Its restoration is aided by close trade ties with Cobbleton, as well as decades of slow warming as the little ice age that followed the Great War begins to abate.
+
+###612-613 C.A.
+
+* The Frost War, waged between Austaura and Reiflandt over lands once held by northern Avar tribes. 
+* Cobbleton airships join the war, allowing Reiflandt to withstand the assault. The war ends in a stalemate.
+
+###643 C.A.
+
+* Emperor Gregory XI of Austaura, stung by his father’s humiliation at the hands of Cobbleton and Reiflandt, orders the Dragonfleet to blockade the Celestia River against Cobbleton trading airships. Tensions between the nations mount quickly.
+
+###649 C.A.
+
+* Cobbleton airships are caught crossing the Celestia River by a force of dragon riders. Despite attempts to disengage peacefully, the dragons attack and destroy all ships. War is declared between the nations.
+
+###650-654 C.A.
+
+* Cobbleton/Austaura War. Unable to cross the Celestia River south of Cobbleton, Austauran forces attack [[Palomir]] in the hopes of crossing the river at Sylvanus. Elven allies in the western forest join the assault, while [[Hamani]], still friendly with Cobbleton, resists. 
+* The Dragonfleet, frustrated by Elven forces using trees as cover, begin burning Palomir. Hamani is taken and utterly destroyed, and Elven and Cobbleton forces are pushed back against the river.
+
+###654 C.A.
+
+* The Battle of Hamani – Bagath, having given up control of Cobbleton to its council long before, returns to take command of its forces. His wrath at the destruction of Palomir fuels a ferocious attack that pushes Austaura back to its own borders.
+* The ancient trees of Palmoir destroyed, the Elves are left without a home. The [[Elvish Diaspora]] begins, sending the few remaining Elves into human and Nu’a lands in search of new homes. Over the following years, there is a sharp rise in the number of Half Elves as Elves attempt to preserve their race any way they can.
+* Bagath abdicates power once again and has not been seen since.
+
+###671 C.A.
+
+* The Tsuki Utsushi, under the command of the militant Lord Ishirō, flood out of their homes and capitalize on Cobbleton’s post-war weakness to take the southern swamp, enslaving the frog people and kobolds in the area after discovering a rich vein of Velorium in the area.
