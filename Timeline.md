@@ -430,7 +430,7 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 ** Building planners notice older buildings that survived are too close to others, this probably fueled the fires during the war.  People are asked to spread further out as newcomers move into Cobbleton.
 ** Workers start constructing buildings and homes on their own, but require sanction by Cobbleton officials.
 
-### 11 c.e
+### 11 C.A.
 
 * The last ship of Talihi arrive in Isaria.
 * The Velloc begin to execute Elves guilty of treason. It is the first time the elves have ever practiced a death penalty against their own kind.
@@ -490,9 +490,21 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 
 * The battle at the Great Stone. Petros and [Lajon](Lajon) kill Amandeos. Stellvia is freed from the taint of the Wyrm. Petros accepts the power of the Stone and takes [Lajon](Lajon)'s death as his own.
 
+###32 C.A.
+
+* The University of Cobbleton is completed, specializing in education in the arcane arts and research into the same. Sorcerers from across the continent flock to Cobbleton.
+
+###80 C.A.
+
+* Bagath, having ruled Cobbleton for decades, creates a council made up of elected officials from Cobbleton's many factions. The leadership position is changed to a Chancellorship elected by the council. Though he hopes to step down, the council continues to appoint him to the position.
+
 ###142 C.A.
 
 * Lord Uster IV, Duke of Dragonfleet is named admiral of all Austauran draconic forces and tasked with creating a standing force of dragon riders. This is done in response to Cobbleton’s invention of the airship and fear of being unable to match its future air power.
+
+###160 C.A.
+
+* Afraid Cobbleton will fall without him if it doesn't fully accept power for itself, Bagath refuses another nomination. Chancellor Stone becomes the first Bugbear leader of Cobbleton since its founding.
 
 ###186 C.A.
 
@@ -507,6 +519,7 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 ###208 C.A.
 
 * Weakened by the war against the Pale Lady, Isarian and Austauran forces are forced to retreat from their holdings in the southern desert.
+* Bagath is coaxed into accepting the chancellorship of Cobbleton once again due to the unrest following the Pale Lady's war. Chancellor Shibata, the city's first Utsushi leader, willingly abdicates to allow Bagath to lead the city through this difficult time.
 
 ### 219 C.A.
 
@@ -515,6 +528,10 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 ###225 C.A.
 
 * Seeing the damage caused by a single Kami, the Arcanist faction forms in Serensia. It is dedicated to controlling the Kami.  Though small, it makes early political gains in the Serensian Republic.
+
+###230 C.A.
+
+* Once again, Bagath refuses the nomination. He leaves the city shortly after, and is not heard from for some time. Chancellor Shibata is returned to power.
 
 ###267-271 C.A.
 
@@ -548,6 +565,10 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 * A time known to Kami worshipers in Serensian land as the Terror. For decades, Seekers root out and execute clerics and paladins, as well anyone believed to support their gods. 
 * By the end of the Terror, dozens of kami have been destroyed by Seekers. Many churches are forced out of Serensia, and leave to find new homes in other lands, like Cobbleton, Austaura, or Bat Nabi. Kami tied to the land itself are unable to escape their fates.
 
+###420 C.A.
+
+* Bagath returns from parts unknown, worried about the rise of the Arcanist faction and the Terror they've instituted. He willingly accepts nomination to Chancellor and begins programs to allow priests and paladins to relocate their centers of worship to Cobbleton.
+
 ###449 C.A.
 
 * The One Year War between Austaura and Sebaris, begun when Sebaran operatives burn down an Austauran dragon rider training ground, killing 4 dragons and over fifty soldiers and workers. 
@@ -579,6 +600,14 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 * The Treaty of Gallo. After years of being unable to gain advantage over each other, Arcanist and Deist leaders gather in Gallo to end the war. Negotiations last for most of a year, and the resulting treaty effectively dissolves Serensia’s empire.  
 * The city of Serensia itself returns to its pre-Pale Lady size and power, while its holdings are divided into independent city-states. Some of those states remain Arcanist, while others return to worship banned for years by the Seekers. 
 * One of the now independent states is centered on the former city of Isaria, renamed Lorenzia after General Lorenzo Molin, who conquered the city for Serensia. It retains the name Lorenzia even in its independence.
+
+###515 C.A.
+
+* With the Arcanist war finally over, Bagath decides to once again give up power. This time, though, he passes laws to eliminate the position of Chancellor entirely, giving all control to the council. The new council is made up of two members of the following delegations:
+** Merchants (chosen by merchant houses)
+** Religious (chosen by leaders of Cobbleton's churches)
+** Militia (voted on by all members of Cobbleton's militia)
+** Engineers (chosen by the craft and engineering guilds)
 
 ###560 C.A.
 
