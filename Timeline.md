@@ -500,7 +500,9 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 
 ###204 C.A.
 
-* Siege of Bat Nabi, death of the Pale Lady.
+* Siege of Bat Nabi.
+* The forces of the rogue Kami known as the Pale Lady surround Bat Nabi in an attempt to control the First Temple of the Shaper.
+* A force led by Marquis, paladin of [[Inari]], face the Pale Lady at the entrance of the temple and defeat her. The Pale Lady is the first Kami known to die at the hands of a mortal.
 
 ###208 C.A.
 
