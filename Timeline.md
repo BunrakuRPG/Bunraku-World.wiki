@@ -488,11 +488,15 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 
 ###21 C.A.
 
-* The battle at the Great Stone. Petros and [Lajon](Lajon) kill Amandeos. Stellvia is freed from the taint of the Wyrm. Petros accepts the power of the Stone and takes [Lajon](Lajon)'s death as his own.
+* The battle at the Great Stone in [[Narcosium]]. Petros and [Lajon](Lajon) kill Amandeos. Stellvia is freed from the taint of the Wyrm. Petros accepts the power of the Stone and takes [Lajon](Lajon)'s death as his own.
 
 ###32 C.A.
 
 * The University of Cobbleton is completed, specializing in education in the arcane arts and research into the same. Sorcerers from across the continent flock to Cobbleton.
+
+###65 C.A.
+
+* Narcosium's status as an autonomous state under Cobbleton's protection is formalized. Narcosium will have a government of its own, and will handle its own internal affairs, while staying tied to Cobbleton when dealing with outside nations.
 
 ###80 C.A.
 
@@ -513,6 +517,7 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 ###202 C.A.
 
 * A group led by Inari's paladin Marquis discovers an artifact, a crown, capable of lifting the Eretai curse brought on centuries before. In return for promises of peace, they turn the crown over to Eretai leaders.
+* Narcosium settles the site that once held the Wyrm's Temple of the Rift, tearing the structure down to its foundations and allowing Shaper priests time to reconsecrate the grounds. Four hundred settlers, mostly human, make the site their home. The settlement is named Umi, after the town that was destroyed to build the temple.
 
 ###204 C.A.
 
@@ -528,6 +533,14 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 ###210 C.A.
 
 * The city of Kyphora is refounded by the Eretai, and the new nation fills much of the power vacuum left in the far south left after Isaria's and Austaura's withdrawal.
+
+###211 C.A.
+
+* Umi settlement's crops fail for the third year in a row. Famine strikes those unable to afford food shipped from Narcosium.
+
+###213 C.A.
+
+* Umi settlement is abandoned and deemed unlivable by its former inhabitants.
 
 ### 219 C.A.
 
