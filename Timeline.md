@@ -577,9 +577,17 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 
 * A new Temple of Inari is founded in Cobbleton by [[Mathilde Paré]], appointed leader of the [[Order of Marquis]] after the paladins were decimated in Isaria. Mathilde, having been stationed in Cobbleton, survived to resurrect the order, and welcomed the church's remaining followers into their new home.
 
+###398 C.A.
+
+* Cobbleton and Narcosium decide to attempt resettlement in Umi, this time sending a dozen priests and sorcerers with the settlers to determine if the crop failures are mystical in nature.
+
 ###400 C.A
 
 * Kyphora, having recovered much of its old arcane knowledge, begins trading with its nearest neighbor, Serensia. Its support further increases the power of Serensia's Arcanist faction.
+
+###408 C.A.
+
+* After ten years of stable crops, Umi is deemed a success and additional settlers are allowed to move to the new village.
 
 ###412 C.A.
 
@@ -608,6 +616,10 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 * Plague and famine strike the Avar. 
 * Austaura uses the advantage to occupy Avar lands. Over two years, the nobadic tribes are broken, cities are started in the grasslands, and thousands of Avar warriors killed.
 
+###471 C.A.
+
+* Contact with Umi is lost as no word from the settlement us heard for over a month, and all messengers sent to it do not return. Cobbleton's intelligence force, the [[Silver Hand]], is sent to investigate. They arrive to find the village empty without any sign of a struggle or indications of the residents leaving.
+
 ###474 C.A.
 
 * After supposedly finding evidence of collusion between Deists and dangerous Kami, the house of the founder of the movement, Atello Po, is burned in Serensia. His family is trapped inside in the fire, as are a number of his friends. All die.
@@ -634,6 +646,10 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
   * Religious (chosen by leaders of Cobbleton's churches)
   * Militia (voted on by all members of Cobbleton's militia)
   * Engineers (chosen by the craft and engineering guilds)
+
+###555 C.A.
+
+* Narcosium's [[Sengumi]] population begins to grow for the first time since the Wyrm's Tooth fell and the race reappeared. Their greater numbers give them more power in the city they view as rightfully theirs and creates tensions with the largely human population of the city.
 
 ###560 C.A.
 
@@ -674,6 +690,10 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 * The ancient trees of Palmoir destroyed, the Elves are left without a home. The [[Elvish Diaspora]] begins, sending the few remaining Elves into human and Nu’a lands in search of new homes. Over the following years, there is a sharp rise in the number of Half Elves as Elves attempt to preserve their race any way they can.
 * Bagath abdicates power once again and has not been seen since.
 
+###657 C.A.
+
+* An earthquake in Narcosium destroys a number of buildings and reveals a formerly undiscovered section of the original city. Researchers from the University of Cobbleton arrive with those providing aid to explore the find, but the Sengumi claim the area as theirs and refuse access to the people they see as grave robbers.
+
 ###671 C.A.
 
 * The Tsuki Utsushi, under the command of the militant Lord Ishirō, flood out of their homes and capitalize on Cobbleton’s post-war weakness to take the southern swamp, enslaving the frog people and kobolds in the area after discovering a rich vein of Velorium in the area.
@@ -694,6 +714,10 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 
 * The first [[Spirit Carriage]] is tested on Cobbleton streets. It is said to be a replacement for horse-driven carriages, capable of allowing speedy land travel without the unmanageable expense of airship upkeep. Though its range is limited by the engine's need for its spells to be refreshed every few weeks, hopes are high. The carriage quickly becomes a symbol of status for wealthy citizens and businesses.
 * The need for velorium in the creation of the Spirit Engine largely restricts its manufacture to Cobbleton, as it is one of the only two nations with a ready supply. The Utsushi nation, on the other hand, seem disinterested in technomagical innovations.
+
+###789 C.A.
+
+* A group of over a hundred nomadic Elves arrive in Narcosium and plead for land to call their own. With most land too bleak and rocky to settle, the only available area is the former Umi settlement. The Elves accept, more afraid of having no home at all than of superstition and supposed curses.
 
 ###790 C.A.
 
