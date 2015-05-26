@@ -221,7 +221,6 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 ###-444 C.A.
 
 * After six years of fighting, Saba forces the Eretai to withdraw.  Her order, which has come to be known as the kritai, is established as the ordained protectors of the Nu'a homeland.
-* What little was saved from 
 
 ###-412 C.A.
 
