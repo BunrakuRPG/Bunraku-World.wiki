@@ -28,4 +28,4 @@ Centered in the Hippodrome shantytowns, The Golden Flame is in many ways Úre’
 
 Over ten years, The Golden Flame consolidated its power, absorbing one gang after another, until it came to control most of the Hippodrome and find itself more powerful than the older, more principled Úre. Now Ilvel finds himself ready to move beyond the Hippodrome. His relationship with the local gangs is tenuous, and all know it’s only a matter of time before Ilvel goes to war with one of them. This worries the local gangs. If Ilvel can get a foothold outside of Old Cobbleton, he might truly become a threat.
 
-Though Ilvel and The Golden Flame is harsher than their rivals in Úre, he’s not a monster. Those who are loyal are treated well, and protected. But he has little mercy for those who refuse to join him, follow his orders, or betray him.
+Though Ilvel and The Golden Flame is harsher than their rivals in Úre, he’s not a monster. Those who are loyal are treated well, and protected. But he has little mercy for those who refuse to join him, ignore his orders, or betray him.
