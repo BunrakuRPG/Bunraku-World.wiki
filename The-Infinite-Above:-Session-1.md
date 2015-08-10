@@ -4,4 +4,10 @@ Arradon had a mission for his new team: to recover stolen artifacts for a rich N
 
 The team split into two groups, checking with contacts to see either where Milonus was hiding or where he would go to sell the stolen items. Through their questioning, they crossed paths with a low-level member of the Golden Flame, Rathe, who worked out of a bad called The Spear. Rathe made it clear Milonus had paid for protection, and that pressing further would put them against the Flame.
 
-Seeking allies, the group went to the Golden Flame's rivals, Úre.
+Seeking allies, the group went to the Golden Flame's rivals, Úre. At a produce warehouse in The Canyon, they met Eadon, who agreed to give them information on Exeter House, the location of an artifact auction where the goods would be sold, in exchange for half of the haul.
+
+The group came up with a plan to pretend to be militia and stop any carriages to be searched until they found Milonus'. When the carriage with their items arrived, they battled with the guards, stole the carriage, and brought it to one of Eadon's warehouses to be disposed of.
+
+Successful, the group brought the cylinder to Arradon, who revealed the real reason he was interested in helping Yadon recover his goods. Sure, making an ally would help, but the more valuable reward was the cylinder itself. He covered the surface in ink and rolled the runes of the artifact onto a paper. This, he said, was an important item in the extinct mystery cult of the now-dead sky god Luvian. High priests would have one of these items, which would be used to decode messages sent to them. With the key in their hands, future messages sent through the cult could now be deciphered. And, for reasons Arradon has not explained, deciphering these messages is important to Arradon's work. All they'd need now is to find the messages.
+
+The group realized that Arradon had orchestrated the entire theft by giving Milonus inside information about Yadon's house and pointing him at the cylinder. Arradon, it seemed, was very, very serious about saving his department.
