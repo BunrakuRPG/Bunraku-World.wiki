@@ -4,4 +4,8 @@ Still, all they could do was find the crypt holding the body of one of Luvian's 
 
 Alistair led the party to his former home, the temple of Telios, where he asked his former teacher Meldarion, high priest of Telios, for help. There was a time, Meldarion said, when Alistair was training to be a priest as well, but became disillusioned with it and left to become a bard instead. Meldarion introduced the party to a young elf named Liandra who had recently snuck onto guild property. She showed them a secret passage through the wall in exchange for the party finding her a job that got her occasionally off the temple grounds. After Wilhelm stole a pocket watch from an Enchanter leaving the guild -- an object that would allow them to pass through the strong wards protecting the grounds -- they slipped through the secret passage and used dowsing rods given to them by Sato to find the burial site.
 
- 
+Under the ground, the party discovered a stone plug with a rune carved into its face:
+
+![Strange Rune](https://raw.githubusercontent.com/BunrakuRPG/Bunraku-World/master/images/unnamed.png)
+
+The party pried the stone plug up, and found a passage cloaked in perfect darkness below them. They passed through it to find themselves in a cave somewhere far up in the mountains; the plug had held some sort of portal. Trudging up an icy path, the party found their way to the tomb of the priest, and were forced to fight the defenders of it. After triumphing, the party opened the sarcophagus holding the body and discovered a metal plate covered in garbled draconic script, along with a cache of artifacts and one of the long-missing Horns of Valhalla. They then snuck back through the portal, reburied the plug, and gave the metal plate to Arradon to decipher.
