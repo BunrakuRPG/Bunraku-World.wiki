@@ -2,4 +2,10 @@ To show his thanks, Sato paid for a lavish dinner at Il Moro, a restaurant run b
 
 The party traveled to his farm and found claw marks leading out to the Celestia River that seemed to disappear into the water. As they searched, they noticed a man watching them from the trees, but he ran off when he was seen. Eventually, the party discovered a sewage outflow pipe at that point in the river, and forced themselves to swim into it to follow the trail. The pipe was broken and led to a cave, and there they found the farmer's wife, unconscious.
 
-After making their way out of the caves, the 
+After making their way out of the caves, the party was again confronted by the man who'd been tracking them. He said his name was Qalu, and that the thing they were chasing should be left to him. The party ignored the man, and went off in search of the creature that had abducted the farmer's wife.
+
+When they found it, Danel realized that, though its behavior was the same as the thing he faced back home, it looked different. This was a large praying mantis-like being, not purple and tentacled. They went into battle against it, but the creature was strong. Only with the aid of Qalu, who arrived mid-battle, were they able to triumph.
+
+After the creature was killed, Qalu opened up to the party. He said he was the crew member on a ship, but not a ship like anyone on this world had seen. It sailed between worlds, or at least it did until it crashed here. At some point in their travels, a member of the crew became...infected by something. He abducted other members of the crew and did something to their minds. Mid-travel, these crew members attacked. The captain was killed, the ship was damaged, and they all crashed. Whatever had affected the crew members was now on this world. Given enough time, any being affected by whatever this was could spread it to other people. There was no way of knowing how many people on this world were already affected.
+
+The party returned to Cobbleton and told Arradon what they'd learned. Arradon said this is what he'd feared. That something from whatever worlds lay above this one would find its way here before they were ready. Their only option was to continue the research and follow Sato's lead to the crypt of one of Luvian's priests in the hopes that information they could use would be there.
