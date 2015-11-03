@@ -1,0 +1,11 @@
+Though he'd made progress on deciphering, Arradon decided pursuing the Skyhold of Luvian before knowing more about their enemy would be too dangerous.
+
+To gain information, Arradon directed the party to Sylvanus, the city on the border of the former Elvish forest, to speak to the druid Cyneric. Arradon believed Cyneric could direct them to an elusive but powerful kami that had taken up residence in the burned forest.
+
+On the road to Sylvanus, which the party traveled in a spirit carriage, they stopped at an inn halfway between Cobbleton and their destination. After a night of heavy drinking, Danel woke up in bed with a married woman, and only avoided a fight with her angry husband with the help of his friends.
+
+In Sylvanus, the party found Cyneric under the influence of some kind of psychotropic drugs, engaging in some sort of spirit quest. Despite his altered state, he was able to direct the party into the burned out remains of the forest of Palomir where they would find the kami. He also gave them a basket of figs to bring as an offering.
+
+The trip was Alistair's first trip into his childhood home since the war destroyed it. As they marched through the ash and remains of ancient trees, they found themselves stalked by shades of the elves that had died there. Finally, after fighting their way to their destination, they met the kami Rāgarāja. He was a bearded, portly being that looked much like a human. He revealed that he was one of the Wisdom Kings, protectors of the world, and guardians of the spiritual health of Bunraku. Rāgarāja and his kin were angry at the state of the world. They believed that mortals had disrupted the spiritual strength of the world and opened it up to danger. The war between Deists and Arcanists, and everything that followed, left the world unprotected from what is about to come.
+
+As he spoke, Rāgarāja demanded figs, promising he would kill the party once they ran out of the fruit. Still, he at least continued to speak. Rāgarāja said that the creatures possessing the people of Bunraku were tied to a vast power, but not directly controlled by it. There was someone else, someone who saw this vast power as its patron, who was the center of this plague. Rāgarāja said that if this person could be found and killed, the plague could be stopped.
