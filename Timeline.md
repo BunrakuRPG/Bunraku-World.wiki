@@ -624,7 +624,7 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 
 * After supposedly finding evidence of collusion between Deists and dangerous Kami, the house of the founder of the movement, Atello Po, is burned in Serensia. His family is trapped inside in the fire, as are a number of his friends. All die.
 
-###475 – 513 C.A.
+### 475 – 513 C.A.
 
 * Serensian Civil War between Arcanist and Deist factions. The Serensian Republic tears itself to pieces as decades of anger at Seeker atrocities boils over. Though there are lulls in the war, each proves to be a false peace.
 * Kyphora sides with the Arcanists, trading enchanted weapons for Serensian gold and velorium.
@@ -639,7 +639,7 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 * The city of Serensia itself returns to its pre-Pale Lady size and power, while its holdings are divided into independent city-states. Some of those states remain Arcanist, while others return to worship banned for years by the Seekers. 
 * One of the now independent states is centered on the former city of Isaria, renamed Lorenzia after General Lorenzo Molin, who conquered the city for Serensia. It retains the name Lorenzia even in its independence.
 
-###515 C.A.
+### 515 C.A.
 
 * With the Arcanist war finally over, Bagath decides to once again give up power. This time, though, he passes laws to eliminate the position of Chancellor entirely, giving all control to the council. The new council is made up of two members of the following delegations:
   * Merchants (chosen by merchant houses)
@@ -647,70 +647,70 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
   * Militia (voted on by all members of Cobbleton's militia)
   * Engineers (chosen by the craft and engineering guilds)
 
-###555 C.A.
+### 555 C.A.
 
 * Narcosium's [[Sengumi]] population begins to grow for the first time since the Wyrm's Tooth fell and the race reappeared. Their greater numbers give them more power in the city they view as rightfully theirs and creates tensions with the largely human population of the city.
 
-###560 C.A.
+### 560 C.A.
 
 * A Dragonborn fleet lands on the coast near Hibernia, led by General Nurhaci. She demands the freedom of all dragons in service to Austaura. They are refused.
 
-###560-564 C.A.
+### 560-564 C.A.
 
 * The Hibernian War, waged between Nurhaci and the Austauran army. 
 * Despite greater numbers, Austaura’s forces are stretched too far to defeat Nurhaci on land. Worse, the Dragonfleet proves ineffective against Nurhaci’s forces, who seem to possess the ability to communicate with and turn back dragons attacking them. 
 * Hibernia falls to Nurhaci, but she is unable to make further gains against Austaura’s overwhelming land army.
 
-###598 C.A.
+### 598 C.A.
 
 * The nation of Reiflandt, under King Arnulf, begins to rebuild cities destroyed nearly a millennia ago in the Great War. Its restoration is aided by close trade ties with Cobbleton, as well as decades of slow warming as the little ice age that followed the Great War begins to abate.
 
-###612-613 C.A.
+### 612-613 C.A.
 
 * The Frost War, waged between Austaura and Reiflandt over lands once held by northern Avar tribes. 
 * Cobbleton airships join the war, allowing Reiflandt to withstand the assault. The war ends in a stalemate.
 
-###643 C.A.
+### 643 C.A.
 
 * Emperor Gregory XI of Austaura, stung by his father’s humiliation at the hands of Cobbleton and Reiflandt, orders the Dragonfleet to blockade the Celestia River against Cobbleton trading airships. Tensions between the nations mount quickly.
 
-###649 C.A.
+### 649 C.A.
 
 * Cobbleton airships are caught crossing the Celestia River by a force of dragon riders. Despite attempts to disengage peacefully, the dragons attack and destroy all ships. War is declared between the nations.
 
-###650-654 C.A.
+### 650-654 C.A.
 
 * Cobbleton/Austaura War. 
 * Unable to cross the Celestia River south of Cobbleton, Austauran forces attack [[Palomir]] in the hopes of crossing the river at Sylvanus. Elven allies in the western forest join the assault, while [[Hamani]], still friendly with Cobbleton, resists. 
 * The Dragonfleet, frustrated by Elven forces using trees as cover, begin burning Palomir. Hamani is taken and utterly destroyed, and Elven and Cobbleton forces are pushed back against the river.
 
-###654 C.A.
+### 654 C.A.
 
 * The Battle of Hamani – Bagath, having given up control of Cobbleton to its council long before, returns to take command of its forces. His wrath at the destruction of Palomir fuels a ferocious attack that pushes Austaura back to its own borders.
 * The ancient trees of Palmoir destroyed, the Elves are left without a home. The [[Elvish Diaspora]] begins, sending the few remaining Elves into human and Nu’a lands in search of new homes. Over the following years, there is a sharp rise in the number of Half Elves as Elves attempt to preserve their race any way they can.
 * Bagath abdicates power once again and has not been seen since.
 
-###657 C.A.
+### 657 C.A.
 
 * An earthquake in Narcosium destroys a number of buildings and reveals a formerly undiscovered section of the original city. Researchers from the University of Cobbleton arrive with those providing aid to explore the find, but the Sengumi claim the area as theirs and refuse access to the people they see as grave robbers.
 
-###671 C.A.
+### 671 C.A.
 
 * The Tsuki Utsushi, under the command of the militant Lord Ishirō, flood out of their homes and capitalize on Cobbleton’s post-war weakness to take the southern swamp, enslaving the frog people and kobolds in the area after discovering a rich vein of Velorium in the area.
 
-###682 C.A.
+### 682 C.A.
 
 * The Eretai military stages a coup in Kyphora, executing the king and putting their leader, General Garai in charge. Kyphora's Scholars, seen as elitists tyrants, are deposed from all seats of power and put under command of military leaders.
 
-###702 C.A.
+### 702 C.A.
 
 * Kyphora closes its borders to outside trade. In the months before this occurs, many Eretai scholars flee to Cobbleton to escape the military rule.
 
-###780 C.A.
+### 780 C.A.
 
 * The [[Spirit Engine]] is invented by Eretai mages and engineers in Cobbleton. It is similar to the power source of modern airships, but much smaller and capable of driving mechanical devices.
 
-###784 C.A.
+### 784 C.A.
 
 * The first [[Spirit Carriage]] is tested on Cobbleton streets. It is said to be a replacement for horse-driven carriages, capable of allowing speedy land travel without the unmanageable expense of airship upkeep. Though its range is limited by the engine's need for its spells to be refreshed every few weeks, hopes are high. The carriage quickly becomes a symbol of status for wealthy citizens and businesses.
 * The need for velorium in the creation of the Spirit Engine largely restricts its manufacture to Cobbleton, as it is one of the only two nations with a ready supply. The Utsushi nation, on the other hand, seem disinterested in technomagical innovations.
