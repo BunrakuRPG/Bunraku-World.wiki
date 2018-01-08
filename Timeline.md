@@ -277,7 +277,7 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 * A series of natural disasters strikes Megaris and the surrounding Eretai cities.
 * Doros, the son of Aeson, attempts to take the position of Seranim, but the total failure of the Eretai's magical power forces him to abandon Megaris.
 
-###  -58 C.A.
+### -58 C.A.
 
 * [Lajon](Lajon) is born in Beth Sebim.
 
