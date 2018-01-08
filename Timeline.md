@@ -422,7 +422,7 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 * An elvish secret police, composed of the former priests of the Elvish False God, forms. They call themselves the Velloc. Their stated purpose is protect the Elvish people from those whose despair has overwhelmed them.
 * Katrina leaves Hamani, but not before setting up a network of contacts among the Elves.
 
-###  10 C.A.
+### 10 C.A.
 
 * Sanoske travels on a pilgrimage under the earth into the deep caverns.
 * COBBLETON:
