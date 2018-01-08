@@ -456,7 +456,7 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 * [Narcosium](Narcosium) Outpost begins operation with 200 residents, mostly adventurers and archaeologists.
 * Sanoske emerges from the deep places.
 
-###  17 C.A.
+### 17 C.A.
 
 * Petros and his people receive official posting in [Narcosium](Narcosium) through the Elves, giving him legal access to the ruins.
 * Katrina and [Roku](Roku) travel to Cobbleton, where they are married in secret.
@@ -466,7 +466,7 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 ** The utsushi completed one tunnel going from the tower in the mountains, where supplies are in storage in case of siege.
 ** Sewer is completed in main areas of Cobbleton
 
-###  18 C.A.
+### 18 C.A.
 
 * Sir Dorrin of Austaura dies of natural causes; his funeral is held in the Temple of the God of Valor, which has been converted to a museum dedicated to the forgotten False Gods. It is the last religious ceremony ever performed there.
 * Sara learns that an important prize lies across the sea, and the window to retrieve it is about to close. So she commandeers a ship, names it the Tiny and sails across the ocean.
