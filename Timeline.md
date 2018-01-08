@@ -285,12 +285,12 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 
 * The birth of Karanos, son of Doros.
 
-###  -20 C.A.
+### -20 C.A.
 
 * Katrina Mahler is born in Austaura.
 * Karanos assumes the role of Seranim, but it is an empty, meaningless title.  The Eretai are little more than a nomadic remnant of their former selves.
 
- ### -18 C.A.
+### -18 C.A.
 
 * Bagath Paradidomi is born in the Wildlands.
 * Fritter Battlemaker is born in Lenosh.
@@ -301,7 +301,7 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 * Karanos begins dreaming that his people will never regain their glory until the fall of the Wyrm, declares that his people will finish the job of Johannes Mahler, who disappeared after leading his people after the Army of the Wyrm
 * Using the last of the Eretai ships, no longer powered by magic but by rowing under their own power, Karanos leads the last of his people south, looking for a way to the lands of the Wyrm.
 
-###  -16 C.A.
+### -16 C.A.
 
 * Skinner is born in the Wildlands.
 * Sarah is born in Hibernia.
@@ -312,7 +312,7 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 
 * Down to two ships, Karanos reaches the lands of the Wyrm, where Johannes Mahler is awaiting him.  Karanos, already broken by the loss of the last of his people's glory, falls to the Wyrm's power and becomes Johannes' lieutenant.
 
-###  -6 C.A.
+### -6 C.A.
 
 * The Army of the Wyrm reforms, and begins sending Reapers over the mountains.
 * Johannes Mahler returns a final time to his daughter, placing on her his failsafe; a curse to kill the Gods, should the Army of the Wyrm fail him.
