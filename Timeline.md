@@ -317,14 +317,14 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 * The Army of the Wyrm reforms, and begins sending Reapers over the mountains.
 * Johannes Mahler returns a final time to his daughter, placing on her his failsafe; a curse to kill the Gods, should the Army of the Wyrm fail him.
 
-###  -5 C.A.
+### -5 C.A.
 
 * The Birth of the Star Dragon
 **Braxis, Sir Dorrin, and Palanthus meet in Casandra’s Tear.
 **Ian, priest of the Wyrm, attempts to destroy the Star Dragon’s egg. He is stopped at the Druid’s Tree.
 **The newly born Star Dragon marks Braxis, Sir Dorrin and Palanthus as its champions.
 
-###  -4 C.A.
+### -4 C.A.
 
 * Sarah’s psychic powers drive her to insanity, and she kills her parents before stepping sideways from our world.
 * The Circle Breaks
@@ -333,7 +333,7 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 **After escaping, Braxis, vulnerable and traceable by his magic, removes himself from the world and watches, waiting for his moment to return.
 **Palanthus escapes his captors months after his friends.
 
-###  -1 C.A.
+### -1 C.A.
 
 * Skinner, Fritter and Bagath meet on the road to Cobbleton.
 * The recovery of Cassandra’s gifts.
@@ -341,7 +341,7 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 * Liberty is established.
 * Johannes and the Army of the Wyrm occupy Cobbleton.
 
-##  0 - The Age of Cobbleton Begins
+## 0 - The Age of Cobbleton Begins
 
 * Cleansing of the Spire of the Shaper.
 * The Temple of the Rift awakens; the Rite of Return begins.
@@ -353,7 +353,7 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 * Bagath commissions the building of a statue to honor Skinner and signify peace between all races.  Skinners name seems to fade quickly from the statue.  Construction takes 4 months.
 * Late in the year Bagath begins to build his tower and move Tamara's Brothel and restore it to it's original purpose.
 
-### 1 C.A.
+###  1 C.A.
 
 * Bagath’s twins are born in Cobbleton. Daughter Raven and son Falcon.
 * Dorrin’s son Ewan is born outside of Austaura.
