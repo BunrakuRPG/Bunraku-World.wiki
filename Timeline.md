@@ -1,43 +1,43 @@
-#A Timeline of the world of Bunraku
+# A Timeline of the world of Bunraku
 
-###-8000 C.A.
+### -8000 C.A.
 
 * The original gods create the world and the Utsushi, Elves, Talihi & Nu'a.
 
-###-7500 C.A.
+### -7500 C.A.
 
 * The Wyrm pulls the humans through the stone.
 * The humans form nation after nation around the stone, warring, falling and rising again.
 
-###-7000 C.A.
+### -7000 C.A.
 
 * The humans move beyond the mountains and form a nation near where Veloria will eventually stand.
 * The first war of the [Elemental Lords](Elemental Lords).  They are convinced to fall back and sleep.  They sleep for 1000 years.
 
-###-6000 C.A.
+### -6000 C.A.
 
 * Sassani is formed.
 * The Sengumi are born from Tsukuyomi & Luvian.
 * The second war of the [Elemental Lords](Elemental Lords).  Once again, they are put to sleep, but this time they cause great damag* e before returning to their slumber.
 
-###-5000 C.A.
+### -5000 C.A.
 
 * The third war of the [Elemental Lords](Elemental Lords).  To stop this from happening again, they are bound.  The Elves bind the Eastern Lord of Fire.  The Utsushi bind the southern lord of Earth.  The Nu'A bind the Western lord of Wind.  The Talihi bind the Northern lord of Ice.
 * A disc is used as the focus of the binding, and tied to the blood of a human women who carries in her the blood of the [Elemental Lords](Elemental Lords).
 
-###-2550 C.A.
+### -2550 C.A.
 
 * [Roku](Roku) leaves home as the Sengumi take over the former lands of [Narcosium](Narcosium).
 
-###-2540 C.A.
+### -2540 C.A.
 
 * The yellow-eyed werewolves are created and leave to find [Roku](Roku).
 
-###-2530 C.A.
+### -2530 C.A.
 
 * Nadezda wishes for the power of the stone to be kept safe for the Wyrm until it is time for its power to be used.  The child raises the Wyrm's Tooth over [Narcosium](Narcosium), sealing the Sengumi.
 
-###-2510 C.A.
+### -2510 C.A.
 
 * The "olympic" games in a human nation along the sea (which needs a name).  [Roku](Roku) & Brendal meet.
 * [Daiku](Daiku), a demon, unleashes the [Elemental Lords](Elemental Lords).  The decendent of the woman who was used to bind them is found, her blood is used to break the disc and her life tied to the Lords.  As the Lords die, their power will flow into her, where [Daiku](Daiku) intends to steal it.
@@ -46,130 +46,130 @@
 * The [Elemental Lords](Elemental Lords) are killed, but before [Daiku](Daiku) can take their power, [Roku](Roku) and Brendal face him and kill him by using the pendant so they can fight him..  In the battle, [Roku](Roku) and Brendal separate from time and eventually found themselves trapped in the land of the child, within the stone due to the use of [Roku](Roku)'s mother's pendant.
 * Shitanno, the child of Brendal and the princess of the [Elemental Lords](Elemental Lords), inherits his power from his mother but is driven mad.  He chases his father into the Stone and pursues them until they leave the stone, arriving in the era  of Cobbleton, where Shitanno is cleaned of the demon [Daiku](Daiku)'s taint.
 
-###˜-2500 C.A.
+### ˜-2500 C.A.
 
 * [Daiku](Daiku) unleashes the [Elemental Lords](Elemental Lords).
 * [Roku](Roku) and Brendal face [Daiku](Daiku) in battle and are pulled from their time.
 * Humans from [Narcosium](Narcosium), seeking a new home, travel west and south.  One group reaches the southern sea and crosses it, finding a new, unpopulated continent.
 
-###-950 C.A.
+### -950 C.A.
 
 * Eretai tribes begin to form in the southlands.  The Nu'a report their first battles with Eretai using bronze weapons.
 * Eretai tribes spend the next century largely at war, one tribe wiping out and absorbing another, over and over again.
 
-###-812 C.A.
+### -812 C.A.
 
 * The first convocation of Eretai tribes.  The eight tribes of the Eretai are established, and leaders chosen by each tribe to represent them. 
 
-###-696 C.A.
+### -696 C.A.
 
 * Phaissos, the first capital of the Eretai, is officially founded in the homeland of its dominant tribe.
 
-###-660 C.A.
+### -660 C.A.
 
 * The first Seranim, the leader of the Eretai people, brings the last Eretai tribe under his rule.
 * The Stone Palace, the first seat of power of the Seranim, is dedicated in Phaissos.
 
-###-645 C.A.
+### -645 C.A.
 
 * Eretai ships begin raiding Nu'a settlements along the Sea of Salt.
 
-###-613 C.A.
+### -613 C.A.
 
 * Mikuon and Koboloi become the primary labor force for the Eretai.  Koboloi man the oars of Eretai boats and Mikuon serve as hard labor and shock troops.
 
-###~-500 C.A.
+### ~-500 C.A.
 
 * The Great War, Cirein Croin.
 
-###-525 C.A.
+### -525 C.A.
 
 * Shitano, the avatar of all elemental power, passes away, his power flowing into the earth, where it begins to awaken the Kami.
 
-###-520 C.A.
+### -520 C.A.
 
 * Mehu, Champion of the Shaper, attacks the Schism and slaughters its Caretakers.
 * Vaughn, one of the Caretaker trainees, touches the Orb of the Wyrm as it falls from its pedestal and is corrupted into an avatar of the Wyrm.  He takes the name Cirein Croin.
 
-###-518 C.A.
+### -518 C.A.
 
 * Cirein Croin reaches the far north and begins organizing the barbarian tribes.
 
-###-516 C.A.
+### -516 C.A.
 
 * The northern tribes begin attacking outlying villages.  THe tribes say they are being led by a man: Kirin Kown
 
-###-515 C.A.
+### -515 C.A.
 
 * The first Kami, Oisin (uh-sheen), arises in Dun Finnen.
 
-###-512 C.A.
+### -512 C.A.
 
 * Cirein Croin arrives in Reiflandt and meets with the king.
 * The King sends word to the southern nations for help, but is ignored by the Elves and Austaura.
 
-###-509 C.A.
+### -509 C.A.
 
 * Croin and his army begin attacking Reiflandt, laying siege and demolishing the city.  His move is so quick and brutal that by the time the southern nations realize what is happening, Reiflandt is gone.
 * The entire population of Reiflandt is slaughtered.  The few survivors descend into barbarism.
 
-###-508 C.A.
+### -508 C.A.
 
 * Croin marches south, and only Veloria mobilizes quickly enough to meet him.  The Third Legion of Veloria is annihilated in the battle.
 * Croin and his Army of the Wyrm cross the mountains into the the former lands of [Narcosium](Narcosium).  Over the next two years, he constructs 4 temples to the Wyrm.
 
-###-506 C.A.
+### -506 C.A.
 
 * Croin comes back across the mountains with a more powerful, better equipped and better trained army.  They are aided by dark magic and nightmarish creatures.
 * Croin's army moves south, heading for Veloria.  Austaura and the Elves send detachments to flank, but none powerful enough to take him on as they were being too cautious.
 * Before reaching Velorium, Croin suddenly turned, exposing his flank, and tore down the Elvish city of Nethilium, corrupting the holiest site of Telios, Amaterasu.
 * Siege of Velorium begins
 
-###-505 C.A.
+### -505 C.A.
 
 * After reports of terrible magic, Croin demolishes Veloria and curses its land.  Once again, few survivors escape.
 * With the fall of Veloria, Austaura and the Elves see the danger of Croin and commit their full forces, too late to aid their ally.
 
-###-504 C.A.
+### -504 C.A.
 
 * Croin attacks the Nu'a homelands.   With Austauran forces largely tied protecting Serensia, Croin's advantage allows him to keep the Nu'a pinned, but Nu'a strength is enough to keep him from entering their lands.
 
-###-503 C.A.
+### -503 C.A.
 
 * Croin pushes far into Nu'a territory before he's finally repelled at the Battle of Rethan Field.
 * The Spire of the Shaper is discovered, both by Croin and the Nu'a.  Croin sends a small force into the spire before retreating from Rethan Field.
 
-###-502 C.A.
+### -502 C.A.
 
 * First siege of Serensia.  The strength of the combined Austauran and Serensian forces keep Croin from entering the city.
 * Croin retires to the former lands of Veloria for the winter.
 
-###-501 C.A.
+### -501 C.A.
 
 * Austaura and the Elves launch an offensive against Croin, spending most of the year bleeding troops to try and win a war of attrition.  The year ends indecesively. 
 
-### -500 C.A.
+###  -500 C.A.
 * Croin attacks again, aiming for Serensia.  He lays siege to the city at the start of the winter, hoping to do what he did in Veloria, by waiting them out before launching an all out attack.
 * Leading the charge is one of the Wyrmlords, humans Croin granted incredible power to act as his lieutenants.
 
-###-499 C.A.
+### -499 C.A.
 
 * Croin makes his push into Serensia, breaching the gates.  Brendel, The Last Immortal, faces one of the Wyrmlords.  Both perish.
 * Elvish reinforcements arrive in time to push Croin back out of the city.
 * A detachment of the Army of the Wyrm invades Eretai lands.  Phaissos is looted, but eventually the Army of the Wyrm is repelled.
 
-###-498-495 C.A.
+### -498-495 C.A.
 
 * Croin heads south once more, trying to grind down the Nu'a over a series of battles.
 * The Nu'a don't fall, but pay a terrible price for these battles, and their armies are not present in the final battles of the war.
 * The great Nu'a city of Bat Nabi falls after a two year siege.  Croin tears the city down to its foundations.  Lost is the Nu'a's greatest library, their last remaining temple and many of the most learned and wise of their people.
 
-###-495 C.A.
+### -495 C.A.
 
 * The ruins of a mage's tower is found by the Eretai.  In it, a great storehouse of ancient magical texts is discovered.
 * The Mikuon begin to worship a god named Erebos, and the koboloi follow.
 
-###-494-492 C.A.
+### -494-492 C.A.
 
 * Croin begins his attack on Austaura.  For two years, cities of the empire fall and are torn apart.
 * At the end of 492, Austaura was under siege and ready to fall.
@@ -179,151 +179,151 @@ oThe Heart falls and strikes the land west of Cobbleton, where the Fire Plains a
 oThe Sword fell to Austaura, where Nerrick is granted it.  He uses its power to fight back the armies of the Wyrm.  He dies in battle after saving his city.  The sword is taken by another warrior, and it passes between lesser people until one takes it who travels north with it.  He tries to use it for his own benefit and kills a dragon to take its treasure.  But the dragon's eggs hatch and he's eaten, sword and all.
 oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree grows around it.  A village forms eventually, calling itself Cassandra's Tear.
 
-###-491-490 C.A.
+### -491-490 C.A.
 
 * The armies of Austaura and the Elves grind down the remaining army of the Wyrm.  What little is left eventually flees across the mountains.
 * The central nations finally declare peace, but are so weakened by their battles that little of their empires remain.
 
-###-489 C.A.
+### -489 C.A.
 
 * The shock of the death of a god weakens the Child.  False Gods, foreign powers from outside, enter the world and begin to find worshipers among the weakened nations.
 * The Shaper is sealed by the False Gods, as are the rising Kami.
 * Orellus, the false god of the Elves, tries to kill Telios, but Luvian takes the blow and dies.
 
-###-487 C.A.
+### -487 C.A.
 
 * After a series of rebellions, the Mikuon & Koboloi begin a mass exodus north.  With Phaissos in disrepair and their army sapped by the Army of the Wyrm, the Eretai cannot stop them.
 
-###-476 C.A.
+### -476 C.A.
 
 * Reeling from the loss of their slave labor, the Eretai begin experimenting with magic.  Tiremes, no longer manned by koboloi slaves, are bound to elemental forces.
 * The cult of Erebos, dedicated to the false god viewed as the patron of the Mikuon, steps to the forefront of the Eretai, driving their magical research.  That he had given such power to the Mikuon tempts the Eretai into following.
 
-###-463 C.A.
+### -463 C.A.
 
 * Kyphora, formerly a trading town along the Western Sea, becomes the Eretai's new capital.
 * A temple to Erebos become the center for culture and politics for the Eretai.
 * A fleet of ships, powered by elemental magic, begins construction.
 
-###-459 C.A.
+### -459 C.A.
 
 * The Eretai send a force into Nu'a lands.  Weakened from the war, the Nu'a are unable to resist the more advanced Eretai army. 
 
-###-458 C.A.
+### -458 C.A.
 
 * The Eretai occupy Beth Olam, Beth Sibim and the ruins of Bat Nabi. The Nu'a hold control of Beth Qorban when the Eretai halt their advancement.
 
-###-450 C.A.
+### -450 C.A.
 
 * Talihi wanderers find their way to Kyphora and offer a trade: if the Eretai will bear them across the sea, they will help them navigate and teach them the art of reading the stars.
 * Saba, a Nu'a from Beth Qorban, rallies her people against the Eretai.
 
-###-444 C.A.
+### -444 C.A.
 
 * After six years of fighting, Saba forces the Eretai to withdraw.  Her order, which has come to be known as the kritai, is established as the ordained protectors of the Nu'a homeland.
 
-###-412 C.A.
+### -412 C.A.
 
 * The last Eretai vessel to bear a Talihi leaves for the Old World.  It does not return, and with no Talihi left to guide them, the Eretai never again cross the sea.
 
-###~-350 C.A.
+### ~-350 C.A.
 
 * The Nu'a begin to rebuild Bat Nabi.  Lacking the people, resources and knowledge of their ancestors, it never reaches its former glory, but does eventually become their largest settlement as well as home to the kritai school.
 
-###-300 C.A.
+### -300 C.A.
 
 * Eretai smiths begin using Adamantine in their weapons.  A new palace, the Adiamante Palace, is dedicated.
 
-###-242 C.A.
+### -242 C.A.
 
 * A civil war breaks out among the Eretai, with many of the tribal leaders seeking to depose the rule of figurehead Seramin backed by the cult of Erebos.  Kyphora is burnt to the ground.
 * The cult of Erebos is murdered to the last man and its temples torn to the foundations.
 
-###-201 C.A.
+### -201 C.A.
 
 * Phaissos, rebuilt by a newly resurgent Seranim, becomes the capital of the Seranim again.  It is renamed Megaris.
 * Magic, formerly used only in powering their boats, begins to be used to strengthen walls, heat homes and empower weapons.
 
-###-168 C.A.
+### -168 C.A.
 
 * A brutal campaign against the Nu'a is launched across the Sea of Salt.  Thirty ships, led by Eretai sorcerers, lead the assault.
 
-###-166 C.A.
+### -166 C.A.
 
 * After two years of bloodshed, the Eretai leave the northern shore of the Sea of Salt.  Whether the Nu'a finally beat them back, or if the Eretai simply tired of their raids is in dispute.
 * Bat Nabi is once again heavily damaged in the war, though not on the scale of its destruction by Croin.
 
-###-155 C.A.
+### -155 C.A.
 
 * Majon, [Lajon](Lajon)'s father, is born in Beth Sebim.
 
-###-126 C.A.
+### -126 C.A.
 
 * Samira, [Lajon](Lajon)'s mother, is born in Bat Nabi.
 
-###-95 C.A.
+### -95 C.A.
 
 * Aeson, Seranim of the Eretai, orders his sorcerers to uncover the secrets of immortality from the ancient texts recovered long before.
 * Megaris reaches its height of power and wealth under Aeson.
 
-###-70 C.A.
+### -70 C.A.
 
 * At the height of its power, Megaris' sorcerers attempt to make their Seranim, Aeson, immortal.  The ritual fails and Aeson dies.
 * The magical forces empowering the Eretai's cities and boats suddenly becomes unreliable.  Much of it fails.  Some of it backfires completely, sinking boats and bring neighborhoods.
 
-###-68 C.A.
+### -68 C.A.
 
 * A series of natural disasters strikes Megaris and the surrounding Eretai cities.
 * Doros, the son of Aeson, attempts to take the position of Seranim, but the total failure of the Eretai's magical power forces him to abandon Megaris.
 
-### -58 C.A.
+###  -58 C.A.
 
 * [Lajon](Lajon) is born in Beth Sebim.
 
-###-37 C.A.
+### -37 C.A.
 
 * The birth of Karanos, son of Doros.
 
-### -20 C.A.
+###  -20 C.A.
 
 * Katrina Mahler is born in Austaura.
 * Karanos assumes the role of Seranim, but it is an empty, meaningless title.  The Eretai are little more than a nomadic remnant of their former selves.
 
- ###-18 C.A.
+ ### -18 C.A.
 
 * Bagath Paradidomi is born in the Wildlands.
 * Fritter Battlemaker is born in Lenosh.
 * The Army of the Wyrm is defeated at the Celestia River by Johannes Mahler. He pursues them over the mountain. His force is never seen again.
 
-###-17 C.A.
+### -17 C.A.
 
 * Karanos begins dreaming that his people will never regain their glory until the fall of the Wyrm, declares that his people will finish the job of Johannes Mahler, who disappeared after leading his people after the Army of the Wyrm
 * Using the last of the Eretai ships, no longer powered by magic but by rowing under their own power, Karanos leads the last of his people south, looking for a way to the lands of the Wyrm.
 
-### -16 C.A.
+###  -16 C.A.
 
 * Skinner is born in the Wildlands.
 * Sarah is born in Hibernia.
 * The Eretai fleet rounds the southern tip of the continent, where the crossing of currents destroys over half of Karanos' fleet.
 * Starving and thirsty, Karanos continues north with what is left of his people and his fleet.
 
-###-15 C.A.
+### -15 C.A.
 
 * Down to two ships, Karanos reaches the lands of the Wyrm, where Johannes Mahler is awaiting him.  Karanos, already broken by the loss of the last of his people's glory, falls to the Wyrm's power and becomes Johannes' lieutenant.
 
-### -6 C.A.
+###  -6 C.A.
 
 * The Army of the Wyrm reforms, and begins sending Reapers over the mountains.
 * Johannes Mahler returns a final time to his daughter, placing on her his failsafe; a curse to kill the Gods, should the Army of the Wyrm fail him.
 
-### -5 C.A.
+###  -5 C.A.
 
 * The Birth of the Star Dragon
 **Braxis, Sir Dorrin, and Palanthus meet in Casandra’s Tear.
 **Ian, priest of the Wyrm, attempts to destroy the Star Dragon’s egg. He is stopped at the Druid’s Tree.
 **The newly born Star Dragon marks Braxis, Sir Dorrin and Palanthus as its champions.
 
-### -4 C.A.
+###  -4 C.A.
 
 * Sarah’s psychic powers drive her to insanity, and she kills her parents before stepping sideways from our world.
 * The Circle Breaks
@@ -332,7 +332,7 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 **After escaping, Braxis, vulnerable and traceable by his magic, removes himself from the world and watches, waiting for his moment to return.
 **Palanthus escapes his captors months after his friends.
 
-### -1 C.A.
+###  -1 C.A.
 
 * Skinner, Fritter and Bagath meet on the road to Cobbleton.
 * The recovery of Cassandra’s gifts.
@@ -340,7 +340,7 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 * Liberty is established.
 * Johannes and the Army of the Wyrm occupy Cobbleton.
 
-## 0 - The Age of Cobbleton Begins
+##  0 - The Age of Cobbleton Begins
 
 * Cleansing of the Spire of the Shaper.
 * The Temple of the Rift awakens; the Rite of Return begins.
