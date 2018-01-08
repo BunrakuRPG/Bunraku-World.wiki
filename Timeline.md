@@ -390,7 +390,7 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 * The Nu'a homeland is decimated and the Diaspora begins.
 ** COBBLETON: 4 wells are built in one year.
 
-###  4 C.A.
+### 4 C.A.
 
 * Shul Yam, the Temple of the Deep, is found in the Western Sea.
 * The Mapstone, recovered from the Tsuki Utsushi, is traded to Petros in exchange for Katrina’s life.
@@ -559,7 +559,7 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 * First Serenian/Isarian War.
 * Serensian forces attempt to take the trade city of Gallo. Though the war ends in a stalemate, Isaria’s inability to decisively halt the Serensian advance is seen as a sign of weakness.
 
-###3 11-312 C.A.
+### 311-312 C.A.
 
 * Second Serensian/Isarian War. 
 * After an eight month siege, Serensia finally takes Gallo, and forces peace terms on Isaria that includes annual tribute payments.
