@@ -715,10 +715,10 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 * The first [[Spirit Carriage]] is tested on Cobbleton streets. It is said to be a replacement for horse-driven carriages, capable of allowing speedy land travel without the unmanageable expense of airship upkeep. Though its range is limited by the engine's need for its spells to be refreshed every few weeks, hopes are high. The carriage quickly becomes a symbol of status for wealthy citizens and businesses.
 * The need for velorium in the creation of the Spirit Engine largely restricts its manufacture to Cobbleton, as it is one of the only two nations with a ready supply. The Utsushi nation, on the other hand, seem disinterested in technomagical innovations.
 
-###789 C.A.
+### 789 C.A.
 
 * A group of over a hundred nomadic Elves arrive in Narcosium and plead for land to call their own. With most land too bleak and rocky to settle, the only available area is the former Umi settlement. The Elves accept, more afraid of having no home at all than of superstition and supposed curses.
 
-###790 C.A.
+### 790 C.A.
 
 * The Council of Cobbleton, under pressure by the growing power of Eretai and Utsushi Enchanters, approve them as a new delegation onto the council, bringing its total membership to ten.
