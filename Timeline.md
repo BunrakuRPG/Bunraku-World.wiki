@@ -374,7 +374,7 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 ** Bagath Commissions Militia Barracks with a holding area.
 ** Plans are drawn up and finalized for a 20 year building plan for Cobbleton.  It will include roads, irrigation, sewer, clean water, an outer wall and an inner wall.
 
-### 2 C.A.
+###  2 C.A.
 
 * Shul Bel, the Temple of All, is dedicated in Cobbleton and construction on it begins.
 * [Lajon](Lajon) is married in Cobbleton to Telisia and chooses his adult name [Lajon](Lajon) Mehama Neriko.
@@ -383,19 +383,19 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 * COBBLETON:
 ** Utsushi approach Bagath about underground escape routes that can be done at the same time as the irrigation and sewage.  Bagath accepts the terms and the utsushi do only specialized labor from then on leaving most labor to be done by the mikoun.
 
-### 3 C.A.
+###  3 C.A.
 
 * Shul Adon, the Temple of Kings, is found in the ruins of [Narcosium](Narcosium).
 * The first sighting of the Sengumi at [Narcosium](Narcosium).
 * The Nu'a homeland is decimated and the Diaspora begins.
 ** COBBLETON: 4 wells are built in one year.
 
-### 4 C.A.
+###  4 C.A.
 
 * Shul Yam, the Temple of the Deep, is found in the Western Sea.
 * The Mapstone, recovered from the Tsuki Utsushi, is traded to Petros in exchange for Katrina’s life.
 
-### 5 C.A.
+###  5 C.A.
 
 * Sarah faces King in single combat and ends the Bugbear War.
 * King Jacob of Austaura dies of consumption and is replaced by his younger brother, King Gregory.
@@ -406,7 +406,7 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 ** Most of debris from war is removed or cleaned
 ** Dung heaps are plowed under in hopes in hopes for future farming.  Fields are started to the south of Cobbleton
 
-### 6 C.A.
+###  6 C.A.
 
 * Finally free of the Bugbear War, Cobbleton sends its first ambassadors to the other nations.
 * Bagath and Petros begin sending competing teams to [Narcosium](Narcosium) to explore the ruins. None return.
@@ -414,7 +414,7 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 * COBBLETON:
 * Roads are not completed as scheduled due to Kings raids holding up supplies
 
-### 9 C.A.
+###  9 C.A.
 
 * Bagath and Braxis infiltrate Serensia and uncover Fritter’s involvement in a conspiracy against Cobbleton.
 * A worshipper of the Cold Eye attempts to kill the Star Dragon, but is killed by Bagath and Braxis.
@@ -422,7 +422,7 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 * An elvish secret police, composed of the former priests of the Elvish False God, forms. They call themselves the Velloc. Their stated purpose is protect the Elvish people from those whose despair has overwhelmed them.
 * Katrina leaves Hamani, but not before setting up a network of contacts among the Elves.
 
-### 10 C.A.
+###  10 C.A.
 
 * Sanoske travels on a pilgrimage under the earth into the deep caverns.
 * COBBLETON:
@@ -430,25 +430,25 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 ** Building planners notice older buildings that survived are too close to others, this probably fueled the fires during the war.  People are asked to spread further out as newcomers move into Cobbleton.
 ** Workers start constructing buildings and homes on their own, but require sanction by Cobbleton officials.
 
-### 11 C.A.
+###  11 C.A.
 
 * The last ship of Talihi arrive in Isaria.
 * The Velloc begin to execute Elves guilty of treason. It is the first time the elves have ever practiced a death penalty against their own kind.
 
-### 13 C.A.
+###  13 C.A.
 
 * A great drought strikes the central continent. Famine kills thousands in Austaura. The Avar, desperate for food, begin to raid surrounding kingdoms.
 * Katrina and three others raid a Velloc prison to rescue those sentenced to death. It is the first raid of many. She brings the escapees to hide in Sylvanus.
 
-### 14 C.A.
+###  14 C.A.
 
 * A force led by Bagath himself goes to [Narcosium](Narcosium) to force a truce with the Wolves. He is partially successful; they withdraw from an area large enough to form an outpost.
 
-### 15 C.A.
+###  15 C.A.
 
 * [Narcosium](Narcosium) Outpost is established and [Lajon](Lajon) named Mayor.
 
-### 16 C.A.
+###  16 C.A.
 
 * [Roku](Roku) and Brendal are pulled through the great Stone and face Brendal’s son; they are depowered in the battle.
 * Katrina and [Roku](Roku) cause a split amongst their people; Katrina with the Elves and [Roku](Roku) with the Wolves.
@@ -456,7 +456,7 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 * [Narcosium](Narcosium) Outpost begins operation with 200 residents, mostly adventurers and archaeologists.
 * Sanoske emerges from the deep places.
 
-### 17 C.A.
+###  17 C.A.
 
 * Petros and his people receive official posting in [Narcosium](Narcosium) through the Elves, giving him legal access to the ruins.
 * Katrina and [Roku](Roku) travel to Cobbleton, where they are married in secret.
@@ -466,14 +466,14 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 ** The utsushi completed one tunnel going from the tower in the mountains, where supplies are in storage in case of siege.
 ** Sewer is completed in main areas of Cobbleton
 
-### 18 C.A.
+###  18 C.A.
 
 * Sir Dorrin of Austaura dies of natural causes; his funeral is held in the Temple of the God of Valor, which has been converted to a museum dedicated to the forgotten False Gods. It is the last religious ceremony ever performed there.
 * Sara learns that an important prize lies across the sea, and the window to retrieve it is about to close. So she commandeers a ship, names it the Tiny and sails across the ocean.
 * Sir Gervain, captain of the Kingsguard of Austaura is revealed to possess the Darksword of the Wyrm. He is killed by Bagath and Braxis, cooling relations between Austaura and Cobbleton
 * People across the world begin to dream of the Child, and of the true nature of the world.
 
-### 19 C.A.
+###  19 C.A.
 
 * Sarah returns from the Old World on the Tiny and delivers her prize to [Lajon](Lajon) before returning to Cobbleton.
 * The First Wyrm Tract appears in many of the major cities.
@@ -482,63 +482,63 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 * COBBLETON:
 ** Renovations to Militia Barracks are completed as is a full prison area.  Under neat is the base of operations for the Order of the Silver Hand
 
-###20 C.A.
+### 20 C.A.
 
 * [Lajon](Lajon) and Sanoske reunite in Cobbleton before traveling north to Palomir to rescue Katrina from Alatriel.
 
-###21 C.A.
+### 21 C.A.
 
 * The battle at the Great Stone in [[Narcosium]]. Petros and [Lajon](Lajon) kill Amandeos. Stellvia is freed from the taint of the Wyrm. Petros accepts the power of the Stone and takes [Lajon](Lajon)'s death as his own.
 
-###32 C.A.
+### 32 C.A.
 
 * The University of Cobbleton is completed, specializing in education in the arcane arts and research into the same. Sorcerers from across the continent flock to Cobbleton.
 
-###65 C.A.
+### 65 C.A.
 
 * Narcosium's status as an autonomous state under Cobbleton's protection is formalized. Narcosium will have a government of its own, and will handle its own internal affairs, while staying tied to Cobbleton when dealing with outside nations.
 
-###80 C.A.
+### 80 C.A.
 
 * Bagath, having ruled Cobbleton for decades, creates a council made up of elected officials from Cobbleton's many factions. The leadership position is changed to a Chancellorship elected by the council. Though he hopes to step down, the council continues to appoint him to the position.
 
-###142 C.A.
+### 142 C.A.
 
 * Lord Uster IV, Duke of Dragonfleet is named admiral of all Austauran draconic forces and tasked with creating a standing force of dragon riders. This is done in response to Cobbleton’s invention of the airship and fear of being unable to match its future air power.
 
-###160 C.A.
+### 160 C.A.
 
 * Afraid Cobbleton will fall without him if it doesn't fully accept power for itself, Bagath refuses another nomination. Chancellor Stone becomes the first Bugbear leader of Cobbleton since its founding.
 
-###186 C.A.
+### 186 C.A.
 
 * Envoys from the Dragonborn nation of Greater Qing, the dominant power on the western continent, are sent to Austaura to learn about their patron god, Seirū, who may be the same as their own god Qinglong. 
 
-###202 C.A.
+### 202 C.A.
 
 * A group led by Inari's paladin Marquis discovers an artifact, a crown, capable of lifting the Eretai curse brought on centuries before. In return for promises of peace, they turn the crown over to Eretai leaders.
 * Narcosium settles the site that once held the Wyrm's Temple of the Rift, tearing the structure down to its foundations and allowing Shaper priests time to reconsecrate the grounds. Four hundred settlers, mostly human, make the site their home. The settlement is named Umi, after the town that was destroyed to build the temple.
 
-###204 C.A.
+### 204 C.A.
 
 * Siege of Bat Nabi.
 * The forces of the rogue Kami known as the Pale Lady surround Bat Nabi in an attempt to control the First Temple of the Shaper.
 * A force led by Marquis, paladin of [[Inari]], face the Pale Lady at the entrance of the temple and defeat her. The Pale Lady is the first Kami known to die at the hands of a mortal.
 
-###208 C.A.
+### 208 C.A.
 
 * Weakened by the war against the Pale Lady, Isarian and Austauran forces are forced to retreat from their holdings in the southern desert.
 * Bagath is coaxed into accepting the chancellorship of Cobbleton once again due to the unrest following the Pale Lady's war. Chancellor Shibata, the city's first Utsushi leader, willingly abdicates to allow Bagath to lead the city through this difficult time.
 
-###210 C.A.
+### 210 C.A.
 
 * The city of Kyphora is refounded by the Eretai, and the new nation fills much of the power vacuum left in the far south left after Isaria's and Austaura's withdrawal.
 
-###211 C.A.
+### 211 C.A.
 
 * Umi settlement's crops fail for the third year in a row. Famine strikes those unable to afford food shipped from Narcosium.
 
-###213 C.A.
+### 213 C.A.
 
 * Umi settlement is abandoned and deemed unlivable by its former inhabitants.
 
@@ -546,81 +546,81 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 
 * Serensian forces move south, and their occupation of Nu’a lands begins. Bat Nabi remains independent, and Serensia does not attempt to move into Eretai lands.
 
-###225 C.A.
+### 225 C.A.
 
 * Seeing the damage caused by a single Kami, the Arcanist faction forms in Serensia. It is dedicated to controlling the Kami.  Though small, it makes early political gains in the Serensian Republic.
 
-###230 C.A.
+### 230 C.A.
 
 * Once again, Bagath refuses the nomination. He leaves the city shortly after, and is not heard from for some time. Chancellor Shibata is returned to power.
 
-###267-271 C.A.
+### 267-271 C.A.
 
 * First Serenian/Isarian War.
 * Serensian forces attempt to take the trade city of Gallo. Though the war ends in a stalemate, Isaria’s inability to decisively halt the Serensian advance is seen as a sign of weakness.
 
-###311-312 C.A.
+###3 11-312 C.A.
 
 * Second Serensian/Isarian War. 
 * After an eight month siege, Serensia finally takes Gallo, and forces peace terms on Isaria that includes annual tribute payments.
 
-###372-380 C.A.
+### 372-380 C.A.
 
 * Serensian’s largely Arcanist-led government declares war on Isaria due to its close ties with powerful Kami and kamigami churches. The battle rages for nearly a decade, with ground gained and lost, until Serensia’s greater wealth allows it to succeed in its war of attrition.
 
-###380 C.A.
+### 380 C.A.
 
 * The Fall of Isaria. Serensian forces march into the capital city of Isaria. For over a week, the army loots and destroys the city, carting off many of Isaria’s ancient and valuable artifacts.
 * The last battle of the war is fought at the Church of Inari between its paladins and a large Arcanist force. Despite inflicting heavy losses, the church is burned, and Inari’s remaining followers are forced to flee.
 
-###384 C.A.
+### 384 C.A.
 
 * A new Temple of Inari is founded in Cobbleton by [[Mathilde Paré]], appointed leader of the [[Order of Marquis]] after the paladins were decimated in Isaria. Mathilde, having been stationed in Cobbleton, survived to resurrect the order, and welcomed the church's remaining followers into their new home.
 
-###398 C.A.
+### 398 C.A.
 
 * Cobbleton and Narcosium decide to attempt resettlement in Umi, this time sending a dozen priests and sorcerers with the settlers to determine if the crop failures are mystical in nature.
 
-###400 C.A
+### 400 C.A
 
 * Kyphora, having recovered much of its old arcane knowledge, begins trading with its nearest neighbor, Serensia. Its support further increases the power of Serensia's Arcanist faction.
 
-###408 C.A.
+### 408 C.A.
 
 * After ten years of stable crops, Umi is deemed a success and additional settlers are allowed to move to the new village.
 
-###412 C.A.
+### 412 C.A.
 
 * The Seekers, an Arcanist force intended to hunt down and slay any potentially dangerous Kami, are formed and trained in Serensia.
 
-###415-450 C.A.
+### 415-450 C.A.
 
 * A time known to Kami worshipers in Serensian land as the Terror. For decades, Seekers root out and execute clerics and paladins, as well anyone believed to support their gods. 
 * By the end of the Terror, dozens of kami have been destroyed by Seekers. Many churches are forced out of Serensia, and leave to find new homes in other lands, like Cobbleton, Austaura, or Bat Nabi. Kami tied to the land itself are unable to escape their fates.
 
-###420 C.A.
+### 420 C.A.
 
 * Bagath returns from parts unknown, worried about the rise of the Arcanist faction and the Terror they've instituted. He willingly accepts nomination to Chancellor and begins programs to allow priests and paladins to relocate their centers of worship to Cobbleton.
 
-###449 C.A.
+### 449 C.A.
 
 * The One Year War between Austaura and Sebaris, begun when Sebaran operatives burn down an Austauran dragon rider training ground, killing 4 dragons and over fifty soldiers and workers. 
 * Despite evidence that the operatives acted without authorization, Austaura crushes the Sebaran military and takes their capital, effectively eliminating Sebaris as a state.
 
-###451 C.A.
+### 451 C.A.
 
 * Serensian citizens, appalled by the destruction, form the Deist faction and attempt to gain enough control over the Republic to force tolerance. For years, they gain strength, but are continually blocked by the richer and more entrenched Arcanists.
 
-###460-462 C.A.
+### 460-462 C.A.
 
 * Plague and famine strike the Avar. 
 * Austaura uses the advantage to occupy Avar lands. Over two years, the nobadic tribes are broken, cities are started in the grasslands, and thousands of Avar warriors killed.
 
-###471 C.A.
+### 471 C.A.
 
 * Contact with Umi is lost as no word from the settlement us heard for over a month, and all messengers sent to it do not return. Cobbleton's intelligence force, the [[Silver Hand]], is sent to investigate. They arrive to find the village empty without any sign of a struggle or indications of the residents leaving.
 
-###474 C.A.
+### 474 C.A.
 
 * After supposedly finding evidence of collusion between Deists and dangerous Kami, the house of the founder of the movement, Atello Po, is burned in Serensia. His family is trapped inside in the fire, as are a number of his friends. All die.
 
