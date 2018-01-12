@@ -1,7 +1,7 @@
 The Shaper is believed to be the creator of all god but [The Wyrm](The Wyrm), and thus the father of the world.  The [Nu'a](Nu'a) name him as their direct creator and are the only race to have steadily worshiped him for their entire history.  Despite the Shaper's status and power, he has not been a popular god.  In fact, the Shaper had been largely forgotten until the Cobbleton Age.  Since the start of the era, his champions have been present at every major crisis and the first temple in 1000 years has been built in [Cobbleton](Cobbleton).
 
 
-##The Legend of the Shaper
+## The Legend of the Shaper
 
 It is said the Shaper has been with this world since the beginning, and that in the earliest days of the world he brought into the world four children: [Telios](Telios), [Luvian](Luvian), [Cassandra](Cassandra) and [Tsukuyomi](Tsukuyomi).  Only [The Wyrm](The Wyrm) was as old as the Shaper.  The Wyrm was The Shaper's opposite; a force of chaos and unweaving to the Shaper's order and creation.
 
@@ -15,7 +15,7 @@ It is said The Wyrm never forgave The Shaper for the death of his child.  Anger 
 
 On that day the Shaper vowed to never interfere directly in the world again.
 
-##History of Shaper Worship
+## History of Shaper Worship
 
 The Shaper is only known to have had four true temples dedicated before the modern age.  These temples were constructed over a period of at least 500 years.  The first was [Shul Adon](Shul Adon), built in [Narcosium](Narcosium).  The next was [Shul Yam](Shul Yam), built in an island nation whose name was lost after it sunk into sea.  [Shul Es](Shul Es) in [Frostvale](Frostvale) and [Shul Ger] in [Veloria](Veloria) followed.  
 
@@ -24,7 +24,7 @@ These temples were administered by a largely Nu'a clergy.  The worship of the Sh
 By the time of the [Great War](Great War), the Shaper faithful were in the minority.  Two of his great temples were lost, and the remaining two would not survive the war.  With the loss of Veloria, worship of the Shaper fell once more to the Nu'a alone.
 
 
-##Renaissance
+## Renaissance
 
 As [Johannes Mahler](Johannes Mahler) and his [Army of the Wyrm](Army of the Wyrm) gained strength, it fell to the Shaper to halt the Wyrm's advance.  The death of Cassandra and Luvian left little strength to face the Wyrm.  When the champions called by the [Star Dragon](Star Dragon) failed in their mission, the situation became even more dire.
 
