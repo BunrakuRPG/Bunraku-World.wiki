@@ -5,7 +5,7 @@ The Nu'a appear to be human in most ways, though they are often taller and darke
 The Nu'a once lived almost exclusively in the lands in the south of the continent.  When the fertile savanna began to dry in 2 c.e., the Nu'a were slowly driven out.  Only scattered Nu'a villages remain in what is now the [Great Southern Desert](Great Southern Desert).  The rest have moved out across the continent, and can be found in most major cities.
 
 
-##Creation Legends
+## Creation Legends
 
 In Nu'a legends, the race was created by The Shaper as his only true children in this world.  Their angelic features, called the The Shaper's Touch, is evidence of this heritage.  In both legends, the Shaper granted them the lands in the south.  This would be their home for all time, and the care of these lands would be the responsibility of the Nu'a.
 
@@ -15,14 +15,14 @@ In some versions of the tale, the Shaper wove them out of the grass of the savan
 
 While not as fervent as the other elder races on the issue, the Nu'a believe themselves the first race on the world, for if the Shaper preceded the other gods, so must the Nu'a precede the other gods' children.
 
-##The Shaper's Touch
+## The Shaper's Touch
 
 Every Nu'a carries a mark of his or her heritage, which they refer to as the Shaper's Touch.  The nature of this mark varies from Nu'a to Nu'a, but all can be recognized by these features once one knows what to look for.
 
 A Nu'a typically has one distinctive feature, such as golden or bronze skin, silver, golden or copper hair, or topaz eyes.  A very few Nu'a carry two such features, though this is very rare.  A Nu'a will often inherit the feature of one of its parents. Which parent - mother or father - varies from child to child.  Those Nu'a who carry two marks of their creator's touch are seen as carrying a special destiny.
 
 
-##History and Culture
+## History and Culture
 
 The Nu'a are a reclusive race, though not as much as the Tsuki Utsushi.  Their distant lands and lack of commercial resources separate them from the other races, as does their disinterest in most worldly matters.  In times of war, especially during the return of [The Wyrm](The Wyrm), the Nu'a have never failed to answer a call for assistance.  Still, since the time of the [Great War](Great War), most nations the Nu'a have been largely forgotten and were not called upon to fight at either the [Celestia River](Celestia River) nor at the [Battle of Cobbleton](Battle of Cobbleton).
 
@@ -50,18 +50,18 @@ Today only a handful of Nu'a remain in the south.  Those too old or too stubborn
 
 ### NUA TRAITS
 
-**Abilty Score Increase:**  Charisma +2, Wisdom +1
+**Abilty Score Increase**:  Charisma +2, Wisdom +1
 
-**Age:**
+**Age**: Adults by 20. Average lifespan is 120, but some live up to 150.
 
 **Alignment:**
 
-**Size:** Medium
+**Size**: Medium
 
-**Speed:**  Your base walking speed is 30 feet.
+**Speed**: Your base walking speed is 30 feet.
 
-**Darkvision:** 60 feet
+**Darkvision**: 60 feet
 
-**Holy Ancestry:** You have resistance against Necrotic and Radiant damage.
+**Holy Ancestry**: You have resistance against Necrotic and Radiant damage.
 
-**Celestial legacy:** Light at 1st Level. Lesser Restoration at 3rd, then Daylight at 5th. Charisma for spellcasting roll.
+**Celestial legacy**: Light at 1st Level. Lesser Restoration at 3rd, then Daylight at 5th. Charisma for spellcasting roll.
