@@ -8,7 +8,7 @@ In the first year of the war, Austaura's Dragonfleet attempted to attack Cobblet
 
 In 651 C.A., Austaura developed a new strategy: Attempt to flank Cobbleton by moving through the Elvish forest of Palomir. It began by forming alliances with elves of the southwestern forest, trading partners who'd been allies with the Empire for some time. Using these allies as scouts and guerrilla soldiers, Austaura began clandestine attacks in and around the village of Sylvanus.
 
-Despite early successes, Cobbleton quickly moved to blunt these attacks by seeking aid from the High Elves of the spiritual city of Hamani. Though Hamani had a long history of sitting out of wars, the time Cobbleton had spent developing closer relations with the Elves finally bore fruit. Hamani joined the war on the side of Cobbleton, and worked to stop attacks by the Wood Elves of southwestern Palomir.
+Despite early successes, Cobbleton quickly moved to blunt these attacks by seeking aid from the High Elves of the spiritual city of [[Hamani]]. Though Hamani had a long history of sitting out of wars, the time Cobbleton had spent developing closer relations with the Elves finally bore fruit. Hamani joined the war on the side of Cobbleton, and worked to stop attacks by the Wood Elves of southwestern Palomir.
 
 Austaura, rarely subtle and never patient, responded by launching a full invasion of the forest. The Dragonfleet pushed to envelop Hamani, burning swaths of the forest in the process. When Cobbleton's Navy moved into the forest to push them back, the conflict escalated, leading to the deaths of more elves than Austaurans or Cobbleton soldiers.
 
