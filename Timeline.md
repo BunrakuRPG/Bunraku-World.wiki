@@ -680,7 +680,7 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 
 ### 650-654 C.A.
 
-* Cobbleton/Austaura War. 
+* [[The Four Years War]]. 
 * Unable to cross the Celestia River south of Cobbleton, Austauran forces attack [[Palomir]] in the hopes of crossing the river at Sylvanus. Elven allies in the western forest join the assault, while [[Hamani]], still friendly with Cobbleton, resists. 
 * The Dragonfleet, frustrated by Elven forces using trees as cover, begin burning Palomir. Hamani is taken and utterly destroyed, and Elven and Cobbleton forces are pushed back against the river.
 
