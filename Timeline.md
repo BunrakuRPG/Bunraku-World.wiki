@@ -381,7 +381,7 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 * Petros and [Lajon](Lajon) meet for the first time.
 * The Kami, the Children of the Shaper and the Wyrm, begin awakening.
 * COBBLETON:
-** Utsushi approach Bagath about underground escape routes that can be done at the same time as the irrigation and sewage.  Bagath accepts the terms and the utsushi do only specialized labor from then on leaving most labor to be done by the mikoun.
+* * Utsushi approach Bagath about underground escape routes that can be done at the same time as the irrigation and sewage.  Bagath accepts the terms and the utsushi do only specialized labor from then on leaving most labor to be done by the mikoun.
 
 ###  3 C.A.
 
