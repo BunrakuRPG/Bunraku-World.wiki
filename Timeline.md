@@ -320,18 +320,18 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 ### -5 C.A.
 
 * The Birth of the Star Dragon
-**Braxis, Sir Dorrin, and Palanthus meet in Casandra’s Tear.
-**Ian, priest of the Wyrm, attempts to destroy the Star Dragon’s egg. He is stopped at the Druid’s Tree.
-**The newly born Star Dragon marks Braxis, Sir Dorrin and Palanthus as its champions.
+  * Braxis, Sir Dorrin, and Palanthus meet in Casandra’s Tear.
+  *Ian, priest of the Wyrm, attempts to destroy the Star Dragon’s egg. He is stopped at the Druid’s Tree.
+  *The newly born Star Dragon marks Braxis, Sir Dorrin and Palanthus as its champions.
 
 ### -4 C.A.
 
 * Sarah’s psychic powers drive her to insanity, and she kills her parents before stepping sideways from our world.
 * The Circle Breaks
-**Braxis, Sir Dorrin and Palanthus are lured into a pocket world ruled by vampires by agents of the Wyrm.
-**In the ensuing battle, the group splits. Palanthus is captured.
-**After escaping, Braxis, vulnerable and traceable by his magic, removes himself from the world and watches, waiting for his moment to return.
-**Palanthus escapes his captors months after his friends.
+  *Braxis, Sir Dorrin and Palanthus are lured into a pocket world ruled by vampires by agents of the Wyrm.
+  *In the ensuing battle, the group splits. Palanthus is captured.
+  *After escaping, Braxis, vulnerable and traceable by his magic, removes himself from the world and watches, waiting for his moment to return.
+  *Palanthus escapes his captors months after his friends.
 
 ### -1 C.A.
 
@@ -346,10 +346,10 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 * Cleansing of the Spire of the Shaper.
 * The Temple of the Rift awakens; the Rite of Return begins.
 * The Battle of Cobbleton
-**The Tsuki Utsushi are seen on the field of battle for the first time in centuries.
-**Johannes, Ming Ta and Verita fall in battle.
-**The occupation of Cobbleton ends; The stewardship of Bagath begins.
-**Skinner dies in the Temple of the Void; the sacrifice corrupts the Rite of Return and the Temple of the Void becomes dormant forever.
+  *The Tsuki Utsushi are seen on the field of battle for the first time in centuries.
+  *Johannes, Ming Ta and Verita fall in battle.
+  *The occupation of Cobbleton ends; The stewardship of Bagath begins.
+  *Skinner dies in the Temple of the Void; the sacrifice corrupts the Rite of Return and the Temple of the Void becomes dormant forever.
 * Bagath commissions the building of a statue to honor Skinner and signify peace between all races.  Skinners name seems to fade quickly from the statue.  Construction takes 4 months.
 * Late in the year Bagath begins to build his tower and move Tamara's Brothel and restore it to it's original purpose.
 
@@ -362,17 +362,17 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 * Shul Ger, the Traveler’s Temple, is found outside of Cobbleton.
 * The Purge of the False Gods
   * Amandeos the Divine activates Johannes Mahler's failsafe; his daughter Katrina.
-** Shul Es, the Temple of the Tree, is found in the far north.
-** [Lajon](Lajon), Sanoske, Cora and Katrina travel the Root of the World.
-** The poison transmitted through Katrina seals the fate of the false gods.
-** The God of Orcs dies at the hands of [Lajon](Lajon), Sanoske and Cora, using the last strength of the God of Valor.
-** The Wyrm’s Tooth falls, unsealing the lost city of [Narcosium](Narcosium).
-** The names and images of the False Gods fade from memory and from paper.
+  * Shul Es, the Temple of the Tree, is found in the far north.
+  * [Lajon](Lajon), Sanoske, Cora and Katrina travel the Root of the World.
+  * The poison transmitted through Katrina seals the fate of the false gods.
+  * The God of Orcs dies at the hands of [Lajon](Lajon), Sanoske and Cora, using the last strength of the God of Valor.
+  * The Wyrm’s Tooth falls, unsealing the lost city of [Narcosium](Narcosium).
+  * The names and images of the False Gods fade from memory and from paper.
 * COBBLETON:
-** Bagaths tower is finished early mainly because of the hard work and expertise of the utsushi.
-** A road made of cobblestone is commissioned.  The process is estimated to take 5 years.
-** Bagath Commissions Militia Barracks with a holding area.
-** Plans are drawn up and finalized for a 20 year building plan for Cobbleton.  It will include roads, irrigation, sewer, clean water, an outer wall and an inner wall.
+  * Bagaths tower is finished early mainly because of the hard work and expertise of the utsushi.
+  * A road made of cobblestone is commissioned.  The process is estimated to take 5 years.
+  * Bagath Commissions Militia Barracks with a holding area.
+  * Plans are drawn up and finalized for a 20 year building plan for Cobbleton.  It will include roads, irrigation, sewer, clean water, an outer wall and an inner wall.
 
 ###  2 C.A.
 
@@ -402,9 +402,9 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 * [Lajon](Lajon)’s daughter Kia is born Cobbleton.
 * Katrina travels to Hamani, the home of the Order of White Flame, the elite Elvish soldiers of Telios, to train.
 * COBBLETON:
-** Militia Barracks are completed as drawn but already there are needs for upgrades.  Some cells are finished and have been in use while under construction.
-** Most of debris from war is removed or cleaned
-** Dung heaps are plowed under in hopes in hopes for future farming.  Fields are started to the south of Cobbleton
+  * Militia Barracks are completed as drawn but already there are needs for upgrades.  Some cells are finished and have been in use while under construction.
+  * Most of debris from war is removed or cleaned
+  * Dung heaps are plowed under in hopes in hopes for future farming.  Fields are started to the south of Cobbleton
 
 ###  6 C.A.
 
@@ -426,9 +426,9 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 
 * Sanoske travels on a pilgrimage under the earth into the deep caverns.
 * COBBLETON:
-** Roads are finished and the inner wall is nearly completed.
-** Building planners notice older buildings that survived are too close to others, this probably fueled the fires during the war.  People are asked to spread further out as newcomers move into Cobbleton.
-** Workers start constructing buildings and homes on their own, but require sanction by Cobbleton officials.
+  * Roads are finished and the inner wall is nearly completed.
+  * Building planners notice older buildings that survived are too close to others, this probably fueled the fires during the war.  People are asked to spread further out as newcomers move into Cobbleton.
+  * Workers start constructing buildings and homes on their own, but require sanction by Cobbleton officials.
 
 ###  11 C.A.
 
@@ -461,10 +461,10 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 * Petros and his people receive official posting in [Narcosium](Narcosium) through the Elves, giving him legal access to the ruins.
 * Katrina and [Roku](Roku) travel to Cobbleton, where they are married in secret.
 * COBBLETON:
-** Dung Heaps are ready for planting.
-** irrigation systems are in place and working.
-** The utsushi completed one tunnel going from the tower in the mountains, where supplies are in storage in case of siege.
-** Sewer is completed in main areas of Cobbleton
+  * Dung Heaps are ready for planting.
+  * irrigation systems are in place and working.
+  * The utsushi completed one tunnel going from the tower in the mountains, where supplies are in storage in case of siege.
+  * Sewer is completed in main areas of Cobbleton
 
 ### 18 C.A.
 
@@ -480,7 +480,7 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 * The first riots begin in Austaura and Isaria; temples are the targets of most looting and destruction.
 * Katrina and her rebel army, the Golden Flame, are betrayed and captured. Katrina is taken to the home of her mother, Alatriel.
 * COBBLETON:
-** Renovations to Militia Barracks are completed as is a full prison area.  Under neat is the base of operations for the Order of the Silver Hand
+  * Renovations to Militia Barracks are completed as is a full prison area.  Under neat is the base of operations for the Order of the Silver Hand
 
 ### 20 C.A.
 
