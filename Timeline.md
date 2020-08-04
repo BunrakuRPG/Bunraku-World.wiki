@@ -361,7 +361,7 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 * [Lajon](Lajon), Sanoske and Cora meet at Serenity Outpost.
 * Shul Ger, the Traveler’s Temple, is found outside of Cobbleton.
 * The Purge of the False Gods
-** Amandeos the Divine activates Johannes Mahler's failsafe; his daughter Katrina.
+  * Amandeos the Divine activates Johannes Mahler's failsafe; his daughter Katrina.
 ** Shul Es, the Temple of the Tree, is found in the far north.
 ** [Lajon](Lajon), Sanoske, Cora and Katrina travel the Root of the World.
 ** The poison transmitted through Katrina seals the fate of the false gods.
@@ -381,14 +381,14 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 * Petros and [Lajon](Lajon) meet for the first time.
 * The Kami, the Children of the Shaper and the Wyrm, begin awakening.
 * COBBLETON:
-* * Utsushi approach Bagath about underground escape routes that can be done at the same time as the irrigation and sewage.  Bagath accepts the terms and the utsushi do only specialized labor from then on leaving most labor to be done by the mikoun.
+  * Utsushi approach Bagath about underground escape routes that can be done at the same time as the irrigation and sewage.  Bagath accepts the terms and the utsushi do only specialized labor from then on leaving most labor to be done by the mikoun.
 
 ###  3 C.A.
 
 * Shul Adon, the Temple of Kings, is found in the ruins of [Narcosium](Narcosium).
 * The first sighting of the Sengumi at [Narcosium](Narcosium).
 * The Nu'a homeland is decimated and the Diaspora begins.
-** COBBLETON: 4 wells are built in one year.
+  * COBBLETON: 4 wells are built in one year.
 
 ### 4 C.A.
 
