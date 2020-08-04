@@ -361,13 +361,13 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 * [Lajon](Lajon), Sanoske and Cora meet at Serenity Outpost.
 * Shul Ger, the Traveler’s Temple, is found outside of Cobbleton.
 * The Purge of the False Gods
-**Amandeos the Divine activates Johannes Mahler's failsafe; his daughter Katrina.
-**Shul Es, the Temple of the Tree, is found in the far north.
-**[Lajon](Lajon), Sanoske, Cora and Katrina travel the Root of the World.
-**The poison transmitted through Katrina seals the fate of the false gods.
-**The God of Orcs dies at the hands of [Lajon](Lajon), Sanoske and Cora, using the last strength of the God of Valor.
-**The Wyrm’s Tooth falls, unsealing the lost city of [Narcosium](Narcosium).
-**The names and images of the False Gods fade from memory and from paper.
+** Amandeos the Divine activates Johannes Mahler's failsafe; his daughter Katrina.
+** Shul Es, the Temple of the Tree, is found in the far north.
+** [Lajon](Lajon), Sanoske, Cora and Katrina travel the Root of the World.
+** The poison transmitted through Katrina seals the fate of the false gods.
+** The God of Orcs dies at the hands of [Lajon](Lajon), Sanoske and Cora, using the last strength of the God of Valor.
+** The Wyrm’s Tooth falls, unsealing the lost city of [Narcosium](Narcosium).
+** The names and images of the False Gods fade from memory and from paper.
 * COBBLETON:
 ** Bagaths tower is finished early mainly because of the hard work and expertise of the utsushi.
 ** A road made of cobblestone is commissioned.  The process is estimated to take 5 years.
