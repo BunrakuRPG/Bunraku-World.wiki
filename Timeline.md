@@ -722,3 +722,7 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 ### 790 C.A.
 
 * The Council of Cobbleton, under pressure by the growing power of Eretai and Utsushi Enchanters, approve them as a new delegation onto the council, bringing its total membership to ten.
+
+### 804 C.A.
+
+* A party of mercenaries is hired to recover the sword of the former champion of the Golden Flame, a religious order dedicated to Telios, from the burning tree of Palomir. In the attempt, it is discovered that the sword is acting as a focus for energy released by the everburning tree, and allowing souls of Elves killed in the war to return as a new race of Flame Elves. These Elves do not retain full memories of their prior life, but echoes of that existence remain. In the short term, it is decided that their existence should be kept secret from the world, as their small numbers make them vulnerable.
