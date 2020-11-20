@@ -726,3 +726,5 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 ### 804 C.A.
 
 * A party of mercenaries is hired to recover the sword of the former champion of the Golden Flame, a religious order dedicated to Telios, from the burning tree of Palomir. In the attempt, it is discovered that the sword is acting as a focus for energy released by the everburning tree, and allowing souls of Elves killed in the war to return as a new race of Flame Elves. These Elves do not retain full memories of their prior life, but echoes of that existence remain. In the short term, it is decided that their existence should be kept secret from the world, as their small numbers make them vulnerable.
+* Merchants and caravans heading to Umi begin to vanish on the road, leading Narcosium to quarantine the city. An Eretai researcher named Buol is sent to discover the cause.
+* Telios calls his first Oracle in centuries, a drunk named Sador. Through the Oracle, the Elves are informed that Telios has not abandoned them, but has been cut off from direct contact since the time of the false gods and cannot recover the connection. 
