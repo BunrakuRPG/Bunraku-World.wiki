@@ -1,4 +1,4 @@
-One of the elder races of the world, said to be created by [The Shaper](The Shaper) himself. 
+One of the elder races of the world, said to be created by [The Shaper](https://github.com/BunrakuRPG/Bunraku-World/wiki/The-Shaper) himself. 
 
 The Nu'a appear to be human in most ways, though they are often taller and darker skinned.  The difference in appearance between human and Nu'a is due to what is referred to as the the [Shaper's Touch](Shaper's Touch).  Every Nu'a carries a different manifestation of this touch.  Some have silver or golden hair, others have luminescent bronze skin, others have eyes like topaz.
 
