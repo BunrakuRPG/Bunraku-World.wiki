@@ -6,6 +6,14 @@
 
 ### [[Serensia]]
 
+### [[Utsushi Dominion]]
+
+### [[Nu'a (Nation)]]
+
+### [[Hibernia]]
+
+### [[Narcosium]]
+
 ## [[The Isarian League|Isaria]]
 
 ### [[Lorenzia]]
@@ -14,13 +22,6 @@
 
 ### [[Brae]]
 
-### [[Hibernia]]
-
-### [[Utsushi Dominion]]
-
-### [[Nu'a (Nation)]]
-
-### [[Narcosium]]
 
 # The Southern Continent
 
