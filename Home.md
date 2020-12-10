@@ -14,7 +14,15 @@ The Child's dream created a world that mixed fantastical stories with its own im
 
 Each of the original gods brought into being a race of their own. The Shaper created the [[Nu'a]], semi-angelic but mortal. Telios brought the [[Elves]] into being, while Tsukuyomi created the [[Tsuki Utsushi]], the Dark Elves. [[Cassandra]]'s children were the doglike wanderers called the [[Talihi]], while Luvian's brief affair with the moon goddess Tsukuyomi resulted in the lycanthropic [[Sengumi]]. The Wyrm, unable to create itself, reached outside of the Child's dream and brought the [[Humans]] into Bunraku.
 
-* [[Nations and Cultures]]
+Other races have found their way onto Bunraku in the ages since its creation, with origins shrouded in myth. The half-giant [[Eretai]], the goblinoid [[Bugbears]] and semi-draconic [[Kobolds]], and the recently arrived [[Dragonborn]]. In the recent age, new gods and spirits have also arisen, collectively referred to as the [[Kami]]. The Kami range from powerful beings like the Star Dragon[[Seiryū]], to lesser spirits.
+
+# Tell me more about the world itself
+
+Any era of Bunraku is open for campaigns, but the current era is set 800 years after the world was made real. There are a number of [[Nations and Cultures]] that have political and military sway, some at peace, others fighting for dominance. The Elvish nation has been shattered by a war that left their forest consumed by eternal flames, and are now refugees in search of a home. Some say there is a new home forming in the far east, in the town of [[Umi]], but it is a fragile thing. While the Dark Elves primarily live in vast and majestic underground cities, they have recently emerged and conquered territory called the [[Utsushi Dominion]] in search of a rare and powerful metal called [[Velorium]]. 
+
+In the northeast, races once considered monstrous -- the [[Bugbears]]
+
+* 
 * [[Timeline]]
 
 ![Bunraku main continent map circa 804 C.A.](https://github.com/BunrakuRPG/Bunraku-World/blob/master/images/Bunraku%20Continent%20(804%20C.A.).jpg)
