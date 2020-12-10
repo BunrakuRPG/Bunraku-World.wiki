@@ -28,6 +28,8 @@ In the northeast, race falsely considered monstrous--the [[Bugbears]] and [[Kobo
 
 The humans are broken into multiple nations since arriving in the world. The Empire of [[Austaura]], once the dominant military power due to the dragon-riding knights of the great Dragonfleet, is struggling under the weight of enemies on every border. Similarly, the merchant city of [[Serensia]] has seen its brief empire shattered by civil war into a number of small nations: Coastal, cosmopolitan [[Lorenzia]], Serensia's greatest trade rival in [[Gallo]], and provincial [[Brae]]. Finally, the former human nation of [[Hibernia]] has been conquered by an expedition of Dragonborn, who arrived on the continent to free the dragons of Austaura.
 
+In the east, the Sengumi control their sacred city of [[Narcosium]], where the most ancient and powerful of magical artifacts are stored beneath millennia of caves and catacombs beneath the city. And the southwest cape is under the loose control of the free cities of the [[Aresian Republic]], seen as little more than pirates by the rest of the world.
+
 For a very detailed look at how the world has evolved, we have a thorough [[Timeline]] of major events.
 
 
