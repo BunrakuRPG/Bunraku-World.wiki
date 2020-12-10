@@ -6,7 +6,17 @@
 
 ### [[Serensia]]
 
-### [[Bat Nabi]]
+### [[Lorenzia]]
+
+### [[Gallo]]
+
+### [[Brae]]
+
+### [[Hibernia]]
+
+### [[Utsushi Dominion]]
+
+### [[Nu'a (Nation)]]
 
 # The Southern Continent
 
