@@ -14,7 +14,7 @@ The Child's dream created a world that mixed fantastical stories with its own im
 
 Each of the original gods brought into being a race of their own. The Shaper created the [[Nu'a]], semi-angelic but mortal. Telios brought the [[Elves]] into being, while Tsukuyomi created the [[Tsuki Utsushi]], the Dark Elves. [[Cassandra]]'s children were the doglike wanderers called the [[Talihi]], while Luvian's brief affair with the moon goddess Tsukuyomi resulted in the lycanthropic [[Sengumi]]. The Wyrm, unable to create itself, reached outside of the Child's dream and brought the [[Humans]] into Bunraku.
 
-Other races have found their way onto Bunraku in the ages since its creation, with origins shrouded in myth. The half-giant [[Eretai]], the goblinoid [[Bugbears]] and semi-draconic [[Kobolds]], and the recently arrived [[Dragonborn]]. In the recent age, new gods and spirits have also arisen, collectively referred to as the [[Kami]]. The Kami range from powerful beings like the Star Dragon[[Seiryū]], to lesser spirits.
+Other races have found their way onto Bunraku in the ages since its creation, with origins shrouded in myth. The half-giant [[Eretai]], the goblinoid [[Bugbears]] and semi-draconic [[Kobolds]], and the recently arrived [[Dragonborn]]. In the recent age, new gods and spirits have also arisen, collectively referred to as the [[Kami]]. The Kami range from powerful beings like the Star Dragon [[Seiryū]], to lesser spirits.
 
 # Tell me more about the world itself!
 
