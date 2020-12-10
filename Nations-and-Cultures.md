@@ -14,6 +14,8 @@
 
 ### [[Narcosium]]
 
+### [[Trov Eretai]]
+
 ## [[The Isarian League|Isaria]]
 
 ### [[Lorenzia]]
