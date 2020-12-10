@@ -16,16 +16,21 @@ Each of the original gods brought into being a race of their own. The Shaper cre
 
 Other races have found their way onto Bunraku in the ages since its creation, with origins shrouded in myth. The half-giant [[Eretai]], the goblinoid [[Bugbears]] and semi-draconic [[Kobolds]], and the recently arrived [[Dragonborn]]. In the recent age, new gods and spirits have also arisen, collectively referred to as the [[Kami]]. The Kami range from powerful beings like the Star Dragon[[Seiryū]], to lesser spirits.
 
-# Tell me more about the world itself
+# Tell me more about the world itself!
+
+Most of the campaigns in Bunraku have taken place on the eastern continent. As of the year 804 C.A., this is how that continent looks:
+
+![Bunraku main continent map circa 804 C.A.](https://github.com/BunrakuRPG/Bunraku-World/blob/master/images/Bunraku%20Continent%20(804%20C.A.).jpg)
 
 Any era of Bunraku is open for campaigns, but the current era is set 800 years after the world was made real. There are a number of [[Nations and Cultures]] that have political and military sway, some at peace, others fighting for dominance. The Elvish nation has been shattered by a war that left their forest consumed by eternal flames, and are now refugees in search of a home. Some say there is a new home forming in the far east, in the town of [[Umi]], but it is a fragile thing. While the Dark Elves primarily live in vast and majestic underground cities, they have recently emerged and conquered territory called the [[Utsushi Dominion]] in search of a rare and powerful metal called [[Velorium]]. 
 
-In the northeast, races once considered monstrous -- the [[Bugbears]]
+In the northeast, race falsely considered monstrous--the [[Bugbears]] and [[Kobolds]]--have seen the once-anarchic settlement of [[Cobbleton]] become a prosperous free city, known as the vital center of learning and magical experimentation in the world. The [[Trov Eretai|Eretai]] control much of the south of the continent, and a recent coup has resulted in the expulsion of their sorcerous Scholars. To their north, the [[Nu'a (Nation)|Nu'a]] have finally achieved a lasting independence after centuries under the control of other nations.
 
-* 
-* [[Timeline]]
+The humans are broken into multiple nations since arriving in the world. The Empire of [[Austaura]], once the dominant military power due to the dragon-riding knights of the great Dragonfleet, is struggling under the weight of enemies on every border. Similarly, the merchant city of [[Serensia]] has seen its brief empire shattered by civil war into a number of small nations: Coastal, cosmopolitan [[Lorenzia]], Serensia's greatest trade rival in [[Gallo]], and provincial [[Brae]]. Finally, the former human nation of [[Hibernia]] has been conquered by an expedition of Dragonborn, who arrived on the continent to free the dragons of Austaura.
 
-![Bunraku main continent map circa 804 C.A.](https://github.com/BunrakuRPG/Bunraku-World/blob/master/images/Bunraku%20Continent%20(804%20C.A.).jpg)
+For a very detailed look at how the world has evolved, we have a thorough [[Timeline]] of major events.
+
+
 
 
 [[To-Do]]
