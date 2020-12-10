@@ -4,6 +4,10 @@ We're happy to have you here. Let's dip our feet in the water with the basics.
 
 # What is Bunraku?
 
+Bunraku was born out of the dream of a godlike Child, put into a magical sleep by people terrified of what it could do with its powers. It is formed of fragments of hundreds of other worlds, myths and legends and stories that the Child had heard before its sleep, and spun into the fabric of its dream. Almost 800 years ago, the Child woke, but as it did, it gave its creation a parting gift and used its powers to make the world real before the dream ended.
+
+To get a bit more of the flavor of the world of Bunraku, we've got a short [[Overview]] for you.
+
 
 
 * [[Overview]]
