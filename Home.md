@@ -18,11 +18,11 @@ Other races have found their way onto Bunraku in the ages since its creation, wi
 
 # Tell me more about the world itself!
 
-Most of the campaigns in Bunraku have taken place on the eastern continent. As of the year 804 C.A., this is how that continent looks:
+Any era of Bunraku is open for campaigns, but the current era is set 800 years after the world was made real. Most of the campaigns in Bunraku have taken place on the eastern continent. As of the year 804 C.A., this is how that continent looks:
 
 ![Bunraku main continent map circa 804 C.A.](https://github.com/BunrakuRPG/Bunraku-World/blob/master/images/Bunraku%20Continent%20(804%20C.A.).jpg)
 
-Any era of Bunraku is open for campaigns, but the current era is set 800 years after the world was made real. There are a number of [[Nations and Cultures]] that have political and military sway, some at peace, others fighting for dominance. The Elvish nation has been shattered by a war that left their forest consumed by eternal flames, and are now refugees in search of a home. Some say there is a new home forming in the far east, in the town of [[Umi]], but it is a fragile thing. While the Dark Elves primarily live in vast and majestic underground cities, they have recently emerged and conquered territory called the [[Utsushi Dominion]] in search of a rare and powerful metal called [[Velorium]]. 
+There are a number of [[Nations and Cultures]] that have political and military sway, some at peace, others fighting for dominance. The Elvish nation has been shattered by a war that left their forest consumed by eternal flames, and are now refugees in search of a home. Some say there is a new home forming in the far east, in the town of [[Umi]], but it is a fragile thing. While the Dark Elves primarily live in vast and majestic underground cities, they have recently emerged and conquered territory called the [[Utsushi Dominion]] in search of a rare and powerful metal called [[Velorium]]. 
 
 In the northeast, race falsely considered monstrous--the [[Bugbears]] and [[Kobolds]]--have seen the once-anarchic settlement of [[Cobbleton]] become a prosperous free city, known as the vital center of learning and magical experimentation in the world. The [[Trov Eretai|Eretai]] control much of the south of the continent, and a recent coup has resulted in the expulsion of their sorcerous Scholars. To their north, the [[Nu'a (Nation)|Nu'a]] have finally achieved a lasting independence after centuries under the control of other nations.
 
