@@ -8,12 +8,13 @@ Bunraku was born out of the dream of a godlike Child, put into a magical sleep b
 
 To get a bit more of the flavor of the world of Bunraku, we've got a short [[Overview]] for you.
 
+# Who lives on Bunraku?
 
+The Child's dream created a world that mixed fantastical stories with its own imagination. It is a world built by the [[Gods|Gods and Spirits]] it first created, [[The Shaper]] and the [[Wyrm]], and children and children's children of those beings. The Shaper and Wyrm were two perfectly balanced forces of Order and Chaos, Birth and Decay. The Shaper created four children to help him form Bunraku: [[Tsukuyomi]] of the Moon, [[Telios]] of the Sun, [[Cassandra]] of the Stars, and [[Luvian]] of the Sky.
 
-* [[Overview]]
-* [[Races]]
+Each of the original gods brought into being a race of their own. The Shaper created the [[Nu'a]], semi-angelic but mortal. Telios brought the [[Elves]] into being, while Tsukuyomi created the [[Tsuki Utsushi]], the Dark Elves. [[Cassandra]]'s children were the doglike wanderers called the [[Talihi]], while Luvian's brief affair with the moon goddess Tsukuyomi resulted in the lycanthropic [[Sengumi]]. The Wyrm, unable to create itself, reached outside of the Child's dream and brought the [[Humans]] into Bunraku.
+
 * [[Nations and Cultures]]
-* [[Gods and Spirits]]
 * [[Timeline]]
 
 ![Bunraku main continent map circa 804 C.A.](https://github.com/BunrakuRPG/Bunraku-World/blob/master/images/Bunraku%20Continent%20(804%20C.A.).jpg)
