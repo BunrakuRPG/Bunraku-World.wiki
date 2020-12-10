@@ -18,6 +18,8 @@
 
 ### [[Nu'a (Nation)]]
 
+### [[Narcosium]]
+
 # The Southern Continent
 
 # The Western Continent
