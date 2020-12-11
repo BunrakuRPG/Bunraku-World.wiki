@@ -32,6 +32,7 @@ One of the elder races of the world, said to be created by The Shaper himself. T
 
 ## [[Sengumi]]
 
+The Sengumi are a lycanthropic race, sometimes confused with werewolves. Unlike werewolves, though, the Sengumi are not cursed, and are in full control of their abilities. Born from the brief union of the sky god Luvian, and the moon goddess Tsukuyomi, for millennia, the Sengumi found themselves trapped in stasis with a mountain called The Wyrm's Tooth. They believe the city of [[Narcosium]] is rightfully theirs, and are fierce in their defense of it since awaking and resettling in their old home. They have a deep distrust of humans, who they see as usurpers of their home. While the humans still outnumber the Sengumi in Narcosium, that is changing, and the humans of the city fear what will happen when the tide turns.
 
 ## [[Talihi]]
 
