@@ -18,6 +18,8 @@ Lady of the Moon and creator of the [[Tsuki Utsushi]] - the Dark Elves.  A sourc
 
 Lord of the Sun and creator of the [[Elves]].  A warlord in some texts, and a king in others.  Telios fell out of favor among the Elves during the time of the False Gods, and his increased worship does not sit well with the  now powerless followers of the forgotten false elven god.  Never portrayed in humanoid form, he is viewed simply as a golden flame.
 
+## Deceased or Missing
+
 ### [[Luvian]]
 
 Lord of the Sky, now deceased.  During the time of the false gods, the Elvish false god attempted to assassinate Telios, but as the sky stands before the sun, Luvian stepped before the arrow of the false god and took the deathblow himself.  He has no race that is his, but the [[Sengumi]] claim to be the children of both Luvian and Tsukiyomi, who were once lovers.  No images of Luvian exist.  His temples were torn down and his artifacts smashed following his death.
