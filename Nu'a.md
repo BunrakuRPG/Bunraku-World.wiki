@@ -28,19 +28,27 @@ The Nu'a are notoriously poor chroniclers of any event not tied to their own spi
 
 ## Diaspora
 
-In 2 c.e., the rains stopped coming to the savanna.  What was thought to be only a seasonal event became dire as the drought entered its second year.  The wells dried, the crops began to perish and the animals migrated away from the traditional Nu'a hunting lands.
+In 2 c.e., the rains stopped coming to the savanna.  What was thought to be only a seasonal event became dire as the drought entered its second year.  The wells dried, the crops began to perish and the animals migrated away from the traditional Nu'a hunting lands. It became clear to the priests that this was not a natural event, but a push from their god, The Shaper, to change their ways.
 
-When [Lajon](Lajon) and his companions passed through his homeland in 4 c.e., the situation had become critical.  The Nu'a had sacrificed and prayed, but no answer had come as to what they had done to displease The Shaper.  Their answer finally came through Lajon, now the chosen champion of their god.
+It was a time of crisis for the world, and forces of The Shaper's opposing force, The Wyrm, had begun to move upon the world. The Nu'a had too long been separate from the world.  Their intentions aside, the people of The Shaper had reserved their best minds for themselves while the world tilted to the side of The Wyrm.  A time of trials had arrived, and now the Nu'a could no longer cling to their rightful lands. Never before had The Shaper delivered such a forceful call to his people.  Confused but obedient, the Nu'a followed their god's will with a heavy heart.  Would they be permitted to return to their homes in this generation?  Would any of them see the great savannas again?
 
-The Nu'a had too long been separate from the world.  Their intentions aside, the people of The Shaper had reserved their best minds for themselves while the world tilted to the side of The Wyrm.  A time of trials had arrived, and now the Nu'a could no longer cling to their rightful lands.  Lajon pronounced The Shaper's will: until the Nu'a had played their role in lifting the world out of the dark, their home would reject them.
-
-Never before had The Shaper delivered such a forceful call to his people.  Confused but obedient, the Nu'a followed their god's will with a heavy heart.  Would they be permitted to return to their homes in this generation?  Would any of them see the great savannas again?
-
-For almost 200 years, only handful of Nu'a remain in the south.  Those too old or too stubborn did not leave, choosing instead to suffer the droughts in the homes they knew.  The others have scattered to the corners of the earth, taking residence among the other races as their god had commanded.  What purpose they were being asked to play was still unknown. 
+For almost 200 years, only handful of Nu'a remained in the south.  Those too old or too stubborn did not leave, choosing instead to suffer the droughts in the homes they knew.  The others have scattered to the corners of the earth, taking residence among the other races as their god had commanded.  What purpose they were being asked to play was still unknown. 
 
 ## Human Occupation and the War of The Pale Lady
 
 By the 150s C.A., the worst of the droughts had passed, and while the Nu'a homeland was less fertile than it had been in its past, it was again livable. Humans began to move south from the empires of [[Isaria]] and [[Austaura]], looking for new homes. When deposits of precious gemstones were discovered by these settlers, those two empires began to claim Nu'a land for themselves. 
+
+As they did, a powerful Kami rose up in the desert called The Pale Lady. A Kami of pure order, she built an army in her name that intended to conquer the ancient Nu'a city of Bat Nabi, and from there, establish an eternal empire of reason and law to rule all mortals. A coalition of Isarian and Nu'a fighters held the city of Bat Nabi against her forces, and in the battle, she fell to a holy warrior of the fox goddess Inari named Marquis.
+
+In the wake of the war, Isaria and Austaura were too weakened to hold onto their territory. This did not lead to freedom for the Nu'a, though, because as those forces moved out, the merchant city of Serensia swept in to fill the power vacuum. Their occupation would last, in one form or another, for the next 400 years. First as the growing empire of Serensia, then--following the civil war that shattered their realm into splinters--by the short-lived Kingdom of Awon. That kingdom was slowly undermined and then outright overthrown in the [[Five Shining Days]], a swift rebellion that exiled its last human king.
+
+## The Nu'a Nation: A Haven for Kami
+
+During the Arcanist Terror and Serensian Civil War that saw the brutal Seekers hunting and murdering any Kami they could find, the Nu'a took it as their duty to protect all the worshipers and Kami they could. The Nu'a saw all Kami as children of The Shaper, and decided the death of any Kami was blasphemy. They hid any refugees who came from the Seekers, even as they were ruled by a government that supported the hunt. When the wars finally ended and the Nu'a gained their independence, they were aided by the priests and paladins of dozens of the Kami they had saved.
+
+These worshipers--and in some cases, the Kami themselves--now reside in the Nu'a Nation, and help to protect and rebuild their land. Through the aid of these allies, the Nu'a have begun the long process of revitalizing their home, bringing it back to the fertility it once knew. Many Nu'a see this as the final fulfillment of their god's mission to use their gifts to protect others, and the fertility returning as the gifts of this work. Even today, Kami at risk of capture and death at the hands of Enchanters are protected at any cost. Enchanters themselves are forbidden in Nu'a lands, and any attempt to kill a Kami is the only crime punishable by death under Nu'a law.
+
+In this new nation, the [[Kritai]] are a mix of Shaper holy warriors and paladins of any Kami who wishes to be reside in their lands. The ruling council remains entirely Nu'a, but those worshippers who seek protection are treated otherwise as citizens of the Nu'a Nation.
 
 ***
 
