@@ -32,7 +32,7 @@ Princess of the deep places, she rules the most ancient of tunnels beneath the g
 
 Devourer of souls.  The beast of the deep places has few followers, but has found devotion amongst those with such a desire for revenge that they'd damn the souls of their enemies to be the food of dark gods.  The most devoted of Rulos are the exiled Elves of Isaria.  Kicked out of their home for siding with a false god against [[Telios]] centuries before, they use the power of this terrible god to seek retribution.
 
-### [[Seiryū]]/Qinglong
+### [[Seiryū/Qinglong|Seiryū]]
 
 The Azure Dragon of the Stars, inheritor to the powers of [[Cassandra]].  Following the Ausarian Revolt which placed the Celestial Monarchy on the throne, the [[Star Dragon]] ascended to his place in Cassandra's kingdom.  It is believed that the Dragonborn of the east are the children of this god, who call him Qinglong, though the Dragonborn are still unconvinced that Seiryū is not a pretender to their own creator's throne.
 
