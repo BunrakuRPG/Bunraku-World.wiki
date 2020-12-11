@@ -30,11 +30,14 @@ The small, vaguely draconic Kobolds are easy to overlook, but are as canny and c
 
 One of the elder races of the world, said to be created by The Shaper himself. The Nu'a appear to be human in most ways, though they are often taller and darker skinned. The difference in appearance between human and Nu'a is due to what is referred to as the the Shaper's Touch. Every Nu'a carries a different manifestation of this touch. Some have silver or golden hair, others have luminescent bronze skin, others have eyes like topaz.
 
+## [[Sengumi]]
+
+
+## [[Talihi]]
+
+Talihi are a rare race on the eastern continent, though it is where they were created by the now-dead goddess of the stars, Cassandra. They are a wandering people, who rarely settle down in any one place for long. They left the eastern continent centuries ago, and settled with the Dragonborn for a time before some began to return to their old home in small numbers. They are a doglike, humanoid race.
+
 ## [[Tsuki Utsushi]] (Dark Elves)
 
 Accustomed to life underground, the Tsuki Utsushi have only recently begun to settle lands on the surface. Few non-Utsushi have been permitted to see their subterranean cities, but those who did have reported architecture and craftsmanship unlike anything they've seen. Their caves are the only known source of Mithril, and they have formed a powerful trade network because of it. Under a new, more militant regime, though, they have moved out from their caves and conquered territory rich in another, even rarer metal, used in the most powerful enchantments: [[Velorium]]. Utsushi are as long-lived as the Elves, and have pitch-black skin and white or silver hair. 
 
-
-### [[Talihi]]
-
-### [[Sengumi]]
