@@ -1,9 +1,8 @@
 One of the elder races of the world, said to be created by [The Shaper](https://github.com/BunrakuRPG/Bunraku-World/wiki/The-Shaper) himself. 
 
-The Nu'a appear to be human in most ways, though they are often taller and darker skinned.  The difference in appearance between human and Nu'a is due to what is referred to as the the [Shaper's Touch](Shaper's Touch).  Every Nu'a carries a different manifestation of this touch.  Some have silver or golden hair, others have luminescent bronze skin, others have eyes like topaz.
+The Nu'a appear to be human in most ways, though they are often taller and darker skinned.  The difference in appearance between human and Nu'a is due to what is referred to as the the Shaper's Touch.  Every Nu'a carries a different manifestation of this touch.  Some have silver or golden hair, others have luminescent bronze skin, others have eyes like topaz.
 
-The Nu'a once lived almost exclusively in the lands in the south of the continent.  When the fertile savanna began to dry in 2 c.e., the Nu'a were slowly driven out.  Only scattered Nu'a villages remain in what is now the [Great Southern Desert](Great Southern Desert).  The rest have moved out across the continent, and can be found in most major cities.
-
+The Nu'a large in the lands in central desert, north of the Sea of Salt. These are lands that have been contested by many nations over the centuries, and, as a less numerous and militant culture overall, the Nu'a have been occupied multiple times. Despite this, they have tenaciously protected their right to their home, and have outlasted every occupation. A century and a half ago, the human nation that claimed their lands was overthrown by the Nu'a, and since then they have been independent. Many of those Nu'a who live outside of their homeland are descended from migrants who left centuries earlier, when the homeland was largely claimed by the desert. In recent years, the Nu'a have begun the process of restoring their lands to full fertility, drawing families back to their revitalized home.
 
 ## Creation Legends
 
@@ -14,12 +13,6 @@ Despite numerous differences in the details of this creation, the Nu'a belief in
 In some versions of the tale, the Shaper wove them out of the grass of the savanna that would become their homes.  In others, the first Nu'a were physical children of the Shaper, though no mother is ever suggested in these tales.  This version exists in the most confusing and mystical of the Nu'a works, such as the [Talrash](Talrash), an ancient scroll of unknown authorship.
 
 While not as fervent as the other elder races on the issue, the Nu'a believe themselves the first race on the world, for if the Shaper preceded the other gods, so must the Nu'a precede the other gods' children.
-
-## The Shaper's Touch
-
-Every Nu'a carries a mark of his or her heritage, which they refer to as the Shaper's Touch.  The nature of this mark varies from Nu'a to Nu'a, but all can be recognized by these features once one knows what to look for.
-
-A Nu'a typically has one distinctive feature, such as golden or bronze skin, silver, golden or copper hair, or topaz eyes.  A very few Nu'a carry two such features, though this is very rare.  A Nu'a will often inherit the feature of one of its parents. Which parent - mother or father - varies from child to child.  Those Nu'a who carry two marks of their creator's touch are seen as carrying a special destiny.
 
 
 ## History and Culture
@@ -43,12 +36,23 @@ The Nu'a had too long been separate from the world.  Their intentions aside, the
 
 Never before had The Shaper delivered such a forceful call to his people.  Confused but obedient, the Nu'a followed their god's will with a heavy heart.  Would they be permitted to return to their homes in this generation?  Would any of them see the great savannas again?
 
-Today only a handful of Nu'a remain in the south.  Those too old or too stubborn did not leave, choosing instead to suffer the droughts in the homes they knew.  The others have scattered to the corners of the earth, taking residence among the other races as their god had commanded.  What purpose they were being asked to play was still unknown.  The Wyrm was ascending, this much was clear.  But what could an exiled people do to turn such a tide?
+For almost 200 years, only handful of Nu'a remain in the south.  Those too old or too stubborn did not leave, choosing instead to suffer the droughts in the homes they knew.  The others have scattered to the corners of the earth, taking residence among the other races as their god had commanded.  What purpose they were being asked to play was still unknown. 
 
+## Human Occupation and the War of The Pale Lady
+
+By the 150s C.A., the worst of the droughts had passed, and while the Nu'a homeland was less fertile than it had been in its past, it was again livable. Humans began to move south from the empires of [[Isaria]] and [[Austaura]], looking for new homes. When deposits of precious gemstones were discovered by these settlers, those two empires began to claim Nu'a land for themselves. 
 
 ***
 
-### NUA TRAITS
+# NUA TRAITS
+
+## The Shaper's Touch
+
+Every Nu'a carries a mark of his or her heritage, which they refer to as the Shaper's Touch.  The nature of this mark varies from Nu'a to Nu'a, but all can be recognized by these features once one knows what to look for.
+
+A Nu'a typically has one distinctive feature, such as golden or bronze skin, silver, golden or copper hair, or topaz eyes.  A very few Nu'a carry two such features, though this is very rare.  A Nu'a will often inherit the feature of one of its parents. Which parent - mother or father - varies from child to child.  Those Nu'a who carry two marks of their creator's touch are seen as carrying a special destiny.
+
+## Statistics
 
 **Abilty Score Increase**:  Charisma +2, Wisdom +1
 
