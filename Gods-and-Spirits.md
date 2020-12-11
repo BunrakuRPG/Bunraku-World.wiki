@@ -20,7 +20,7 @@ The wise fox of the harvest, the protector of those without power to protect the
 
 The eight million gods of the world, the host of unnamed Kami who rule the small places in the world.  The Kami have developed a following of their own since they came into the world.  Many believe there are no true differences between the gods and the Kami, but are in fact all facets of the same gem. They believe that all of the spirits of the world should be listened to and respected.
 
-### [[[Oisin]]]
+### [[Oisin]]
 
 The first Kami, said to have been born just before the arrival of the [[False Gods]] blocked more from arising. It survived by hiding itself from the sight of the False Gods, cloaking the small village of Dun Finnen in the process. Oisin and Dun Finnen did not reemerge until just before The Child's waking, as more Kami began to join it. Oisin is a local Kami, and thus has few followers outside of the land it protects, but it is said Oisin's has great control over perception and the flow of time.
 
