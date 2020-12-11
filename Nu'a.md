@@ -15,16 +15,15 @@ In some versions of the tale, the Shaper wove them out of the grass of the savan
 While not as fervent as the other elder races on the issue, the Nu'a believe themselves the first race on the world, for if the Shaper preceded the other gods, so must the Nu'a precede the other gods' children.
 
 
-## History and Culture
+## Culture
 
-The Nu'a are a reclusive race, though not as much as the Tsuki Utsushi.  Their distant lands and lack of commercial resources separate them from the other races, as does their disinterest in most worldly matters.  In times of war, especially during the return of [The Wyrm](The Wyrm), the Nu'a have never failed to answer a call for assistance.  Still, since the time of the [Great War](Great War), most nations the Nu'a have been largely forgotten and were not called upon to fight at either the [Celestia River](Celestia River) nor at the [Battle of Cobbleton](Battle of Cobbleton).
+The Nu'a are a reclusive race, though not as much as the Tsuki Utsushi.  Their distant lands and lack of commercial resources separate them from the other races, as does their disinterest in most worldly matters.
 
-The central focus of the Nu'a culture is religious.  All children are expected to attend spiritual education that would rival that of most human priests.  The most noble paths for a young Nu'a to take are both spiritual: the path of the priest of the paladin.  Often it is the men who become religious leaders in the community, and the women who become the warriors to defend that community.  Like the lionesses of the savanna, the women are the hunters.
+The central focus of the Nu'a culture is religious.  All children are expected to attend spiritual education that would rival that of most human priests.  The most noble paths for a young Nu'a to take are both spiritual: the path of the priest of the [[Kritai]], an order of holy warriors.  Often it is the men who become religious leaders in the community, and the women who become the warriors to defend that community.  Like the lionesses of the savanna, the women are the hunters.
 
 This is not to say that such a split is enforced.  A number of the greatest priests and strongest champions have been of the opposite gender.  It is more of an inclination, a mirroring of the great hunters of the plains.  For this reason many human texts refer to the Nu'a as the "Lions of the Shaper."
 
-The Nu'a are notoriously poor chroniclers of any event not tied to their own spiritual growth.  Much has been written of the shaper, of the lives of priests and champions, but little exists about the founding of towns or their contact with other people.  A clear picture exists of the Nu'a as a people, but our understanding of Nu'a as a nation is a murky indeed.
-
+The Nu'a are notoriously poor chroniclers of any event not tied to their own spiritual growth.  Much has been written of The Shaper, of the lives of priests and champions, but little exists about the founding of towns or their contact with other people. Modern history of the Nu'a exists largely because of human historians who took an interest in their people.
 
 ## Diaspora
 
