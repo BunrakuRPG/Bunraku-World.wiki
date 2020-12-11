@@ -1,2 +1,5 @@
+* [[Gods and Spirits]]
+* [[Races]]
+* [[Nations and Cultures]]
 * [[Timeline]]
 * [[To-Do]]
