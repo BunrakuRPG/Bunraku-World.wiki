@@ -25,6 +25,8 @@ This is not to say that such a split is enforced.  A number of the greatest prie
 
 The Nu'a are notoriously poor chroniclers of any event not tied to their own spiritual growth.  Much has been written of The Shaper, of the lives of priests and champions, but little exists about the founding of towns or their contact with other people. Modern history of the Nu'a exists largely because of human historians who took an interest in their people.
 
+# History
+
 ## Diaspora
 
 In 2 c.e., the rains stopped coming to the savanna.  What was thought to be only a seasonal event became dire as the drought entered its second year.  The wells dried, the crops began to perish and the animals migrated away from the traditional Nu'a hunting lands. It became clear to the priests that this was not a natural event, but a push from their god, The Shaper, to change their ways.
