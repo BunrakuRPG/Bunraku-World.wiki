@@ -10,6 +10,10 @@ Once a respected and revered race due to their understanding of magic and long l
 
 Sometimes incorrectly assumed to be related to giants, the Eretai's true origins are largely unknown. The largest of the populous races in Bunraku, they have kept themselves separate from most others for the majority of their history. They have warred often with the [[Nu'a]], but a magical disaster in the far past left them cursed and without power for centuries. Over time, they broke into two subraces: the more militant Brutes, and magically-inclined Scholars. These subraces are rivals for power, and at present, the Scholars have found themselves exiled from the Eretai nation.
 
+## [[Dragonborn]]
+
+The Dragonborn hail from the distant western continent, and claim descent from the dragon god Qinglong. Their home is ruled over by ancient dragons, most of whom are in constant conflict with each other. The Dragonborn themselves are adept at war, something the races of the eastern continent learned when they conquered human lands in a campaign to free all dragons from service in Austaura's dragonfleet. 
+
 ## [[Half-Elves]]
 
 Elves rarely find love outside their own people, but of those who have, it is possible for elves to have children only with humans. These half-elves struggle to find acceptance with the elves, while Humans tend to see them as no different than Elves. They are longer-lived than humans, but only somewhat. They have less-pronounced points on their ears, and rounder, more human features.
@@ -30,8 +34,6 @@ One of the elder races of the world, said to be created by The Shaper himself. T
 
 Accustomed to life underground, the Tsuki Utsushi have only recently begun to settle lands on the surface. Few non-Utsushi have been permitted to see their subterranean cities, but those who did have reported architecture and craftsmanship unlike anything they've seen. Their caves are the only known source of Mithril, and they have formed a powerful trade network because of it. Under a new, more militant regime, though, they have moved out from their caves and conquered territory rich in another, even rarer metal, used in the most powerful enchantments: [[Velorium]]. Utsushi are as long-lived as the Elves, and have pitch-black skin and white or silver hair. 
 
-
-### [[Dragonborn]]
 
 ### [[Talihi]]
 
