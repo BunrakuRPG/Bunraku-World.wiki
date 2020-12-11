@@ -67,3 +67,7 @@ Devourer of souls.  The beast of the deep places has few followers, but has foun
 ### [[The Pale Lady]]
 
 A Kami whose name was never known, who rose up to solidify the power of order, of The Shaper, and ensure that the chaos of The Wyrm and its Kami could never again threaten the world. She gathered followers in the deserts of the south and attempted to take the city of [[Bat Nabi]], home of the Shaper's first temple on Bunraku. There, she intended to draw power from the realm of her creator and create an eternal empire. Defeated and destroyed during the [[Seige of Bat Nabi]] by Marquis, a paladin of Inari, she was one of the first kami to die. The damage she caused led to a great shift in power in the south, shattering [[Isaria]]'s dominance and allowing the rise of the Serensian Empire. The [[Arcanist]] faction formed as a result of her assault, giving fuel to those who wished to destroy or control the Kami so no spirit could ever again cause so much damage.
+
+### [[Amarugamu]]
+
+The new Kami of Umi, born out of thousands of dead Kami through the power of Cyromir, a cutting of the great Elvish tree of Palomir.
