@@ -16,4 +16,4 @@
 
 ### [[Dragonborn]]
 
-### [[Tieflings]]
+### [[Talihi]]
