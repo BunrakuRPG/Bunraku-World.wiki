@@ -14,6 +14,10 @@ Elves rarely find love outside their own people, but of those who have, it is po
 
 The most populous race on the eastern continent of Bunraku, human nations claim much of the land in the northwest of that continent. They are an adaptable race, but also seen as dangerous by many of the other races. Many of the world's greatest disasters have been at the hands of armies led by human nations, and both of the most deadly champions of [[The Wyrm]] were human.
 
+## [[Kobolds]]
+
+The small, vaguely draconic Kobolds are easy to overlook, but are as canny and capable as any of the larger races. Their origins are unknown, nor is their true relationship with actual dragons, but it is known that for much of their history, they were slaves of the [[Eretai]]. Since they've escaped captivity, they have moved north and become one of the founding races of [[Cobbleton]].
+
 ## [[Nu'a]]
 
 One of the elder races of the world, said to be created by The Shaper himself. The Nu'a appear to be human in most ways, though they are often taller and darker skinned. The difference in appearance between human and Nu'a is due to what is referred to as the the Shaper's Touch. Every Nu'a carries a different manifestation of this touch. Some have silver or golden hair, others have luminescent bronze skin, others have eyes like topaz.
@@ -22,8 +26,6 @@ One of the elder races of the world, said to be created by The Shaper himself. T
 
 Accustomed to life underground, the Tsuki Utsushi have only recently begun to settle lands on the surface. Few non-Utsushi have been permitted to see their subterranean cities, but those who did have reported architecture and craftsmanship unlike anything they've seen. Their caves are the only known source of Mithril, and they have formed a powerful trade network because of it. Under a new, more militant regime, though, they have moved out from their caves and conquered territory rich in another, even rarer metal, used in the most powerful enchantments: [[Velorium]]. Utsushi are as long-lived as the Elves, and have pitch-black skin and white or silver hair. 
 
-
-### [[Kobolds]]
 
 ### [[Eretai]]
 
