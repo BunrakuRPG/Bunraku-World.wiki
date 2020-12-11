@@ -18,6 +18,12 @@ Lady of the Moon and creator of the [[Tsuki Utsushi]] - the Dark Elves.  A sourc
 
 Lord of the Sun and creator of the [[Elves]].  A warlord in some texts, and a king in others.  Telios fell out of favor among the Elves during the time of the False Gods, and his increased worship does not sit well with the  now powerless followers of the forgotten false elven god.  Never portrayed in humanoid form, he is viewed simply as a golden flame.
 
+### [[Seiryū]]/Qinglong
+
+The Azure Dragon of the Stars, inheritor to the powers of [[Cassandra]].  Following the Ausarian Revolt which placed the Celestial Monarchy on the throne, the [[Star Dragon]] ascended to his place in Cassandra's kingdom.  It is believed that the Dragonborn of the east are the children of this god, who call him Qinglong, though the Dragonborn are still unconvinced that Seiryū is not a pretender to their own creator's throne.
+
+Born from the power of Cassandra's sacrifice, as a single tear fell to the world in the form a dragon's egg. From that egg hatched the [[Star Dragon]], who grew in in power until the day when the three aspects of its mother -- the tear, the Star Sword, and the Starheart -- were joined and the Star Dragon rose as Seiryū, Dragon of the Stars, the first being to ascend to the power of the first gods.
+
 ## Deceased or Missing
 
 ### [[Luvian]]
@@ -27,12 +33,6 @@ Lord of the Sky, now deceased.  During the time of the false gods, the Elvish fa
 ### [[Cassandra]]
 
 Lady of the Stars and creator of the [[Talihi]].  She is now deceased.  In the first great war against the Wyrm long ago, Cassandra sacrificed herself to save the world from the Wyrm.  It is said a single tear fell from her upon her death and came to the earth.  A town now stands in that place, and it is said a [[Star Dragon]], the only one of its kind, is all that remains of her legacy.  Portrayed as crown of stars.
-
-### [[Seiryū]]/Qinglong
-
-The Azure Dragon of the Stars, inheritor to the powers of [[Cassandra]].  Following the Ausarian Revolt which placed the Celestial Monarchy on the throne, the [[Star Dragon]] ascended to his place in Cassandra's kingdom.  It is believed that the Dragonborn of the east are the children of this god, who call him Qinglong, though the Dragonborn are still unconvinced that Seiryū is not a pretender to their own creator's throne.
-
-Born from the power of Cassandra's sacrifice, as a single tear fell to the world in the form a dragon's egg. From that egg hatched the [[Star Dragon]], who grew in in power until the day when the three aspects of its mother -- the tear, the Star Sword, and the Starheart -- were joined and the Star Dragon rose as Seiryū, Dragon of the Stars, the first being to ascend to the power of the first gods.
 
 # The [[Kami]]
 
