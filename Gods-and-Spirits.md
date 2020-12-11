@@ -1,3 +1,11 @@
+# The Gods and Spirits of Bunraku
+
+In the beginning, there were only two Gods: [[The Shaper]], god of Order and Creation; and [[The Wyrm]], god of Chaos and Destruction. From The Shaper came the four greater gods of Bunraku: [[Cassandra]], of the stars; [[Luvian]], of the Sky; [[Telios]], of the Sun; and [[Tsukuyomi]], of the moon. After a time of great trial for the world, there came a time of [[False Gods]], and before they were cast out, two of The Shaper's children had died: Cassandra and Luvian.
+
+With the waking of The Child came a new era, an era of thousands of spirits and gods arising all across the world: the [[Kami]]. Some of these Kami are as powerful as the greater gods, while some are barely more than spirits. This era did not arise without a price, though. [[The Wyrm]] one of the two greatest powers in the world, was itself destroyed, leaving Chaos without a single master. 
+
+It is said there are more Kami than mortal beings on Bunraku, but far fewer of them have made themselves known and allowed mortals to partner with or serve them.
+
 # Creation and Destruction
 
 ### [[The Shaper]] 
@@ -23,16 +31,6 @@ Lord of the Sun and creator of the [[Elves]].  A warlord in some texts, and a ki
 The Azure Dragon of the Stars, inheritor to the powers of [[Cassandra]].  Following the Ausarian Revolt which placed the Celestial Monarchy on the throne, the [[Star Dragon]] ascended to his place in Cassandra's kingdom.  It is believed that the Dragonborn of the east are the children of this god, who call him Qinglong, though the Dragonborn are still unconvinced that Seiryū is not a pretender to their own creator's throne.
 
 Born from the power of Cassandra's sacrifice, as a single tear fell to the world in the form a dragon's egg. From that egg hatched the [[Star Dragon]], who grew in in power until the day when the three aspects of its mother -- the tear, the Star Sword, and the Starheart -- were joined and the Star Dragon rose as Seiryū, Dragon of the Stars, the first being to ascend to the power of the first gods.
-
-## Deceased or Missing
-
-### [[Luvian]]
-
-Lord of the Sky, now deceased.  During the time of the false gods, the Elvish false god attempted to assassinate Telios, but as the sky stands before the sun, Luvian stepped before the arrow of the false god and took the deathblow himself.  He has no race that is his, but the [[Sengumi]] claim to be the children of both Luvian and Tsukiyomi, who were once lovers.  No images of Luvian exist.  His temples were torn down and his artifacts smashed following his death.
-
-### [[Cassandra]]
-
-Lady of the Stars and creator of the [[Talihi]].  She is now deceased.  In the first great war against the Wyrm long ago, Cassandra sacrificed herself to save the world from the Wyrm.  It is said a single tear fell from her upon her death and came to the earth.  A town now stands in that place, and it is said a [[Star Dragon]], the only one of its kind, is all that remains of her legacy.  Portrayed as crown of stars.
 
 # The [[Kami]]
 
@@ -66,10 +64,22 @@ The Striker, patron of mercenaries, pirates and bar room brawlers.  Though he ha
 
 Devourer of souls.  The beast of the deep places has few followers, but has found devotion amongst those with such a desire for revenge that they'd damn the souls of their enemies to be the food of dark gods.  The most devoted of Rulos are the exiled Elves of Isaria.  Kicked out of their home for siding with a false god against [[Telios]] centuries before, they use the power of this terrible god to seek retribution.
 
-### [[The Pale Lady]]
-
-A Kami whose name was never known, who rose up to solidify the power of order, of The Shaper, and ensure that the chaos of The Wyrm and its Kami could never again threaten the world. She gathered followers in the deserts of the south and attempted to take the city of [[Bat Nabi]], home of the Shaper's first temple on Bunraku. There, she intended to draw power from the realm of her creator and create an eternal empire. Defeated and destroyed during the [[Seige of Bat Nabi]] by Marquis, a paladin of Inari, she was one of the first kami to die. The damage she caused led to a great shift in power in the south, shattering [[Isaria]]'s dominance and allowing the rise of the Serensian Empire. The [[Arcanist]] faction formed as a result of her assault, giving fuel to those who wished to destroy or control the Kami so no spirit could ever again cause so much damage.
-
 ### [[Amarugamu]]
 
 The new Kami of Umi, born out of thousands of dead Kami through the power of Cyromir, a cutting of the great Elvish tree of Palomir.
+
+
+## Deceased or Missing
+
+### [[Cassandra]]
+
+Lady of the Stars and creator of the [[Talihi]].  She is now deceased.  In the first great war against the Wyrm long ago, Cassandra sacrificed herself to save the world from the Wyrm.  It is said a single tear fell from her upon her death and came to the earth.  A town now stands in that place, and it is said a [[Star Dragon]], the only one of its kind, is all that remains of her legacy.  Portrayed as crown of stars.
+
+### [[Luvian]]
+
+Lord of the Sky, now deceased.  During the time of the false gods, the Elvish false god attempted to assassinate Telios, but as the sky stands before the sun, Luvian stepped before the arrow of the false god and took the deathblow himself.  He has no race that is his, but the [[Sengumi]] claim to be the children of both Luvian and Tsukiyomi, who were once lovers.  No images of Luvian exist.  His temples were torn down and his artifacts smashed following his death.
+
+
+### [[The Pale Lady]]
+
+A Kami whose name was never known, who rose up to solidify the power of order, of The Shaper, and ensure that the chaos of The Wyrm and its Kami could never again threaten the world. She gathered followers in the deserts of the south and attempted to take the city of [[Bat Nabi]], home of the Shaper's first temple on Bunraku. There, she intended to draw power from the realm of her creator and create an eternal empire. Defeated and destroyed during the [[Seige of Bat Nabi]] by Marquis, a paladin of Inari, she was one of the first kami to die. The damage she caused led to a great shift in power in the south, shattering [[Isaria]]'s dominance and allowing the rise of the Serensian Empire. The [[Arcanist]] faction formed as a result of her assault, giving fuel to those who wished to destroy or control the Kami so no spirit could ever again cause so much damage.
