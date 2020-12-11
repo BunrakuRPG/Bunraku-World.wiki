@@ -28,6 +28,12 @@ Princess of the deep places, she rules the most ancient of tunnels beneath the g
 
 Devourer of souls.  The beast of the deep places has few followers, but has found devotion amongst those with such a desire for revenge that they'd damn the souls of their enemies to be the food of dark gods.  The most devoted of Rulos are the exiled Elves of Isaria.  Kicked out of their home for siding with a false god against [[Telios]] centuries before, they use the power of this terrible god to seek retribution.
 
+### [[Seiryū]]/Qinglong
+
+The Azure Dragon of the Stars, inheritor to the powers of [[Cassandra]].  Following the Ausarian Revolt which placed the Celestial Monarchy on the throne, the [[Star Dragon]] ascended to his place in Cassandra's kingdom.  It is believed that the Dragonborn of the east are the children of this god, who call him Qinglong, though the Dragonborn are still unconvinced that Seiryū is not a pretender to their own creator's throne.
+
+Born from the power of Cassandra's sacrifice, as a single tear fell to the world in the form a dragon's egg. From that egg hatched the [[Star Dragon]], who grew in in power until the day when the three aspects of its mother -- the tear, the Star Sword, and the Starheart -- were joined and the Star Dragon rose as Seiryū, Dragon of the Stars, the first being to ascend to the power of the first gods.
+
 ### [[The Shaper]] 
 
 Seen as the father and protector of the world.  The Shaper is believed to be the father of the race of [[Nu'a]] as well.  The world is his dominion and its protection is his responsibility.  Often portrayed as an elderly man in an elaborately decorated, golden library.
@@ -51,17 +57,6 @@ Lord of the Sun and creator of the [[Elves]].  A warlord in some texts, and a ki
 ### [[Tsukuyomi]]
 
 Lady of the Moon and creator of the [[Tsuki Utsushi]] - the Dark Elves.  A source of wisdom and calm to her followers.  Often viewed as aloof, she has rarely involved herself directly in earthly matters.  Portrayed as a youthful, beautiful woman made of pure moonlight.
-
-### [[Seiryū]]/Qinglong
-
-The Azure Dragon of the Stars, inheritor to the powers of [[Cassandra]].  Following the Ausarian Revolt which placed the Celestial Monarchy on the throne, the [[Star Dragon]] ascended to his place in Cassandra's kingdom.  It is believed that the Dragonborn of the east are the children of this god, who call him Qinglong, though the Dragonborn are still unconvinced that Seiryū is not a pretender to their own creator's throne.
-
-Born from the power of Cassandra's sacrifice, as a single tear fell to the world in the form a dragon's egg. From that egg hatched the [[Star Dragon]], who grew in in power until the day when the three aspects of its mother -- the tear, the Star Sword, and the Starheart -- were joined and the Star Dragon rose as Seiryū, Dragon of the Stars, the first being to ascend to the power of the first gods.
-
-# The [[Kami]]
-
-Following the death of the false gods, a multitude of new gods, referred to as the Kami, or as the Children of the Shaper and the Wyrm, began to arise across the world.  There are believed to be thousands, perhaps millions of these kami.  Some powerful, some so small they might never be noticed.  It would be impossible to name them all, but here are those that have made their impression on the world.  Whether they represent aspects of the world, or if the world is constructed of their aspects is a matter of debate.
-
 
 ## Deceased or Missing
 
