@@ -21,7 +21,7 @@ Their god had granted them not only responsibility for the forests, but dominion
 
 # Eternal Life
 
-The Elves do not die of natural causes.  Barring violent death, the Elves will stay in this world for up to 1,000 years.  After a time, their will to continue on in this world of mortal death fades.  One day, on a day the Elves call the Day of Departure, they wake from their beds and, without a word, walk into the deepest parts of the forest.  There, alone, they are taken to live in the land of their creator, where the sun shines for all time and the leaves of the trees never fall.
+The Elves do not die of natural causes.  Barring violent death, the Elves will stay in this world for up to 700 years.  After a time, their will to continue on in this world of mortal death fades.  One day, on a day the Elves call the Day of Departure, they wake from their beds and, without a word, walk into the deepest parts of the forest.  There, alone, they are taken to live in the land of their creator, where the sun shines for all time and the leaves of the trees never fall.
 
 It is said by some that only in [[Palomir]], the place that birthed the Elves, can they return to their creator.
 
