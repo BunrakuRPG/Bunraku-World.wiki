@@ -10,7 +10,7 @@ It is said there are more Kami than mortal beings on Bunraku, but far fewer of t
 
 ### [[Amarugamu]]
 
-The new Kami of Umi, born out of thousands of dead Kami through the power of Cyromir, a cutting of the great Elvish tree of Palomir.
+The new Kami of Umi, born out of thousands of dead Kami through the power a cutting of the great Elvish tree of Palomir. This cutting, Cyromir, rests at the center of Umi, and is the home of this newborn Kami.
 
 ### [[Inari]]
 
