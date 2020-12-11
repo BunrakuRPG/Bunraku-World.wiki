@@ -61,20 +61,3 @@ Every Nu'a carries a mark of his or her heritage, which they refer to as the Sha
 
 A Nu'a typically has one distinctive feature, such as golden or bronze skin, silver, golden or copper hair, or topaz eyes.  A very few Nu'a carry two such features, though this is very rare.  A Nu'a will often inherit the feature of one of its parents. Which parent - mother or father - varies from child to child.  Those Nu'a who carry two marks of their creator's touch are seen as carrying a special destiny.
 
-## Statistics
-
-**Abilty Score Increase**:  Charisma +2, Wisdom +1
-
-**Age**: Adults by 20. Average lifespan is 120, but some live up to 150.
-
-**Alignment:**
-
-**Size**: Medium
-
-**Speed**: Your base walking speed is 30 feet.
-
-**Darkvision**: 60 feet
-
-**Holy Ancestry**: You have resistance against Necrotic and Radiant damage.
-
-**Celestial legacy**: Light at 1st Level. Lesser Restoration at 3rd, then Daylight at 5th. Charisma for spellcasting roll.
