@@ -1,5 +1,15 @@
 # Things To Do
 
+## Real List
+
+All as of 804 C.A.
+
+1. Race Pages
+2. God Pages
+3. Country Pages
+
+## Old List
+
 1. Races
 2. Cosmology - How it actually is
 3. Cosmology - How the world sees it
