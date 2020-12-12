@@ -8,9 +8,9 @@ The Nu'a large in the lands in central desert, north of the Sea of Salt. These a
 
 In Nu'a legends, the race was created by The Shaper as his only true children in this world.  Their angelic features, called the The Shaper's Touch, is evidence of this heritage.  In both legends, the Shaper granted them the lands in the south.  This would be their home for all time, and the care of these lands would be the responsibility of the Nu'a.
 
-Despite numerous differences in the details of this creation, the Nu'a belief in their origin is unshakable.  While many races, like the [Tsuki Utsushi](Tsuki Utsushi) see their patron gods as an important piece of their history, only the Nu'a take such a literal view of their origins.  They did not arise simply by the will of The Shaper, they were literally created by him.
+Despite numerous differences in the details of this creation, the Nu'a belief in their origin is unshakable.  While many races, like the [[Tsuki Utsushi]] see their patron gods as an important piece of their history, only the Nu'a take such a literal view of their origins.  They did not arise simply by the will of The Shaper, they were literally created by him.
 
-In some versions of the tale, the Shaper wove them out of the grass of the savanna that would become their homes.  In others, the first Nu'a were physical children of the Shaper, though no mother is ever suggested in these tales.  This version exists in the most confusing and mystical of the Nu'a works, such as the [Talrash](Talrash), an ancient scroll of unknown authorship.
+In some versions of the tale, the Shaper wove them out of the grass of the savanna that would become their homes.  In others, the first Nu'a were physical children of the Shaper, though no mother is ever suggested in these tales.  This version exists in the most confusing and mystical of the Nu'a works, such as the [[Talrash]], an ancient scroll of unknown authorship.
 
 While not as fervent as the other elder races on the issue, the Nu'a believe themselves the first race on the world, for if the Shaper preceded the other gods, so must the Nu'a precede the other gods' children.
 
@@ -54,6 +54,8 @@ In this new nation, the [[Kritai]] are a mix of Shaper holy warriors and paladin
 ***
 
 # NUA TRAITS
+
+_For 5E D&D builds, use Aasimar as the base race. Fallen Aasimar doesn't really make sense with Nu'a as a subrace, but the others are workable._
 
 ## The Shaper's Touch
 
