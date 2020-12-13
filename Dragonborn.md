@@ -1,18 +1,18 @@
-Dragonborn
+# Dragonborn
 
 The Dragonborn hail from the distant western continent, and claim descent from the dragon god Qinglong. Their home is ruled over by ancient dragons, most of whom are in constant conflict with each other. The Dragonborn themselves are adept at war, something the races of the eastern continent learned when they conquered human lands in a campaign to free all dragons from service in Austaura's Dragonfleet.
 
-Appearance
+## Appearance
 
 The Dragonborn are a physically intimidating race.  They stand taller than the average human and average 300 lbs.  Their facial features and skin are also a site to behold.  Their skin is covered in scales and their faces resemble the dragons that created began their race.  They share the very features of the elder dragons they worship.  Their scales can vary in color based on the type of dragon breath they can manifest.
 Their clothing can range from militaristic uniform and armor to flowing robes, but whatever they wear and do the Dragonborn maintain tradition and formality.
 
-Creation Myths
+## Creation Myths
 
 The exact origin is unknown but what Dragonborn know is that their elders can take the form of any humanoid they choose.  Legends tell that Qinglong took human form and was the creator of the Dragonborn though we don’t know who bore the children.
 The other theory, which remains unspoken by the Dragonborn, is that they were the outcasts of their elders.   They hatched from the same eggs that full dragons hatched from and were pushed from the nest.  
 
-Draconic Ancestry
+## Draconic Ancestry
 
 While Dragonborn recognize their father to be Qinglong, each class has distinct appearances and they tend to lean towards the nature of the elder dragon they resemble.  Their scales and breath match that of their clan patron.  Qinglong, in his wisdom, gave children to all the elder dragons in order to maintain balance and justice.
 
