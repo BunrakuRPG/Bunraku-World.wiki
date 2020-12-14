@@ -1,4 +1,4 @@
-## [[Bugbears]]
+## [[Mikuon (Bugbears)|Bugbears]]
 
 The most numerous of the goblinoid races, and the only one most non-goblinoids know. Known to be agile, quick-witted, and strong, Bugbears founded the now-powerful city of Cobbleton and remain the strongest political powers in its government. Outside of Cobbleton, they are often looked down upon as brutes. This makes them commonly underestimated, and many Bugbears have learned to use this to their advantage. 
 
