@@ -20,5 +20,5 @@ In the years leading up to the battle Bugbear culture would be changed forever. 
 
 In the years that followed the battle the bugbears struggled with their new identity.  Some served as spies, guards, and leaders for the newly forming government.  Others grabbed for power claiming heritage with the fallen champion.  As the new government grew in power the tribal bugbears left the wilderness or fell in line with the changing times.  Cobbleton's mayor remained in power for several hundred years but its first chancellor was a bugbear and they have been a solid fixture within the city and the continent since the beginning of the Cobbleton era.  
 
-Bugbears now
+**Bugbears now**
 Bugbears today are a fixture in almost every city on the continent.  They are still viewed with some distrust, but it's smart to expect a cunning trick from them.  They can do any job and can go any place, but they will often lean on their old underhanded skills when push comes to shove.  Those old tricks are what saved the world though.  Many bugbears take pride in their champion and still worship the Shaper, but also worship the various Kami of the world.  Bugbears have always taken notice of the great members of their culture and look forward to the next great example to come, so they can steal his or her idea.
