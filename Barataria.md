@@ -1,0 +1,1 @@
+![](https://github.com/BunrakuRPG/Bunraku-World/blob/master/images/Barataria.jpg)
