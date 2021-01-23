@@ -44,4 +44,4 @@ Anger and distaste grew and nearly 400 years later a great warlord rose from the
 
 ## Dragonborn of the East
 
-Many of the Dragonborn on this continent have never known their homeland and have distanced themselves from the militaristic traditions of their people.  Some have done this more than others and moved throughout the continent while others have maintained what they most value while adopting customs from the people of this continent.  
+Many of the Dragonborn on this continent have never known their homeland and have distanced themselves from the militaristic traditions of their people.  Some have done this more than others and moved throughout the continent. Others have maintained what they most value but also adopted customs from the people of this continent.  
