@@ -168,7 +168,6 @@
 ### -495 C.A.
 
 * The ruins of a mage's tower is found by the Eretai.  In it, a great storehouse of ancient magical texts is discovered.
-* The Mikuon begin to worship a god named Erebos, and the koboloi follow.
 
 ### -494-492 C.A.
 
@@ -198,7 +197,7 @@ oThe Tear, the dragon egg of Cassandra, falls into the woods, where a great tree
 ### -476 C.A.
 
 * Reeling from the loss of their slave labor, the Eretai begin experimenting with magic.  Tiremes, no longer manned by koboloi slaves, are bound to elemental forces.
-* The cult of Erebos, dedicated to the false god viewed as the patron of the Mikuon, steps to the forefront of the Eretai, driving their magical research.  That he had given such power to the Mikuon tempts the Eretai into following.
+* The cult of Erebos, one of the false gods, steps to the forefront of the Eretai, driving their magical research.  That he had given such power to the Mikuon tempts the Eretai into following.
 
 ### -463 C.A.
 
