@@ -2,9 +2,7 @@
 
 <details>
 <summary>
-
 **Ancient History**
-
 </summary>
 
 ### -8000 C.A.
