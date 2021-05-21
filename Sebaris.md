@@ -1,0 +1,1 @@
+A fallen city state nation that was adjacent to Lake Sebaris.  It's proximity to Austaura eventually led to them being absorbed.  
