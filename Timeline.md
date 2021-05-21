@@ -1,9 +1,7 @@
 # A Timeline of the world of Bunraku
 
 <details>
-<summary>
-**Ancient History**
-</summary>
+<summary><b>Ancient History</b></summary>
 
 ### -8000 C.A.
 
