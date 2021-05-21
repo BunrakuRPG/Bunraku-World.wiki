@@ -1,5 +1,7 @@
 # A Timeline of the world of Bunraku
 
+<details>
+<summary> Ancient History</summary>
 ### -8000 C.A.
 
 * The original gods create the world and the Utsushi, Elves, Talihi & Nu'a.
@@ -51,6 +53,7 @@
 * [Daiku](Daiku) unleashes the [Elemental Lords](Elemental Lords).
 * [Roku](Roku) and Brendal face [Daiku](Daiku) in battle and are pulled from their time.
 * Humans from [Narcosium](Narcosium), seeking a new home, travel west and south.  One group reaches the southern sea and crosses it, finding a new, unpopulated continent.
+</details>
 
 ### -950 C.A.
 
