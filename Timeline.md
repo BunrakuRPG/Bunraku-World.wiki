@@ -1,7 +1,8 @@
 # A Timeline of the world of Bunraku
 
 <details>
-<summary> Ancient History</summary>
+<summary># Ancient History</summary>
+
 ### -8000 C.A.
 
 * The original gods create the world and the Utsushi, Elves, Talihi & Nu'a.
