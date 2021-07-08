@@ -12,7 +12,7 @@ Sometimes incorrectly assumed to be related to giants, the Eretai's true origins
 
 ## [[Dragonborn]]
 
-The Dragonborn hail from the distant western continent, and claim descent from the dragon god Qinglong. Their home is ruled over by ancient dragons, most of whom are in constant conflict with each other. The Dragonborn themselves are adept at war, something the races of the eastern continent learned when they conquered human lands in a campaign to free all dragons from service in Austaura's dragonfleet. 
+The Dragonborn hail from the distant western continent, and claim descent from the dragon god Qinglong. Their home is ruled over by ancient dynasty, most of whom claim lineage from the dragon gods themselves. The Dragonborn themselves are adept at war, something the races of the eastern continent learned when they conquered human lands in a campaign to free all dragons from service in Austaura's dragonfleet. 
 
 ## [[Half-Elves]]
 
