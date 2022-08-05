@@ -12,6 +12,10 @@ It is said there are more Kami than mortal beings on Bunraku, but far fewer of t
 
 The new Kami of Umi, born out of thousands of dead Kami through the power a cutting of the great Elvish tree of Palomir. This cutting, Cyromir, rests at the center of Umi, and is the home of this newborn Kami.
 
+### [[Bedavi, the Nomad Star]]
+
+A star that seems unbound in the sky, that cannot be used for navigation, for it moves freely, without pattern, at will. Named Bedavi by some, but often simply called the nomad star, it is seen by its adherents as the celestial protector of choice and freedom. One story says that it asked Seiryū for thae chains that bound it to the motion of the cosmos to be sundered, and the request was granted on the condition that it would do the same for others in need. Bedavi's church sees only one punishable sin: to take action that removes the ability to choose for others. Its paladins can often be found in rebellions against tyrants, and its priests protecting communities of the oft oppressed. Opposers of slavers and warlords, Bedavi's followers resort to violence only reluctantly, for that see the calm and peace of the free as the true ideal. 
+
 ### [[Inari]]
 
 The wise fox of the harvest, the protector of those without power to protect themselves.  Most commonly portrayed as a woman armed with a long, thin sword in a kimono, but also as a similarly armed man, or as a bright copper-colored fox.  Popular in the city of Isaria and in Hibernia.
