@@ -1,4 +1,4 @@
-Eretai have a long and colorful history.  No culture is as divided as the two cultures of the Eretai.  There have been many heroes amongst their people but no race is as mistrusted as widely as the Eretai.  All Eretai have a deep respect for power, but it's the form of power that determines their lineage and beliefs.   Despite most Eretai being over 7 feet tall, some of them loathe physical combat and consider it beneath them.  While others prefer the road and a good strong weapon in their hand.  
+Eretai have a long and colorful history.  No race is as divided as the two cultures of the Eretai.  There have been many heroes amongst their people but no race is as mistrusted as widely as the Eretai.  All Eretai have a deep respect for power, but it's the form of power that determines their lineage and beliefs.   Despite most Eretai being over 7 feet tall, some of them loathe physical combat and consider it beneath them.  While others prefer the road and a good strong weapon in their hand.  
 
 ## On Eretai Subraces
 
