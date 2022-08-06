@@ -1,3 +1,7 @@
 The Fey are a race native to a plane accessible through specific locations, a plane often referred to as the Feywild, though the Fey themseves refuse to commit to a name for their home. The Fey are race bound not by a consistent form or presentation, but a state of being that is distinct to them. Ranging from animalistic Puca, to the Changelings that take the place of stolen babies, to the regal and alien Archfey, the Fey are little understood and, in fact, often confused as lesser and local Kami.
 
 Though rare and disinterested in worldy (or at least, our worldy) concerns, the Fey are powerful and sometimes dangerous beings, not to be taken lightly.
+
+## The Feywild
+
+Little is documented about the plane from which the Fey hail. The crossings to this plane are rare, and the majority of those who have found their way to it have done so by accident and count themselves as lucky to return. Whether all who occupy the Feywild are fey, or if it as diverse a world as Bunraku is unknown. Those who have seen it describe it as beautiful, magical, and unpredictable. There are stories of circles of standing stones marking the crossing points, but many of the circles found by scholars are either fakes or activated by means unknown to those who discovered them. There is no doubt to the learned that the Feywild exists, but its nature remains a source of heated debate by cosmologists.
