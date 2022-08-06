@@ -1,0 +1,6 @@
+Under Construction
+
+Sengumi are only found in one part of the world.  They hardly ever leave Narcosium unless their are in service to their City-State.  Their culture is determined by strength and the strongest rules.  They are also a nation of packs and sub packs.  All packs follow the rule of the alpha, and every pack or community has a beta that answers directly to the alpha.  Your position and profession in the city is determined by the leadership of their beta.  their displays of strength are always determined when they are in their "Werewolf" form, but most of them look like humans for their normal day to day tasks. They only sign difference between them and humans is their green dog like eyes.  In their bestial form they can stand up to 7 feet tall and way as much as 300 lbs.  They are an intimidating foe and they are well known for their territorial behavior.
+
+
+They are an independent city under the sovereignty of Cobbleton, but the relationship has been contentious since the departure of the former Demon Mayor of Cobbleton.  The last few leaders, which they call the alpha, have been pressed for Cobbleton to release their city.  They have pushed to be a stand-alone nation and asked Cobbleton to remove all representatives.  While neg
