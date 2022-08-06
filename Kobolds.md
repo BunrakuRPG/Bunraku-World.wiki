@@ -6,4 +6,4 @@ Our first records of Kobolds starts around the same time as Bugbears.  One theor
 
 Culture
 
-
+Kobolds aren't wanderers but they are as diverse as humans.  They can be adventurers or homemakers.  Kobolds are also capable of loving any kind of person.  Kobolds are good problem solvers and negotiators.  They do tend to have a tough attitude when you challenge them.  They have learned to never back down, and most of them claim their stubbornness on the dragon that dwells within them.  They live short lives so they tend to be brash with decisions but they don't make excuses about bad luck or bad outcomes.  While some have a pension for sneakiness they are also well known for loyalty and lifelong friendship.
